@@ -1,0 +1,999 @@
+{
+  "available_regions": [
+    "hcmc",
+    "lamdong"
+  ],
+  "lamdong_cases": [
+    {
+      "eval_id": "LD20_001",
+      "zone": "dalat_core",
+      "poi_name_ref": "Quảng trường Lâm Viên",
+      "geoclip_lamdong_err_km": 12.919,
+      "v3_err_km": 12.919,
+      "v3_best5_err_km": 1.631,
+      "v3_top1_hit": false,
+      "v3_top5_hit": false,
+      "v3_status": "SUGGESTIONS_ONLY",
+      "v3_source": "GEOCLIP_REGIONAL_RESCUE",
+      "v3_top1_name": "Thác Đạ Sar"
+    },
+    {
+      "eval_id": "LD20_002",
+      "zone": "dalat_core",
+      "poi_name_ref": "Quảng trường Lâm Viên",
+      "geoclip_lamdong_err_km": 0.096,
+      "v3_err_km": 0.48,
+      "v3_best5_err_km": 0.48,
+      "v3_top1_hit": false,
+      "v3_top5_hit": false,
+      "v3_status": "SUGGESTIONS_ONLY",
+      "v3_source": "VISUAL_ANCHOR_RESCUE",
+      "v3_top1_name": "Dinh Toàn Quyền"
+    },
+    {
+      "eval_id": "LD20_003",
+      "zone": "dalat_core",
+      "poi_name_ref": "Hồ Xuân Hương",
+      "geoclip_lamdong_err_km": 0.04,
+      "v3_err_km": 10.171,
+      "v3_best5_err_km": 0.0,
+      "v3_top1_hit": false,
+      "v3_top5_hit": true,
+      "v3_status": "CONFIRMED_LOCAL_AREA",
+      "v3_source": "VISUAL_ANCHOR_RESCUE",
+      "v3_top1_name": "Hồ Suối Vàng"
+    },
+    {
+      "eval_id": "LD20_004",
+      "zone": "dalat_core",
+      "poi_name_ref": "Hồ Xuân Hương",
+      "geoclip_lamdong_err_km": 1.735,
+      "v3_err_km": 1.694,
+      "v3_best5_err_km": 0.423,
+      "v3_top1_hit": false,
+      "v3_top5_hit": false,
+      "v3_status": "SUGGESTIONS_ONLY",
+      "v3_source": "MEGALOC_TOP1_SUGGESTION",
+      "v3_top1_name": "Nhà thờ Domaine de Marie"
+    },
+    {
+      "eval_id": "LD20_005",
+      "zone": "dalat_core",
+      "poi_name_ref": "Ga Đà Lạt",
+      "geoclip_lamdong_err_km": 0.601,
+      "v3_err_km": 0.601,
+      "v3_best5_err_km": 0.435,
+      "v3_top1_hit": false,
+      "v3_top5_hit": true,
+      "v3_status": "SUGGESTIONS_ONLY",
+      "v3_source": "VISUAL_ANCHOR_RESCUE",
+      "v3_top1_name": "Bảo Tàng Lâm Đồng"
+    },
+    {
+      "eval_id": "LD20_006",
+      "zone": "dalat_core",
+      "poi_name_ref": "Ga Đà Lạt",
+      "geoclip_lamdong_err_km": 4.724,
+      "v3_err_km": 4.724,
+      "v3_best5_err_km": 0.976,
+      "v3_top1_hit": false,
+      "v3_top5_hit": false,
+      "v3_status": "SUGGESTIONS_ONLY",
+      "v3_source": "GEOCLIP_REGIONAL_RESCUE",
+      "v3_top1_name": "Ga Trại Mát"
+    },
+    {
+      "eval_id": "LD20_007",
+      "zone": "dalat_core",
+      "poi_name_ref": "Chợ Đà Lạt",
+      "geoclip_lamdong_err_km": 0.0,
+      "v3_err_km": 0.0,
+      "v3_best5_err_km": 0.0,
+      "v3_top1_hit": true,
+      "v3_top5_hit": true,
+      "v3_status": "CONFIRMED_LOCAL_AREA",
+      "v3_source": "VISUAL_ANCHOR_RESCUE",
+      "v3_top1_name": "Chợ Đà Lạt"
+    },
+    {
+      "eval_id": "LD20_008",
+      "zone": "dalat_core",
+      "poi_name_ref": "Chợ Đà Lạt",
+      "geoclip_lamdong_err_km": 0.0,
+      "v3_err_km": 0.0,
+      "v3_best5_err_km": 0.0,
+      "v3_top1_hit": true,
+      "v3_top5_hit": true,
+      "v3_status": "CONFIRMED_LOCAL_AREA",
+      "v3_source": "VISUAL_ANCHOR_RESCUE",
+      "v3_top1_name": "Chợ Đà Lạt"
+    },
+    {
+      "eval_id": "LD20_009",
+      "zone": "dalat_core",
+      "poi_name_ref": "Nhà thờ Domaine de Marie",
+      "geoclip_lamdong_err_km": 3.067,
+      "v3_err_km": 0.009,
+      "v3_best5_err_km": 0.0,
+      "v3_top1_hit": true,
+      "v3_top5_hit": true,
+      "v3_status": "SUGGESTIONS_ONLY",
+      "v3_source": "MEGALOC_TOP1_SUGGESTION",
+      "v3_top1_name": "Nhà thờ Domaine de Marie"
+    },
+    {
+      "eval_id": "LD20_010",
+      "zone": "dalat_core",
+      "poi_name_ref": "Nhà thờ Domaine de Marie",
+      "geoclip_lamdong_err_km": 2.908,
+      "v3_err_km": 0.015,
+      "v3_best5_err_km": 0.0,
+      "v3_top1_hit": true,
+      "v3_top5_hit": true,
+      "v3_status": "SUGGESTIONS_ONLY",
+      "v3_source": "MEGALOC_TOP1_SUGGESTION",
+      "v3_top1_name": "Nhà thờ Domaine de Marie"
+    },
+    {
+      "eval_id": "LD20_011",
+      "zone": "dalat_core",
+      "poi_name_ref": "Thiền Viện Trúc Lâm",
+      "geoclip_lamdong_err_km": 0.0,
+      "v3_err_km": 0.027,
+      "v3_best5_err_km": 0.0,
+      "v3_top1_hit": true,
+      "v3_top5_hit": true,
+      "v3_status": "SUGGESTIONS_ONLY",
+      "v3_source": "MEGALOC_TOP1_SUGGESTION",
+      "v3_top1_name": "Thiền Viện Trúc Lâm"
+    },
+    {
+      "eval_id": "LD20_012",
+      "zone": "dalat_core",
+      "poi_name_ref": "Thiền Viện Trúc Lâm",
+      "geoclip_lamdong_err_km": 0.167,
+      "v3_err_km": 0.027,
+      "v3_best5_err_km": 0.0,
+      "v3_top1_hit": true,
+      "v3_top5_hit": true,
+      "v3_status": "SUGGESTIONS_ONLY",
+      "v3_source": "MEGALOC_TOP1_SUGGESTION",
+      "v3_top1_name": "Thiền Viện Trúc Lâm"
+    },
+    {
+      "eval_id": "LD20_013",
+      "zone": "dalat_core",
+      "poi_name_ref": "Hồ Tuyền Lâm",
+      "geoclip_lamdong_err_km": 0.0,
+      "v3_err_km": 0.0,
+      "v3_best5_err_km": 0.0,
+      "v3_top1_hit": true,
+      "v3_top5_hit": true,
+      "v3_status": "CONFIRMED_LOCAL_AREA",
+      "v3_source": "VISUAL_ANCHOR_RESCUE",
+      "v3_top1_name": "Hồ Tuyền Lâm"
+    },
+    {
+      "eval_id": "LD20_014",
+      "zone": "dalat_core",
+      "poi_name_ref": "Hồ Tuyền Lâm",
+      "geoclip_lamdong_err_km": 0.0,
+      "v3_err_km": 0.0,
+      "v3_best5_err_km": 0.0,
+      "v3_top1_hit": true,
+      "v3_top5_hit": true,
+      "v3_status": "SUGGESTIONS_ONLY",
+      "v3_source": "VISUAL_ANCHOR_RESCUE",
+      "v3_top1_name": "Hồ Tuyền Lâm"
+    },
+    {
+      "eval_id": "LD20_015",
+      "zone": "dalat_core",
+      "poi_name_ref": "Thác Datanla",
+      "geoclip_lamdong_err_km": 0.0,
+      "v3_err_km": 0.0,
+      "v3_best5_err_km": 0.0,
+      "v3_top1_hit": true,
+      "v3_top5_hit": true,
+      "v3_status": "CONFIRMED_LOCAL_AREA",
+      "v3_source": "VISUAL_ANCHOR_RESCUE",
+      "v3_top1_name": "Thác Datanla"
+    },
+    {
+      "eval_id": "LD20_016",
+      "zone": "dalat_core",
+      "poi_name_ref": "Thác Datanla",
+      "geoclip_lamdong_err_km": 0.0,
+      "v3_err_km": 0.0,
+      "v3_best5_err_km": 0.0,
+      "v3_top1_hit": true,
+      "v3_top5_hit": true,
+      "v3_status": "CONFIRMED_LOCAL_AREA",
+      "v3_source": "VISUAL_ANCHOR_RESCUE",
+      "v3_top1_name": "Thác Datanla"
+    },
+    {
+      "eval_id": "LD20_017",
+      "zone": "dalat_core",
+      "poi_name_ref": "Đồi chè Cầu Đất",
+      "geoclip_lamdong_err_km": 20.611,
+      "v3_err_km": 20.611,
+      "v3_best5_err_km": 6.697,
+      "v3_top1_hit": false,
+      "v3_top5_hit": false,
+      "v3_status": "SUGGESTIONS_ONLY",
+      "v3_source": "GEOCLIP_REGIONAL_RESCUE",
+      "v3_top1_name": "Núi Ông"
+    },
+    {
+      "eval_id": "LD20_018",
+      "zone": "dalat_core",
+      "poi_name_ref": "Đồi chè Cầu Đất",
+      "geoclip_lamdong_err_km": 39.277,
+      "v3_err_km": 39.277,
+      "v3_best5_err_km": 13.708,
+      "v3_top1_hit": false,
+      "v3_top5_hit": false,
+      "v3_status": "SUGGESTIONS_ONLY",
+      "v3_source": "GEOCLIP_REGIONAL_RESCUE",
+      "v3_top1_name": "Tea Point 2"
+    },
+    {
+      "eval_id": "LD20_019",
+      "zone": "dalat_core",
+      "poi_name_ref": "Dinh III Bảo Đại",
+      "geoclip_lamdong_err_km": 0.0,
+      "v3_err_km": 0.008,
+      "v3_best5_err_km": 0.0,
+      "v3_top1_hit": true,
+      "v3_top5_hit": true,
+      "v3_status": "SUGGESTIONS_ONLY",
+      "v3_source": "MEGALOC_TOP1_SUGGESTION",
+      "v3_top1_name": "Dinh III Bảo Đại"
+    },
+    {
+      "eval_id": "LD20_020",
+      "zone": "dalat_core",
+      "poi_name_ref": "Dinh III Bảo Đại",
+      "geoclip_lamdong_err_km": 0.036,
+      "v3_err_km": 0.008,
+      "v3_best5_err_km": 0.0,
+      "v3_top1_hit": true,
+      "v3_top5_hit": true,
+      "v3_status": "SUGGESTIONS_ONLY",
+      "v3_source": "MEGALOC_TOP1_SUGGESTION",
+      "v3_top1_name": "Dinh III Bảo Đại"
+    },
+    {
+      "eval_id": "LD20_021",
+      "zone": "dalat_core",
+      "poi_name_ref": "Núi Lang Biang",
+      "geoclip_lamdong_err_km": 0.069,
+      "v3_err_km": 0.069,
+      "v3_best5_err_km": 0.0,
+      "v3_top1_hit": true,
+      "v3_top5_hit": true,
+      "v3_status": "CONFIRMED_LOCAL_AREA",
+      "v3_source": "GEOCLIP_REGIONAL_RESCUE",
+      "v3_top1_name": "Núi Lang Biang"
+    },
+    {
+      "eval_id": "LD20_022",
+      "zone": "dalat_core",
+      "poi_name_ref": "Núi Lang Biang",
+      "geoclip_lamdong_err_km": 0.0,
+      "v3_err_km": 0.0,
+      "v3_best5_err_km": 0.0,
+      "v3_top1_hit": true,
+      "v3_top5_hit": true,
+      "v3_status": "CONFIRMED_LOCAL_AREA",
+      "v3_source": "VISUAL_ANCHOR_RESCUE",
+      "v3_top1_name": "Núi Lang Biang"
+    },
+    {
+      "eval_id": "LD20_023",
+      "zone": "baoloc_core",
+      "poi_name_ref": "Thác Đambri",
+      "geoclip_lamdong_err_km": 0.33,
+      "v3_err_km": 0.266,
+      "v3_best5_err_km": 0.0,
+      "v3_top1_hit": false,
+      "v3_top5_hit": true,
+      "v3_status": "SUGGESTIONS_ONLY",
+      "v3_source": "VISUAL_ANCHOR_RESCUE",
+      "v3_top1_name": "Hồ Dambri"
+    },
+    {
+      "eval_id": "LD20_024",
+      "zone": "baoloc_core",
+      "poi_name_ref": "Đèo Bảo Lộc",
+      "geoclip_lamdong_err_km": 91.239,
+      "v3_err_km": 91.239,
+      "v3_best5_err_km": 4.511,
+      "v3_top1_hit": false,
+      "v3_top5_hit": true,
+      "v3_status": "CONFIRMED_LOCAL_AREA",
+      "v3_source": "VISUAL_ANCHOR_RESCUE",
+      "v3_top1_name": "Hồ Suối Vàng"
+    },
+    {
+      "eval_id": "LD20_025",
+      "zone": "baoloc_core",
+      "poi_name_ref": "Đèo Bảo Lộc",
+      "geoclip_lamdong_err_km": 0.205,
+      "v3_err_km": 0.0,
+      "v3_best5_err_km": 0.205,
+      "v3_top1_hit": true,
+      "v3_top5_hit": true,
+      "v3_status": "SUGGESTIONS_ONLY",
+      "v3_source": "MEGALOC_TOP1_SUGGESTION",
+      "v3_top1_name": "Bia chiến thắng Đèo Bảo Lộc"
+    },
+    {
+      "eval_id": "LD20_026",
+      "zone": "baoloc_core",
+      "poi_name_ref": "Chợ Bảo Lộc",
+      "geoclip_lamdong_err_km": 0.349,
+      "v3_err_km": 0.291,
+      "v3_best5_err_km": 0.0,
+      "v3_top1_hit": true,
+      "v3_top5_hit": true,
+      "v3_status": "SUGGESTIONS_ONLY",
+      "v3_source": "MEGALOC_TOP1_SUGGESTION",
+      "v3_top1_name": "Chợ Bảo Lộc"
+    },
+    {
+      "eval_id": "LD20_027",
+      "zone": "baoloc_core",
+      "poi_name_ref": "Chợ Bảo Lộc",
+      "geoclip_lamdong_err_km": 2.767,
+      "v3_err_km": 2.767,
+      "v3_best5_err_km": 3.321,
+      "v3_top1_hit": false,
+      "v3_top5_hit": false,
+      "v3_status": "SUGGESTIONS_ONLY",
+      "v3_source": "GEOCLIP_REGIONAL_RESCUE",
+      "v3_top1_name": "Trà Sâm Dứa"
+    },
+    {
+      "eval_id": "LD20_028",
+      "zone": "dalat_core",
+      "poi_name_ref": "Biệt Thự Hằng Nga",
+      "geoclip_lamdong_err_km": 0.0,
+      "v3_err_km": 0.0,
+      "v3_best5_err_km": 0.0,
+      "v3_top1_hit": true,
+      "v3_top5_hit": true,
+      "v3_status": "CONFIRMED_LOCAL_AREA",
+      "v3_source": "VISUAL_ANCHOR_RESCUE",
+      "v3_top1_name": "Biệt Thự Hằng Nga - Crazy House"
+    },
+    {
+      "eval_id": "LD20_029",
+      "zone": "dalat_core",
+      "poi_name_ref": "Biệt Thự Hằng Nga",
+      "geoclip_lamdong_err_km": 0.05,
+      "v3_err_km": 0.0,
+      "v3_best5_err_km": 0.0,
+      "v3_top1_hit": true,
+      "v3_top5_hit": true,
+      "v3_status": "SUGGESTIONS_ONLY",
+      "v3_source": "VISUAL_ANCHOR_RESCUE",
+      "v3_top1_name": "Biệt Thự Hằng Nga - Crazy House"
+    },
+    {
+      "eval_id": "LD20_030",
+      "zone": "ql20_corridor_landmarks",
+      "poi_name_ref": "Thác Pongour",
+      "geoclip_lamdong_err_km": 0.0,
+      "v3_err_km": 0.057,
+      "v3_best5_err_km": 0.0,
+      "v3_top1_hit": true,
+      "v3_top5_hit": true,
+      "v3_status": "SUGGESTIONS_ONLY",
+      "v3_source": "MEGALOC_TOP1_SUGGESTION",
+      "v3_top1_name": "Thác Pongour"
+    },
+    {
+      "eval_id": "LD20_031",
+      "zone": "ql20_corridor_landmarks",
+      "poi_name_ref": "Thác Pongour",
+      "geoclip_lamdong_err_km": 55.676,
+      "v3_err_km": 0.204,
+      "v3_best5_err_km": 0.0,
+      "v3_top1_hit": true,
+      "v3_top5_hit": true,
+      "v3_status": "SUGGESTIONS_ONLY",
+      "v3_source": "MEGALOC_TOP1_SUGGESTION",
+      "v3_top1_name": "Thác Pongour"
+    },
+    {
+      "eval_id": "LD20_032",
+      "zone": "ql20_corridor_landmarks",
+      "poi_name_ref": "Thác Voi",
+      "geoclip_lamdong_err_km": 75.542,
+      "v3_err_km": 16.86,
+      "v3_best5_err_km": 15.861,
+      "v3_top1_hit": false,
+      "v3_top5_hit": false,
+      "v3_status": "SUGGESTIONS_ONLY",
+      "v3_source": "VISUAL_ANCHOR_RESCUE",
+      "v3_top1_name": "Thác Pongour"
+    },
+    {
+      "eval_id": "LD20_033",
+      "zone": "ql20_corridor_landmarks",
+      "poi_name_ref": "Thác Voi",
+      "geoclip_lamdong_err_km": 16.838,
+      "v3_err_km": 16.86,
+      "v3_best5_err_km": 11.381,
+      "v3_top1_hit": false,
+      "v3_top5_hit": false,
+      "v3_status": "SUGGESTIONS_ONLY",
+      "v3_source": "VISUAL_ANCHOR_RESCUE",
+      "v3_top1_name": "Thác Pongour"
+    },
+    {
+      "eval_id": "LD20_034",
+      "zone": "ql20_corridor_landmarks",
+      "poi_name_ref": "Đèo Prenn",
+      "geoclip_lamdong_err_km": 0.129,
+      "v3_err_km": 0.129,
+      "v3_best5_err_km": 0.0,
+      "v3_top1_hit": true,
+      "v3_top5_hit": true,
+      "v3_status": "SUGGESTIONS_ONLY",
+      "v3_source": "GEOCLIP_REGIONAL_RESCUE",
+      "v3_top1_name": "Đèo Prenn"
+    },
+    {
+      "eval_id": "LD20_035",
+      "zone": "ql20_corridor_landmarks",
+      "poi_name_ref": "Đèo Prenn",
+      "geoclip_lamdong_err_km": 12.283,
+      "v3_err_km": 7.708,
+      "v3_best5_err_km": 1.33,
+      "v3_top1_hit": false,
+      "v3_top5_hit": false,
+      "v3_status": "SUGGESTIONS_ONLY",
+      "v3_source": "VISUAL_ANCHOR_RESCUE",
+      "v3_top1_name": "Hồ Đa Thiện"
+    },
+    {
+      "eval_id": "LD20_036",
+      "zone": "ql20_corridor_landmarks",
+      "poi_name_ref": "Đèo D'Ran",
+      "geoclip_lamdong_err_km": 24.679,
+      "v3_err_km": 24.679,
+      "v3_best5_err_km": 16.839,
+      "v3_top1_hit": false,
+      "v3_top5_hit": false,
+      "v3_status": "SUGGESTIONS_ONLY",
+      "v3_source": "GEOCLIP_REGIONAL_RESCUE",
+      "v3_top1_name": "Nông Trại Cún Puppy Farm"
+    },
+    {
+      "eval_id": "LD20_037",
+      "zone": "ql20_corridor_landmarks",
+      "poi_name_ref": "Đèo D'Ran",
+      "geoclip_lamdong_err_km": 1.455,
+      "v3_err_km": 1.455,
+      "v3_best5_err_km": 1.072,
+      "v3_top1_hit": false,
+      "v3_top5_hit": true,
+      "v3_status": "SUGGESTIONS_ONLY",
+      "v3_source": "GEOCLIP_REGIONAL_RESCUE",
+      "v3_top1_name": "Đơn Dương (Dran) Train Station"
+    },
+    {
+      "eval_id": "LD20_038",
+      "zone": "dalat_core",
+      "poi_name_ref": "Vườn hoa thành phố Đà Lạt",
+      "geoclip_lamdong_err_km": 1.649,
+      "v3_err_km": 0.018,
+      "v3_best5_err_km": 0.0,
+      "v3_top1_hit": true,
+      "v3_top5_hit": true,
+      "v3_status": "SUGGESTIONS_ONLY",
+      "v3_source": "MEGALOC_TOP1_SUGGESTION",
+      "v3_top1_name": "Vườn hoa thành phố Đà Lạt"
+    },
+    {
+      "eval_id": "LD20_039",
+      "zone": "dalat_core",
+      "poi_name_ref": "Vườn hoa thành phố Đà Lạt",
+      "geoclip_lamdong_err_km": 0.309,
+      "v3_err_km": 0.037,
+      "v3_best5_err_km": 0.829,
+      "v3_top1_hit": false,
+      "v3_top5_hit": false,
+      "v3_status": "SUGGESTIONS_ONLY",
+      "v3_source": "MEGALOC_TOP1_SUGGESTION",
+      "v3_top1_name": "Trường Cao đẳng Sư phạm Đà Lạt"
+    }
+  ],
+  "hard20_lamdong": {
+    "base_geoclip": {
+      "count": 39,
+      "median_error_km": 67.551,
+      "mean_error_km": 63.429,
+      "best_of_top5_median_km": 67.551,
+      "acc_500m_pct": 0.0,
+      "acc_1km_pct": 2.56,
+      "acc_2_5km_pct": 5.13,
+      "acc_5km_pct": 7.69,
+      "poi_name_top1_pct": 0.0,
+      "poi_name_top5_pct": 0.0,
+      "median_latency_ms": 2330.6
+    },
+    "geoclip_lamdong_v1": {
+      "count": 39,
+      "median_error_km": 0.309,
+      "mean_error_km": 9.481,
+      "best_of_top5_median_km": 0.0,
+      "acc_500m_pct": 56.41,
+      "acc_1km_pct": 58.97,
+      "acc_2_5km_pct": 66.67,
+      "acc_5km_pct": 76.92,
+      "poi_name_top1_pct": 38.46,
+      "poi_name_top5_pct": 74.36,
+      "median_latency_ms": 2330.6
+    },
+    "lamdong_unified_v3": {
+      "count": 39,
+      "median_error_km": 0.069,
+      "mean_error_km": 6.493,
+      "best_of_top5_median_km": 0.0,
+      "acc_500m_pct": 64.1,
+      "acc_1km_pct": 66.67,
+      "acc_2_5km_pct": 71.79,
+      "acc_5km_pct": 76.92,
+      "poi_name_top1_pct": 56.41,
+      "poi_name_top5_pct": 69.23,
+      "median_latency_ms": 4601.1
+    }
+  },
+  "blind_fb_real_lamdong": {
+    "num_images_total": 13,
+    "num_scored_confirmed": 10,
+    "num_needs_confirmation": 1,
+    "num_unlabeled_skipped": 2,
+    "confirmed_all": {
+      "count": 10,
+      "top1_pct": 30.0,
+      "top5_pct": 40.0,
+      "best_of_top5_median_km": 0.907,
+      "ood_blocked": 0
+    },
+    "needs_confirmation_only": {
+      "count": 1,
+      "top1_pct": 0.0,
+      "top5_pct": 0.0,
+      "best_of_top5_median_km": 12.441,
+      "ood_blocked": 0
+    },
+    "by_set": {
+      "blind_imagelamdong": {
+        "all": {
+          "count": 10,
+          "top1_pct": 30.0,
+          "top5_pct": 40.0,
+          "best_of_top5_median_km": 0.907,
+          "ood_blocked": 0
+        },
+        "by_group": {
+          "landmark": {
+            "count": 9,
+            "top1_pct": 33.33,
+            "top5_pct": 44.44,
+            "best_of_top5_median_km": 0.992,
+            "ood_blocked": 0
+          },
+          "cafe": {
+            "count": 0
+          },
+          "lodging": {
+            "count": 1,
+            "top1_pct": 0.0,
+            "top5_pct": 0.0,
+            "best_of_top5_median_km": 0.823,
+            "ood_blocked": 0
+          }
+        }
+      }
+    },
+    "ood_false_block_cafe_lodging": {
+      "count": 1,
+      "blocked": 0,
+      "pct": 0.0
+    },
+    "median_latency_ms": 4246.3,
+    "cases": [
+      {
+        "set": "blind_imagelamdong",
+        "eval_id": "LDBL_001",
+        "file_reference": "01k3wfa81edbhwf41qm8084asm.webp",
+        "group": "landmark",
+        "label_confidence": "confirmed",
+        "poi_name_ref": "ZooDoo Đà Lạt (Vườn thú & Cafe)",
+        "status": "SUGGESTIONS_ONLY",
+        "top1_name": "Old Jeep",
+        "top5_names": [
+          "Old Jeep",
+          "Tam Tham",
+          "Thung lũng Tình Yêu",
+          "Chùa Thanh Sơn - Bình Phước",
+          "Trung Hiue Coffee"
+        ],
+        "top1_hit": false,
+        "top5_hit": false,
+        "top1_err_km": 17.294,
+        "best5_err_km": 17.795,
+        "decision_source": "GEOCLIP_REGIONAL_RESCUE",
+        "venue_in_reference_bank": false,
+        "failure_reason": "VENUE_HAS_NO_REFERENCE_PHOTOS_IN_BANK"
+      },
+      {
+        "set": "blind_imagelamdong",
+        "eval_id": "LDBL_002",
+        "file_reference": "01k3wgsk1dq07gvp3e8tmvjtrm.webp",
+        "group": "landmark",
+        "label_confidence": "confirmed",
+        "poi_name_ref": "Thác Datanla",
+        "status": "SUGGESTIONS_ONLY",
+        "top1_name": "Thác Pongour",
+        "top5_names": [
+          "Thác Pongour",
+          "Núi Ban Ron",
+          "Ga Đà Lạt",
+          "Đèo Prenn",
+          "Thác Cây Cau"
+        ],
+        "top1_hit": false,
+        "top5_hit": false,
+        "top1_err_km": 31.016,
+        "best5_err_km": 3.501,
+        "decision_source": "VISUAL_ANCHOR_RESCUE",
+        "venue_in_reference_bank": true,
+        "failure_reason": "WRONG_AREA"
+      },
+      {
+        "set": "blind_imagelamdong",
+        "eval_id": "LDBL_004",
+        "file_reference": "01k3wh4xqh954qq6tezw3e1qts.webp",
+        "group": "landmark",
+        "label_confidence": "needs_confirmation",
+        "poi_name_ref": "Đồi chè Cầu Đất",
+        "status": "SUGGESTIONS_ONLY",
+        "top1_name": "Linh Quy Pháp Ấn",
+        "top5_names": [
+          "Linh Quy Pháp Ấn",
+          "Chùa Linh Quy Pháp Ấn",
+          "Tam Chau Restaurant",
+          "Bảo Tàng Lâm Đồng",
+          "Hồ Nam Phương"
+        ],
+        "top1_hit": false,
+        "top5_hit": false,
+        "top1_err_km": 94.843,
+        "best5_err_km": 12.441,
+        "decision_source": "GEOCLIP_REGIONAL_RESCUE",
+        "venue_in_reference_bank": false,
+        "failure_reason": "VENUE_HAS_NO_REFERENCE_PHOTOS_IN_BANK"
+      },
+      {
+        "set": "blind_imagelamdong",
+        "eval_id": "LDBL_005",
+        "file_reference": "936119406_29346624348363195_5543913174136733424_n.jpg",
+        "group": "lodging",
+        "label_confidence": "confirmed",
+        "poi_name_ref": "Hoa Đỏ Homestay",
+        "status": "SUGGESTIONS_ONLY",
+        "top1_name": "Hoàng lan tabilu dalat",
+        "top5_names": [
+          "Hoàng lan tabilu dalat",
+          "HongKong Quán",
+          "Quán Anh Tâm",
+          "The Sky Over Dalat",
+          "Bún bò Hạnh"
+        ],
+        "top1_hit": false,
+        "top5_hit": false,
+        "top1_err_km": 1.062,
+        "best5_err_km": 0.823,
+        "decision_source": "GEOCLIP_REGIONAL_RESCUE",
+        "venue_in_reference_bank": false,
+        "failure_reason": "RIGHT_AREA_WRONG_POI_NAME"
+      },
+      {
+        "set": "blind_imagelamdong",
+        "eval_id": "LDBL_006",
+        "file_reference": "cho-da-lat.jpg",
+        "group": "landmark",
+        "label_confidence": "confirmed",
+        "poi_name_ref": "Chợ Đà Lạt",
+        "status": "CONFIRMED_LOCAL_AREA",
+        "top1_name": "Chợ Đà Lạt",
+        "top5_names": [
+          "Chợ Đà Lạt",
+          "Chợ đêm Da Lat",
+          "Ca Phe Nguyen Chat",
+          "Vườn hoa thành phố Đà Lạt",
+          "Ga Đà Lạt"
+        ],
+        "top1_hit": true,
+        "top5_hit": true,
+        "top1_err_km": 0.0,
+        "best5_err_km": 0.0,
+        "decision_source": "VISUAL_ANCHOR_RESCUE",
+        "venue_in_reference_bank": true
+      },
+      {
+        "set": "blind_imagelamdong",
+        "eval_id": "LDBL_007",
+        "file_reference": "dia-diem-du-lich-da-lat-1.jpg",
+        "group": "landmark",
+        "label_confidence": "confirmed",
+        "poi_name_ref": "Quảng trường Lâm Viên",
+        "status": "SUGGESTIONS_ONLY",
+        "top1_name": "Biệt Thự Hằng Nga - Crazy House",
+        "top5_names": [
+          "Biệt Thự Hằng Nga - Crazy House",
+          "Chùa Lộc Uyển",
+          "Vòng Xoay Liên Khương",
+          "Thiên Vương Cổ Sát (Chùa Tàu)",
+          "Vườn hoa thành phố Đà Lạt"
+        ],
+        "top1_hit": false,
+        "top5_hit": false,
+        "top1_err_km": 1.402,
+        "best5_err_km": 1.285,
+        "decision_source": "GEOCLIP_REGIONAL_RESCUE",
+        "venue_in_reference_bank": true,
+        "failure_reason": "WRONG_AREA"
+      },
+      {
+        "set": "blind_imagelamdong",
+        "eval_id": "LDBL_009",
+        "file_reference": "dia-diem-du-lich-da-lat-4.jpg",
+        "group": "landmark",
+        "label_confidence": "confirmed",
+        "poi_name_ref": "Ga Đà Lạt",
+        "status": "SUGGESTIONS_ONLY",
+        "top1_name": "Ga Đà Lạt",
+        "top5_names": [
+          "Ga Đà Lạt",
+          "Trường Cao đẳng Sư phạm Đà Lạt",
+          "Ga Trại Mát",
+          "Tea Point 2",
+          "Ca phe chon Phu An"
+        ],
+        "top1_hit": true,
+        "top5_hit": true,
+        "top1_err_km": 0.0,
+        "best5_err_km": 0.0,
+        "decision_source": "VISUAL_ANCHOR_RESCUE",
+        "venue_in_reference_bank": true
+      },
+      {
+        "set": "blind_imagelamdong",
+        "eval_id": "LDBL_010",
+        "file_reference": "dia-diem-du-lich-da-lat-5.jpg",
+        "group": "landmark",
+        "label_confidence": "confirmed",
+        "poi_name_ref": "Nhà thờ Domaine de Marie",
+        "status": "SUGGESTIONS_ONLY",
+        "top1_name": "Nhà thờ Domaine de Marie",
+        "top5_names": [
+          "Nhà thờ Domaine de Marie",
+          "Ni Viện Tuệ Quang",
+          "Chùa Tâm Ấn",
+          "Quán cơm đồng tháp",
+          "Bảo Tàng Lâm Đồng"
+        ],
+        "top1_hit": true,
+        "top5_hit": true,
+        "top1_err_km": 0.0,
+        "best5_err_km": 0.0,
+        "decision_source": "VISUAL_ANCHOR_RESCUE",
+        "venue_in_reference_bank": true
+      },
+      {
+        "set": "blind_imagelamdong",
+        "eval_id": "LDBL_011",
+        "file_reference": "dia-diem-du-lich-da-lat-6.jpg",
+        "group": "landmark",
+        "label_confidence": "confirmed",
+        "poi_name_ref": "Nhà thờ Chính tòa Đà Lạt",
+        "status": "SUGGESTIONS_ONLY",
+        "top1_name": "Nhà thờ Domaine de Marie",
+        "top5_names": [
+          "Nhà thờ Domaine de Marie",
+          "Vườn dâu Công nghệ cao Bình Yên",
+          "Ga Đà Lạt",
+          "Ga Trại Mát",
+          "Nhà thờ Chính tòa Đà Lạt"
+        ],
+        "top1_hit": false,
+        "top5_hit": true,
+        "top1_err_km": 2.13,
+        "best5_err_km": 0.0,
+        "decision_source": "GEOCLIP_REGIONAL_RESCUE",
+        "venue_in_reference_bank": true,
+        "failure_reason": "CORRECT_IN_TOP5_NOT_TOP1"
+      },
+      {
+        "set": "blind_imagelamdong",
+        "eval_id": "LDBL_012",
+        "file_reference": "ho-xuan-huong.jpg",
+        "group": "landmark",
+        "label_confidence": "confirmed",
+        "poi_name_ref": "Hồ Xuân Hương",
+        "status": "SUGGESTIONS_ONLY",
+        "top1_name": "Dalat Palace Heritage Hotel",
+        "top5_names": [
+          "Dalat Palace Heritage Hotel",
+          "Du Parc Hotel Dalat",
+          "Cầu Trắng",
+          "Cầu Datanla",
+          "Chùa Khánh Vân"
+        ],
+        "top1_hit": false,
+        "top5_hit": false,
+        "top1_err_km": 0.992,
+        "best5_err_km": 0.992,
+        "decision_source": "VISUAL_ANCHOR_RESCUE",
+        "venue_in_reference_bank": true,
+        "failure_reason": "RIGHT_AREA_WRONG_POI_NAME"
+      },
+      {
+        "set": "blind_imagelamdong",
+        "eval_id": "LDBL_013",
+        "file_reference": "quang-truong-lam-vien.jpg",
+        "group": "landmark",
+        "label_confidence": "confirmed",
+        "poi_name_ref": "Quảng trường Lâm Viên",
+        "status": "SUGGESTIONS_ONLY",
+        "top1_name": "Ngã Ba Trung Tâm Lộc Quảng",
+        "top5_names": [
+          "Ngã Ba Trung Tâm Lộc Quảng",
+          "Công viên Đài tưởng niệm Liệt sĩ Bảo Lâm",
+          "Nhà thờ giáo xứ Tân Hà",
+          "Công Viên Bùng Binh Đồng Nai",
+          "Nhà Pháp gần tu viện bỏ hoang"
+        ],
+        "top1_hit": false,
+        "top5_hit": false,
+        "top1_err_km": 77.15,
+        "best5_err_km": 2.032,
+        "decision_source": "GEOCLIP_REGIONAL_RESCUE",
+        "venue_in_reference_bank": true,
+        "failure_reason": "WRONG_AREA"
+      }
+    ]
+  },
+  "cross_region_auto_routing": {
+    "lamdong_total": 39,
+    "lamdong_correct": 37,
+    "lamdong_acc_pct": 94.87,
+    "hcmc_total": 40,
+    "hcmc_correct": 36,
+    "hcmc_acc_pct": 90.0,
+    "overall_acc_pct": 92.41,
+    "median_auto_latency_ms": 4276.7,
+    "hcmc_auto_median_error_km": 1.316,
+    "misrouted_cases": [
+      {
+        "eval_id": "LD20_027",
+        "gt_region": "lamdong",
+        "routed": "hcmc",
+        "reason": "COMPOSITE_REGION_SCORE"
+      },
+      {
+        "eval_id": "LD20_037",
+        "gt_region": "lamdong",
+        "routed": "hcmc",
+        "reason": "COMPOSITE_REGION_SCORE"
+      },
+      {
+        "eval_id": "H20_001",
+        "gt_region": "hcmc",
+        "routed": "lamdong",
+        "reason": "COMPOSITE_REGION_SCORE"
+      },
+      {
+        "eval_id": "H20_016",
+        "gt_region": "hcmc",
+        "routed": "lamdong",
+        "reason": "COMPOSITE_REGION_SCORE"
+      },
+      {
+        "eval_id": "H20_022",
+        "gt_region": "hcmc",
+        "routed": "lamdong",
+        "reason": "COMPOSITE_REGION_SCORE"
+      },
+      {
+        "eval_id": "H20_030",
+        "gt_region": "hcmc",
+        "routed": "lamdong",
+        "reason": "COMPOSITE_REGION_SCORE"
+      }
+    ]
+  },
+  "memory_mb": {
+    "rss_mb": 4262.3,
+    "peak_rss_mb": 4393.7
+  },
+  "comparison": {
+    "before_source": "lamdong_v3_eval_results_before_v4_4.json",
+    "set_a_unified_v3": {
+      "median_error_km": {
+        "before": 0.027,
+        "after": 0.069
+      },
+      "mean_error_km": {
+        "before": 4.87,
+        "after": 6.493
+      },
+      "best_of_top5_median_km": {
+        "before": 0.0,
+        "after": 0.0
+      },
+      "acc_500m_pct": {
+        "before": 76.92,
+        "after": 64.1
+      },
+      "acc_1km_pct": {
+        "before": 79.49,
+        "after": 66.67
+      },
+      "acc_2_5km_pct": {
+        "before": 84.62,
+        "after": 71.79
+      },
+      "acc_5km_pct": {
+        "before": 89.74,
+        "after": 76.92
+      },
+      "poi_name_top1_pct": {
+        "before": 61.54,
+        "after": 56.41
+      },
+      "poi_name_top5_pct": {
+        "before": 82.05,
+        "after": 69.23
+      },
+      "median_latency_ms": {
+        "before": 4473.7,
+        "after": 4601.1
+      }
+    },
+    "set_a_latency_delta_pct": 2.85,
+    "set_c": {
+      "lamdong_acc_pct": {
+        "before": 94.87,
+        "after": 94.87
+      },
+      "hcmc_acc_pct": {
+        "before": 90.0,
+        "after": 90.0
+      },
+      "overall_acc_pct": {
+        "before": 92.41,
+        "after": 92.41
+      },
+      "hcmc_new_regressions": [],
+      "hcmc_fixed": []
+    }
+  },
+  "gates": {
+    "A_median_le_150m": true,
+    "A_top1_ge_65": false,
+    "A_top5_ge_85": false,
+    "B_ood_false_block_le_5": true,
+    "C_overall_ge_92": true,
+    "C_hcmc_zero_regression": true,
+    "latency_delta_le_15pct": true
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "ranking_version": "poi_v2_ranking_p4_unvalidated",
+  "rrf_k": 60,
+  "w_geo": 0.5,
+  "w_text": 0.5,
+  "places365_alpha": 0.15,
+  "neutral_categories": ["unknown", "other"],
+  "abstention": {
+    "threshold_status": "UNVALIDATED_P4_PREVIEW",
+    "min_geo_score_if_text_weak": -1.0,
+    "min_text_score_if_geo_weak": -1.0,
+    "ood_combined_max_geo": 0.05,
+    "ood_combined_max_text": 0.14
+  },
+  "notes": "Initial P4 preview defaults; dev tuning and locked thresholds occur in P5."
+}

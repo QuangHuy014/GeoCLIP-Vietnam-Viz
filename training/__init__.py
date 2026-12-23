@@ -1,0 +1,1 @@
+# GeoCLIP-HCMC training package

@@ -1,0 +1,119 @@
+{
+  "schema_version": "lamdong_split_audit_v1.0",
+  "region_id": "lamdong",
+  "inputs": {
+    "mapillary_rows": 18702,
+    "kartaview_rows": 1508,
+    "wikimedia_rows": 831,
+    "poi_centric_rows": 1163,
+    "removed_hard20_holdout_leakage": 1524,
+    "excluded_hard20_sequences_count": 6
+  },
+  "v3_split": {
+    "total_clean_rows": 20349,
+    "split_counts": {
+      "train": 17295,
+      "val": 1527,
+      "test": 1527
+    },
+    "unique_sequences": {
+      "train": 769,
+      "val": 63,
+      "test": 64
+    },
+    "sequence_overlap_count": 0,
+    "record_uid_overlap_count": 0,
+    "leakage_clean": true,
+    "source_breakdown": {
+      "train": {
+        "kartaview_v2": 1445,
+        "mapillary_v4": 15000,
+        "wikimedia_geosearch": 736,
+        "wikimedia_anchor": 114
+      },
+      "val": {
+        "mapillary_v4": 1464,
+        "wikimedia_anchor": 8,
+        "wikimedia_geosearch": 26,
+        "kartaview_v2": 29
+      },
+      "test": {
+        "mapillary_v4": 1424,
+        "wikimedia_geosearch": 69,
+        "kartaview_v2": 34
+      }
+    }
+  },
+  "geoclip_split": {
+    "total_clean_rows": 20349,
+    "split_counts": {
+      "train": 16279,
+      "val": 2035,
+      "test": 2035
+    },
+    "unique_sequences": {
+      "train": 723,
+      "val": 86,
+      "test": 87
+    },
+    "sequence_overlap_count": 0,
+    "record_uid_overlap_count": 0,
+    "leakage_clean": true,
+    "source_breakdown": {
+      "train": {
+        "mapillary_v4": 14652,
+        "kartaview_v2": 866,
+        "wikimedia_geosearch": 663,
+        "wikimedia_anchor": 98
+      },
+      "val": {
+        "mapillary_v4": 1894,
+        "wikimedia_geosearch": 84,
+        "wikimedia_anchor": 16,
+        "kartaview_v2": 41
+      },
+      "test": {
+        "kartaview_v2": 601,
+        "mapillary_v4": 1342,
+        "wikimedia_geosearch": 84,
+        "wikimedia_anchor": 8
+      }
+    }
+  },
+  "leakage_clean": true,
+  "coverage": {
+    "zone_counts": {
+      "dalat_core": 10554,
+      "baoloc_core": 3031,
+      "ql20_corridor_and_outer": 7095
+    },
+    "hard20_within_500m": {
+      "Quảng trường Lâm Viên": 117,
+      "Hồ Xuân Hương": 31,
+      "Ga Đà Lạt": 123,
+      "Chợ Đà Lạt": 228,
+      "Nhà thờ Domaine de Marie": 24,
+      "Thiền Viện Trúc Lâm": 193,
+      "Hồ Tuyền Lâm": 130,
+      "Thác Datanla": 99,
+      "Đồi chè Cầu Đất": 1,
+      "Dinh III Bảo Đại": 37,
+      "Núi Lang Biang": 3,
+      "Thác Đambri": 5,
+      "Đèo Bảo Lộc": 2,
+      "Chợ Bảo Lộc": 7,
+      "Biệt Thự Hằng Nga": 68,
+      "Thác Pongour": 2,
+      "Thác Voi": 34,
+      "Đèo Prenn": 103,
+      "Đèo D'Ran": 0,
+      "Vườn hoa thành phố Đà Lạt": 173
+    },
+    "hard20_covered_count_ge_1": 19
+  },
+  "cdn_probe_train": {
+    "probed": 25,
+    "reachable": 24,
+    "reachable_pct": 96.0
+  }
+}

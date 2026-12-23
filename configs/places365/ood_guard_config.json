@@ -1,0 +1,29 @@
+{
+  "ood_guard_version": "ood_guard_2a_v1.0",
+  "tuned_on": "eval_manifest_dev.csv (N=58)",
+  "negative_prompts": [
+    "a close-up photo of food or a drink on a plate or table",
+    "a close-up photo of a pet, dog, cat, or animal",
+    "a close-up photo of a consumer product, gadget, shoe, watch, or object",
+    "a computer screenshot, logo, or graphic illustration"
+  ],
+  "positive_anchor_prompts": [
+    "a photo of a tourist landmark, temple, bridge, cafe, restaurant, hotel, or street in Vietnam"
+  ],
+  "thresholds": {
+    "clip_neg_hard_max": 0.19,
+    "clip_neg_margin_min": 0.08,
+    "clip_neg_margin_max_mapped_mass": 0.25,
+    "unmapped_scene_max_mapped_mass": 0.22,
+    "unmapped_scene_max_cat_text": 0.24,
+    "foreign_geo_min_out_vn_top5": 5,
+    "foreign_geo_min_global_max": 0.44,
+    "foreign_geo_min_margin_over_vn": 0.11
+  },
+  "vietnam_bounds": {
+    "lat_min": 7.5,
+    "lat_max": 24.0,
+    "lon_min": 101.5,
+    "lon_max": 113.0
+  }
+}

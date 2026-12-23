@@ -1,0 +1,16 @@
+{
+  "catalog_version": "v2_8a77f63ed007",
+  "catalog_content_sha256": "8a77f63ed00712a9fd5f1f1989015f43dac3b228e8430ba9a326cacb7de1a5b9",
+  "prompt_version": "poi_text_prompt_v2.0",
+  "template_mode": "name_category_trusted_desc",
+  "clip_model_name": "openai/clip-vit-large-patch14",
+  "num_rows": 26353,
+  "dim": 768,
+  "dtype": "float32",
+  "l2_normalized": true,
+  "build_sec": 314.39,
+  "artifacts": {
+    "text_embeddings.npy": "57126fcb41621b8d03ccaabf4864c62e96b939928010d3b045c4867dfe67de3f",
+    "poi_ids.json": "7c0738f6c99136c270f4fd7da5b54d6deef9622ea8c2be7f6a24b7e63e36aed4"
+  }
+}

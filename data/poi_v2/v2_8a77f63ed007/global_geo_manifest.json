@@ -1,0 +1,13 @@
+{
+  "global_ref_version": "geoclip_global_100k_v1.0",
+  "num_rows": 94123,
+  "dim": 512,
+  "dtype": "float32",
+  "source_csv_sha256": "239d2f0b1077756e75a1205a5352f69d259327740ca774a74e7cd634992bca51",
+  "location_weights_sha256": "94b80ae3af89fca78539e129dd2929d321247f5ceeeb0a31bc2c31041a253394",
+  "build_sec": 11.17,
+  "artifacts": {
+    "global_geo_ref.npy": "a7ec9794abc871858f350dc35f250ed06cf8a138509260287503d999c78327f3",
+    "global_geo_coords.npy": "a6455c6ad11d9ca793bf691e088ecb687146df1200ef50c720ce6dae1b04eeef"
+  }
+}

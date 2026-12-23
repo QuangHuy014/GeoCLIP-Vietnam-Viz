@@ -1,0 +1,131 @@
+{
+  "schema_version": "geoclip_lamdong_v1.0",
+  "region_id": "lamdong",
+  "clip_model_name": "openai/clip-vit-large-patch14",
+  "sigmas": [
+    1.0,
+    16.0,
+    256.0,
+    2048.0,
+    8192.0
+  ],
+  "gallery_points": 26495,
+  "train_samples": 15413,
+  "val_samples": 1994,
+  "test_samples": 1434,
+  "best_epoch": 10,
+  "base_test_metrics": {
+    "count": 1434,
+    "mean_error_km": 42.28,
+    "median_error_km": 30.98,
+    "acc_500m": 0.21,
+    "acc_1km": 0.28,
+    "acc_2_5km": 2.44,
+    "acc_5km": 5.44
+  },
+  "lamdong_test_metrics": {
+    "count": 1434,
+    "mean_error_km": 13.18,
+    "median_error_km": 2.81,
+    "acc_500m": 15.13,
+    "acc_1km": 24.55,
+    "acc_2_5km": 46.44,
+    "acc_5km": 60.88
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 3.6356,
+      "count": 1994,
+      "mean_error_km": 13.14,
+      "median_error_km": 8.29,
+      "acc_500m": 5.32,
+      "acc_1km": 9.78,
+      "acc_2_5km": 27.28,
+      "acc_5km": 39.52
+    },
+    {
+      "epoch": 5,
+      "loss": 0.6998,
+      "count": 1994,
+      "mean_error_km": 11.79,
+      "median_error_km": 8.37,
+      "acc_500m": 9.13,
+      "acc_1km": 12.09,
+      "acc_2_5km": 29.79,
+      "acc_5km": 41.73
+    },
+    {
+      "epoch": 10,
+      "loss": 0.27,
+      "count": 1994,
+      "mean_error_km": 12.86,
+      "median_error_km": 8.79,
+      "acc_500m": 8.93,
+      "acc_1km": 14.24,
+      "acc_2_5km": 29.69,
+      "acc_5km": 40.22
+    },
+    {
+      "epoch": 15,
+      "loss": 0.1401,
+      "count": 1994,
+      "mean_error_km": 12.16,
+      "median_error_km": 8.63,
+      "acc_500m": 8.78,
+      "acc_1km": 12.99,
+      "acc_2_5km": 29.04,
+      "acc_5km": 40.42
+    },
+    {
+      "epoch": 20,
+      "loss": 0.09,
+      "count": 1994,
+      "mean_error_km": 13.6,
+      "median_error_km": 8.61,
+      "acc_500m": 8.68,
+      "acc_1km": 12.59,
+      "acc_2_5km": 27.73,
+      "acc_5km": 39.17
+    },
+    {
+      "epoch": 25,
+      "loss": 0.0671,
+      "count": 1994,
+      "mean_error_km": 13.58,
+      "median_error_km": 8.53,
+      "acc_500m": 9.03,
+      "acc_1km": 13.14,
+      "acc_2_5km": 28.84,
+      "acc_5km": 38.62
+    },
+    {
+      "epoch": 30,
+      "loss": 0.0563,
+      "count": 1994,
+      "mean_error_km": 13.95,
+      "median_error_km": 8.64,
+      "acc_500m": 8.63,
+      "acc_1km": 12.89,
+      "acc_2_5km": 29.09,
+      "acc_5km": 39.82
+    },
+    {
+      "epoch": 35,
+      "loss": 0.0513,
+      "count": 1994,
+      "mean_error_km": 13.81,
+      "median_error_km": 8.65,
+      "acc_500m": 8.78,
+      "acc_1km": 13.04,
+      "acc_2_5km": 29.29,
+      "acc_5km": 39.52
+    }
+  ],
+  "artifacts": {
+    "image_encoder_mlp_lamdong.pth": "dfd10eae9b953e6e5ddc134dd95ce6a1b1475410c1e36de14c26b87df530eabc",
+    "location_encoder_lamdong.pth": "abb979301bea5325544bfa730a127157b57121240b850c4d83d24a407a3ca29f",
+    "lamdong_gps_coords.npy": "17d47ef47a53a7ed7bed5f4c7372ddf6f7cdbbf99ab52bf4a7ffdab31dff63a9",
+    "lamdong_geo_embeddings.npy": "4a656b6c6b0ef7114812488fc4412ea74a1101cc0a3c41c86b4cc8c7a089a6d0"
+  }
+}

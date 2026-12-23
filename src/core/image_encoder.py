@@ -18,7 +18,9 @@ class StandaloneImageEncoder(nn.Module):
     def __init__(self,
                  model_name: str = "openai/clip-vit-large-patch14",
                  mlp_weights_path: str = None,
-                 device: str = None):
+                 device: str = None,
+                 offline: bool = False,
+                 require_pretrained_mlp: bool = False):
         super(StandaloneImageEncoder, self).__init__()
 
         # 1. Tự động xác định thiết bị (cuda nếu có, không thì cpu)
@@ -26,10 +28,12 @@ class StandaloneImageEncoder(nn.Module):
             self.device = "cuda" if torch.cuda.is_available() else "cpu"
         else:
             self.device = device
+        self.model_name = model_name
+        self.offline = offline
 
         # 2. Tải Backbone CLIP và bộ xử lý ảnh từ HuggingFace
-        self.CLIP = CLIPModel.from_pretrained(model_name).to(self.device)
-        self.image_processor = AutoProcessor.from_pretrained(model_name)
+        self.CLIP = CLIPModel.from_pretrained(model_name, local_files_only=offline).to(self.device)
+        self.image_processor = AutoProcessor.from_pretrained(model_name, local_files_only=offline)
 
         # 3. Định nghĩa mạng MLP chiếu từ 768 chiều -> 512 chiều
         self.mlp = nn.Sequential(
@@ -39,10 +43,16 @@ class StandaloneImageEncoder(nn.Module):
         ).to(self.device)
 
         # 4. Tự động nạp trọng số pretrained nếu có đường dẫn
+        self.mlp_loaded = False
         if mlp_weights_path and os.path.exists(mlp_weights_path):
-            state_dict = torch.load(mlp_weights_path, map_location=self.device)
-            self.mlp.load_state_dict(state_dict)
+            state_dict = torch.load(mlp_weights_path, map_location=self.device, weights_only=True)
+            self.mlp.load_state_dict(state_dict, strict=True)
+            self.mlp_loaded = True
             print(f"[ImageEncoder] Loaded MLP weights from: {mlp_weights_path}")
+        elif require_pretrained_mlp:
+            raise FileNotFoundError(
+                f"Required pretrained GeoCLIP MLP weights not found: {mlp_weights_path}"
+            )
 
         # 5. Đóng băng (Freeze) CLIP để không tính gradient (tiết kiệm RAM & chạy nhanh)
         for param in self.CLIP.parameters():
@@ -56,20 +66,30 @@ class StandaloneImageEncoder(nn.Module):
         pixel_values = self.image_processor(images=image, return_tensors="pt")["pixel_values"]
         return pixel_values.to(self.device)
 
+    def _extract_clip_projected(self, pixel_values: torch.Tensor) -> torch.Tensor:
+        """Extract raw projected 768D CLIP image feature from a single vision forward."""
+        x = self.CLIP.get_image_features(pixel_values=pixel_values)
+        if not isinstance(x, torch.Tensor):
+            x = getattr(x, "image_embeds", getattr(x, "pooler_output", x[0]))
+        return x
+
+    def encode_dual(self, pixel_values: torch.Tensor):
+        """
+        Single CLIP vision forward returning:
+          - z_clip: L2-normalized projected CLIP feature (B, 768)
+          - z_geo_raw: GeoCLIP MLP output (B, 512) matching forward() parity
+        """
+        clip_proj = self._extract_clip_projected(pixel_values)
+        z_clip = torch.nn.functional.normalize(clip_proj.float(), p=2, dim=-1)
+        z_geo_raw = self.mlp(clip_proj)
+        return z_clip, z_geo_raw
+
     def forward(self, pixel_values: torch.Tensor) -> torch.Tensor:
         """
         Forward pass: Tensor ảnh (1, 3, 224, 224) -> Vector đặc trưng (1, 512)
         """
-        # 1. Trích xuất đặc trưng thị giác từ CLIP (768 chiều)
-        x = self.CLIP.get_image_features(pixel_values=pixel_values)
-
-        # 2. Xử lý tương thích nếu HuggingFace trả về class BaseModelOutputWithPooling
-        if not isinstance(x, torch.Tensor):
-            x = getattr(x, "image_embeds", getattr(x, "pooler_output", x[0]))
-
-        # 3. Đưa qua mạng MLP chiếu về 512 chiều
-        x = self.mlp(x)
-        return x
+        clip_proj = self._extract_clip_projected(pixel_values)
+        return self.mlp(clip_proj)
 
 
 # ==============================================================================

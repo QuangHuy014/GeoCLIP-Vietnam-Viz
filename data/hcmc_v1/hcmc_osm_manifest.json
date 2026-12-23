@@ -1,0 +1,70 @@
+{
+  "schema_version": "hcmc_osm_overlay_v1.0",
+  "bounds": {
+    "lat_min": 10.69,
+    "lat_max": 10.89,
+    "lon_min": 106.59,
+    "lon_max": 106.82
+  },
+  "raw_elements_fetched": 3127,
+  "dedup_active_pois": 2573,
+  "category_counts": {
+    "landmark": 856,
+    "religious": 788,
+    "architecture": 536,
+    "park": 183,
+    "market": 177,
+    "public_space": 33
+  },
+  "key_landmark_spot_checks": {
+    "thanh đa": [
+      "Cầu Kinh Thanh Đa",
+      "Cầu Kinh Thanh Đa",
+      "Cư xá Thanh Đa",
+      "Công viên Thanh Đa",
+      "Công viên bờ sông Thanh Đa"
+    ],
+    "gia định": [
+      "Nhà thờ Gia Định",
+      "Công viên Gia Định",
+      "Nhà thờ Tin Lành Gia Định"
+    ],
+    "con rùa": [
+      "Hồ Con Rùa"
+    ],
+    "bà chiểu": [
+      "Chợ Bà Chiểu"
+    ],
+    "tao đàn": [
+      "Miếu Năm Bà Ngũ Hành Tao Đàn",
+      "Công viên Tao Đàn"
+    ],
+    "cầu mống": [
+      "Cầu Mống"
+    ],
+    "bạch đằng": [
+      "Công viên Bến Bạch Đằng",
+      "Trần Bạch Đằng",
+      "Trần Bạch Đằng",
+      "Giáo xứ Bạch Đằng",
+      "Bạch Đằng"
+    ],
+    "ba son": [
+      "Cầu Ba Son",
+      "Xưởng đóng tàu Ba Son",
+      "Cầu Ba Son",
+      "Chung cư Ba Son",
+      "Bến Ba Son"
+    ],
+    "thủ thiêm": [
+      "Chung cư 1ha Thủ Thiêm",
+      "Chung cư Thủ Thiêm Xanh",
+      "Nhà thờ Tin Lành Thủ Thiêm",
+      "Đường sắt Thủ Thiêm-Long Thành",
+      "Cầu Thủ Thiêm"
+    ]
+  },
+  "artifacts": {
+    "hcmc_osm_pois.jsonl": "c1c2e563adb9911649c540f3cf78bb1b77256faefcc48ba35838b3f026fd01b6"
+  }
+}

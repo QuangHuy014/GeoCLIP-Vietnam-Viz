@@ -1,0 +1,73 @@
+{
+  "config_version": "hcmc_training_v1.0",
+  "region_name": "TP. Hồ Chí Minh (Core Urban + Thủ Đức)",
+  "bounds": {
+    "lat_min": 10.69,
+    "lat_max": 10.89,
+    "lon_min": 106.59,
+    "lon_max": 106.82
+  },
+  "mapillary": {
+    "bbox_step_deg": 0.02,
+    "max_bbox_area_deg2": 0.009,
+    "limit_per_cell": 500,
+    "balance_cell_deg": 0.00135,
+    "max_per_balance_cell": 20,
+    "angle_bins": 4,
+    "target_total_images": 25000,
+    "reject_is_pano": true,
+    "fields": "id,sequence,computed_geometry,geometry,compass_angle,captured_at,is_pano,thumb_1024_url,thumb_2048_url"
+  },
+  "wikimedia": {
+    "coord_step_deg": 0.025,
+    "gsradius_m": 2000,
+    "gslimit": 50,
+    "target_total_images": 2000,
+    "license_whitelist": [
+      "CC0",
+      "Public domain",
+      "CC BY 2.0",
+      "CC BY 2.5",
+      "CC BY 3.0",
+      "CC BY 4.0",
+      "CC BY-SA 2.0",
+      "CC BY-SA 2.5",
+      "CC BY-SA 3.0",
+      "CC BY-SA 4.0"
+    ]
+  },
+  "split": {
+    "seed": 42,
+    "train_ratio": 0.8,
+    "val_ratio": 0.1,
+    "test_ratio": 0.1,
+    "wikimedia_cluster_deg": 0.001
+  },
+  "model": {
+    "clip_model_name": "openai/clip-vit-large-patch14",
+    "base_sigmas": [1.0, 16.0, 256.0],
+    "hcmc_high_sigmas": [2048.0, 8192.0],
+    "embed_dim": 512
+  },
+  "v3_data": {
+    "mapillary_fine_step_deg": 0.01,
+    "mapillary_limit_per_cell": 1000,
+    "mapillary_max_pages": 2,
+    "mapillary_target_total": 40000,
+    "hard20_focus_half_deg": 0.006,
+    "hard20_focus_step_deg": 0.003,
+    "balance_cell_deg": 0.00072,
+    "max_per_balance_cell": 10,
+    "angle_bins": 4,
+    "kartaview_step_deg": 0.015,
+    "kartaview_items_per_page": 100,
+    "kartaview_max_pages": 3,
+    "kartaview_target_total": 25000,
+    "v3_split": {
+      "seed": 42,
+      "train_ratio": 0.85,
+      "val_ratio": 0.075,
+      "test_ratio": 0.075
+    }
+  }
+}

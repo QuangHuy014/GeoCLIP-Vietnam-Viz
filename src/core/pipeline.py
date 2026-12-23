@@ -24,14 +24,16 @@ if hasattr(sys.stdout, 'reconfigure'):
 from src.core.image_encoder import StandaloneImageEncoder
 from src.core.matcher import CosineMatcher
 from src.core.location_encoder import LocationEncoder
+from src.core.ocr_extractor import SignboardOCRExtractor
+from src.retrieval.hybrid_retriever import HybridPOIRetriever
 
 class GeoCLIPService:
-    def __init__(self, root_dir: str = None, scope: str = "vietnam"):
+    def __init__(self, root_dir: str = None, scope: str = "vietnam", catalog_version: str = "v2_8a77f63ed007", variant: str = "B", offline: bool = True):
         """
         Khởi tạo GeoCLIP Service.
         Args:
             root_dir: Đường dẫn thư mục gốc của dự án.
-            scope: 'vietnam' (Chuyên biệt Việt Nam) hoặc 'global' (Toàn cầu 100K).
+            scope: 'vietnam_poi_v2', 'pilot_pn_gv', 'vietnam_iconic', 'vietnam_all', 'vietnam' hoặc 'global'.
         """
         if root_dir is None:
             root_dir = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -41,10 +43,26 @@ class GeoCLIPService:
         self.data_dir = os.path.join(root_dir, "data")
         self.device = "cuda" if torch.cuda.is_available() else "cpu"
         self.scope = scope.lower()
+        self.v2_service = None
+
+        if self.scope in ["vietnam_poi_v2", "poi_v2"]:
+            from src.retrieval.poi_v2_service import VietnamPOIRetrievalService
+            self.v2_service = VietnamPOIRetrievalService(
+                root_dir=self.root_dir,
+                catalog_version=catalog_version,
+                variant=variant,
+                offline=offline,
+                device=self.device,
+            )
+            self.hybrid_retriever = None
+            self.ocr_extractor = None
+            return
         
         # 1. Nạp các mô hình AI Backbone
         self._load_model()
-        
+        self.hybrid_retriever = None
+        self.ocr_extractor = None
+
         # 2. Nạp dữ liệu tọa độ và tiền tính toán Location Embeddings (RAM Caching)
         self._load_gps_gallery()
 
@@ -72,8 +90,38 @@ class GeoCLIPService:
 
     def _load_gps_gallery(self):
         """
-        Nạp tập tọa độ tương ứng theo chế độ: 'vietnam_iconic', 'vietnam_all', 'vietnam' hoặc 'global'
+        Nạp tập tọa độ tương ứng theo chế độ: 'pilot_pn_gv', 'vietnam_iconic', 'vietnam_all', 'vietnam' hoặc 'global'
         """
+        if self.scope in ["pilot_pn_gv", "pn_gv", "phu_nhuan_go_vap"]:
+            pilot_dir = os.path.join(self.data_dir, "pilot_pn_gv")
+            sqlite_path = os.path.join(pilot_dir, "poi_pn_gv.sqlite")
+            csv_path = os.path.join(pilot_dir, "poi_pn_gv.csv")
+            if not os.path.exists(sqlite_path):
+                raise FileNotFoundError(f"Không tìm thấy Pilot SQLite snapshot: {sqlite_path}")
+
+            self.metadata_df = pd.read_csv(csv_path).reset_index(drop=True) if os.path.exists(csv_path) else pd.DataFrame()
+            self.gps_gallery = (
+                torch.tensor(self.metadata_df[["lat", "lon"]].values, dtype=torch.float32)
+                if not self.metadata_df.empty
+                else torch.empty((0, 2), dtype=torch.float32)
+            )
+            geo_pt = os.path.join(pilot_dir, "geo_index.pt")
+            vis_pt = os.path.join(pilot_dir, "visual_index.pt")
+            geo_data = torch.load(geo_pt, map_location="cpu") if os.path.exists(geo_pt) else {}
+            vis_data = torch.load(vis_pt, map_location="cpu") if os.path.exists(vis_pt) else {}
+
+            self.ocr_extractor = SignboardOCRExtractor()
+            self.hybrid_retriever = HybridPOIRetriever(
+                sqlite_path=sqlite_path,
+                visual_embeddings=vis_data.get("embeddings"),
+                visual_poi_ids=vis_data.get("poi_ids"),
+                geo_embeddings=geo_data.get("embeddings"),
+                geo_poi_ids=geo_data.get("poi_ids"),
+            )
+            self.location_features = geo_data.get("embeddings", torch.empty((0, 512))).to(self.device)
+            print(f"[GeoCLIPService] Pilot PN-GV Hybrid Mode Ready! POIs: {len(self.gps_gallery):,}")
+            return
+
         if self.scope in ["vietnam_iconic", "iconic"]:
             vn_csv = os.path.join(self.data_dir, "vietnam_landmarks_iconic.csv")
             if not os.path.exists(vn_csv):
@@ -115,11 +163,21 @@ class GeoCLIPService:
         self.location_features = torch.cat(loc_features_list, dim=0).to(self.device)
         print(f"[GeoCLIPService] Location Embeddings Ready! Matrix Shape: {self.location_features.shape}")
 
-    def predict(self, image_input, top_k: int = 5) -> List[Dict]:
+    def predict(
+        self,
+        image_input,
+        top_k: int = 5,
+        ocr_text: str = None,
+        hint_district: str = None,
+        variant: str = None,
+    ):
         """
         Dự đoán Top-K tọa độ GPS cho 1 bức ảnh đầu vào (Đường dẫn str hoặc PIL Image)
         Thời gian suy luận: ~0.005s
         """
+        if getattr(self, "v2_service", None) is not None:
+            return self.v2_service.predict(image_input, top_k=top_k, variant=variant)
+
         # 1. Đọc và tiền xử lý ảnh
         if isinstance(image_input, str):
             if not os.path.exists(image_input):
@@ -130,7 +188,27 @@ class GeoCLIPService:
 
         pixel_values = self.image_encoder.preprocess_image(image)
 
-        # 2. Trích xuất đặc trưng ảnh & So khớp Cosine siêu tốc với ma trận đã tiền tính toán
+        # 2. Nếu đang chạy chế độ Pilot Hybrid (Phú Nhuận - Gò Vấp), dùng HybridPOIRetriever
+        if self.hybrid_retriever is not None:
+            with torch.no_grad():
+                image_features = self.image_encoder(pixel_values).cpu()
+            extracted_ocr = ocr_text if ocr_text is not None else (
+                self.ocr_extractor.extract_text(image) if self.ocr_extractor else ""
+            )
+            hybrid_out = self.hybrid_retriever.retrieve(
+                image_embedding=image_features,
+                ocr_text=extracted_ocr,
+                geo_embedding=image_features,
+                hint_district=hint_district,
+                top_k=top_k,
+            )
+            preds = hybrid_out["predictions"]
+            for p in preds:
+                p["expected_error_meters"] = hybrid_out["expected_error"]["expected_error_meters"]
+                p["accuracy_tier"] = hybrid_out["expected_error"]["accuracy_tier"]
+            return preds
+
+        # 3. Trích xuất đặc trưng ảnh & So khớp Cosine siêu tốc với ma trận đã tiền tính toán (Legacy modes)
         with torch.no_grad():
             image_features = self.image_encoder(pixel_values)
 

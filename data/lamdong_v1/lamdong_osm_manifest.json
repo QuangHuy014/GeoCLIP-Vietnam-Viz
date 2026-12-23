@@ -1,0 +1,53 @@
+{
+  "schema_version": "lamdong_osm_overlay_v1.0",
+  "region_id": "lamdong",
+  "province_name": "Tỉnh Lâm Đồng",
+  "bounds": {
+    "lat_min": 11.2,
+    "lat_max": 12.35,
+    "lon_min": 107.25,
+    "lon_max": 108.75
+  },
+  "zone_raw_elements": {
+    "dalat_core": 995,
+    "baoloc_core": 193,
+    "ql20_corridor_landmarks": 176,
+    "province_scenic_indexed": 56
+  },
+  "osm_dedup_active_pois": 1229,
+  "catalog_v2_subset_pois": 1085,
+  "combined_clean_pois": 1803,
+  "combined_formatted_address_count": 1803,
+  "osm_category_counts": {
+    "cafe": 305,
+    "hotel_or_resort": 230,
+    "viewpoint": 227,
+    "homestay": 172,
+    "religious": 116,
+    "landmark": 104,
+    "park": 39,
+    "market": 23,
+    "museum": 11,
+    "public_space": 2
+  },
+  "combined_category_counts": {
+    "cafe": 395,
+    "restaurant": 343,
+    "hotel_or_resort": 275,
+    "viewpoint": 244,
+    "homestay": 191,
+    "religious": 135,
+    "landmark": 106,
+    "park": 38,
+    "market": 25,
+    "attraction": 23,
+    "museum": 15,
+    "cultural_center": 10,
+    "public_space": 2,
+    "entertainment": 1
+  },
+  "artifacts": {
+    "lamdong_osm_pois.jsonl": "d879adc55cbb36d8766fa54544ca8db7f9d43a4248a33ba489bc2b3c54e228ff",
+    "lamdong_catalog_v2_subset.jsonl": "5d260e27296b53bbe1114cfb7ff0f5b3212f80feae04de3188b19f2ec138b494"
+  }
+}

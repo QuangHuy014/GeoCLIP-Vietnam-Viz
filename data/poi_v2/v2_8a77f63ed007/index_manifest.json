@@ -1,0 +1,18 @@
+{
+  "catalog_version": "v2_8a77f63ed007",
+  "catalog_content_sha256": "8a77f63ed00712a9fd5f1f1989015f43dac3b228e8430ba9a326cacb7de1a5b9",
+  "taxonomy_version": "poi_taxonomy_v2.0",
+  "prompt_version": "poi_text_prompt_v2.0",
+  "template_mode": "name_category_trusted_desc",
+  "clip_model_name": "openai/clip-vit-large-patch14",
+  "location_weights_sha256": "94b80ae3af89fca78539e129dd2929d321247f5ceeeb0a31bc2c31041a253394",
+  "num_rows": 26353,
+  "text_dim": 768,
+  "geo_dim": 512,
+  "artifacts": {
+    "catalog.jsonl": "8a1bebffcd9e097b1c8fdc42dae7057bbd2d394546ad1091f1a6baa246abab46",
+    "poi_ids.json": "7c0738f6c99136c270f4fd7da5b54d6deef9622ea8c2be7f6a24b7e63e36aed4",
+    "text_embeddings.npy": "57126fcb41621b8d03ccaabf4864c62e96b939928010d3b045c4867dfe67de3f",
+    "geo_embeddings.npy": "5a0048b0c333c8e7bf6166341cdf606ff09245940819f8babfccb9a4f90a73df"
+  }
+}

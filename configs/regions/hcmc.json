@@ -1,0 +1,87 @@
+{
+  "schema_version": "region_config_v1.0",
+  "region_id": "hcmc",
+  "region_name": "TP. Hồ Chí Minh (Core Urban + Thủ Đức)",
+  "province_name": "TP. Hồ Chí Minh",
+  "province_aliases": [
+    "ho chi minh",
+    "ho chi minh city",
+    "tp ho chi minh",
+    "tp. ho chi minh",
+    "thanh pho ho chi minh",
+    "tphcm",
+    "tp.hcm",
+    "hcmc",
+    "sai gon",
+    "saigon"
+  ],
+  "bounds": {
+    "lat_min": 10.69,
+    "lat_max": 10.89,
+    "lon_min": 106.59,
+    "lon_max": 106.82
+  },
+  "zones": [
+    {
+      "zone_id": "hcmc_urban",
+      "name": "TP.HCM Nội thành + TP. Thủ Đức",
+      "lat_min": 10.69,
+      "lat_max": 10.89,
+      "lon_min": 106.59,
+      "lon_max": 106.82,
+      "step_deg": 0.01
+    }
+  ],
+  "admin_resolution": {
+    "infer_radius_km": 1.8,
+    "centroid_max_km": 12.0,
+    "numeric_district_prefix": "Quận "
+  },
+  "admin_units": [
+    {"name": "Quận 1", "aliases": ["district 1", "quan 1", "q1", "q.1", "1"], "centroids": [[10.7757, 106.7004]]},
+    {"name": "Quận 2", "aliases": ["district 2", "quan 2", "q2", "q.2", "2"], "centroids": []},
+    {"name": "Quận 3", "aliases": ["district 3", "quan 3", "q3", "q.3", "3"], "centroids": [[10.7844, 106.6844]]},
+    {"name": "Quận 4", "aliases": ["district 4", "quan 4", "q4", "q.4", "4"], "centroids": [[10.7578, 106.7013]]},
+    {"name": "Quận 5", "aliases": ["district 5", "quan 5", "q5", "q.5", "5"], "centroids": [[10.7540, 106.6634]]},
+    {"name": "Quận 6", "aliases": ["district 6", "quan 6", "q6", "q.6", "6"], "centroids": [[10.7481, 106.6352]]},
+    {"name": "Quận 7", "aliases": ["district 7", "quan 7", "q7", "q.7", "7"], "centroids": [[10.7340, 106.7216]]},
+    {"name": "Quận 8", "aliases": ["district 8", "quan 8", "q8", "q.8", "8"], "centroids": [[10.7241, 106.6286]]},
+    {"name": "Quận 9", "aliases": ["district 9", "quan 9", "q9", "q.9", "9"], "centroids": []},
+    {"name": "Quận 10", "aliases": ["district 10", "quan 10", "q10", "q.10", "10"], "centroids": [[10.7746, 106.6679]]},
+    {"name": "Quận 11", "aliases": ["district 11", "quan 11", "q11", "q.11", "11"], "centroids": [[10.7629, 106.6501]]},
+    {"name": "Quận 12", "aliases": ["district 12", "quan 12", "q12", "q.12", "12"], "centroids": [[10.8672, 106.6413]]},
+    {"name": "TP. Thủ Đức", "aliases": ["thu duc", "quan thu duc", "tp thu duc", "thanh pho thu duc", "thu duc city", "thu duc district"], "centroids": [[10.8494, 106.7717], [10.7872, 106.7498], [10.8428, 106.8287]]},
+    {"name": "Quận Bình Thạnh", "aliases": ["binh thanh", "quan binh thanh", "binh thanh district"], "centroids": [[10.8106, 106.7091]]},
+    {"name": "Quận Gò Vấp", "aliases": ["go vap", "quan go vap", "go vap district"], "centroids": [[10.8387, 106.6653]]},
+    {"name": "Quận Phú Nhuận", "aliases": ["phu nhuan", "quan phu nhuan", "phu nhuan district"], "centroids": [[10.7992, 106.6803]]},
+    {"name": "Quận Tân Bình", "aliases": ["tan binh", "quan tan binh", "tan binh district"], "centroids": [[10.8015, 106.6526]]},
+    {"name": "Quận Tân Phú", "aliases": ["tan phu", "quan tan phu", "tan phu district"], "centroids": [[10.7900, 106.6282]]},
+    {"name": "Quận Bình Tân", "aliases": ["binh tan", "quan binh tan", "binh tan district"], "centroids": [[10.7652, 106.6038]]},
+    {"name": "Huyện Bình Chánh", "aliases": ["binh chanh", "huyen binh chanh", "binh chanh district"], "centroids": [[10.7202, 106.5637], [10.8112, 106.5570]]},
+    {"name": "Huyện Hóc Môn", "aliases": ["hoc mon", "huyen hoc mon", "hoc mon district"], "centroids": [[10.8842, 106.5920]]},
+    {"name": "Huyện Củ Chi", "aliases": ["cu chi", "huyen cu chi", "cu chi district"], "centroids": [[11.0066, 106.5132]]},
+    {"name": "Huyện Nhà Bè", "aliases": ["nha be", "huyen nha be", "nha be district"], "centroids": [[10.6952, 106.7049]]},
+    {"name": "Huyện Cần Giờ", "aliases": ["can gio", "huyen can gio", "can gio district"], "centroids": [[10.5082, 106.8635]]}
+  ],
+  "paths": {
+    "osm_pois_jsonl": "data/hcmc_v1/hcmc_osm_pois.jsonl",
+    "catalog_subset_jsonl": "data/hcmc_v1/hcmc_catalog_v2_subset.jsonl",
+    "anchor_pois_json": "configs/places365/hcmc_anchor_pois.json",
+    "geoclip_weights_dir": "weights/geoclip_hcmc",
+    "v3_weights_dir": "weights/hcmc_v3",
+    "training_config_json": "configs/places365/hcmc_training_config.json"
+  },
+  "artifacts_filenames": {
+    "geoclip_manifest": "model_manifest.json",
+    "geoclip_mlp": "image_encoder_mlp_hcmc.pth",
+    "geoclip_loc": "location_encoder_hcmc.pth",
+    "geoclip_coords": "hcmc_gps_coords.npy",
+    "geoclip_emb": "hcmc_geo_embeddings.npy",
+    "visual_anchors_npy": "hcmc_visual_anchors.npy",
+    "visual_anchors_meta": "hcmc_visual_anchors_meta.json",
+    "v3_manifest": "megaloc_v3_manifest.json",
+    "v3_ref_feats": "megaloc_ref_pca512_fp16.npy",
+    "v3_ref_coords": "megaloc_ref_coords.npy",
+    "v3_ref_seqs": "megaloc_ref_seq_ids.npy"
+  }
+}

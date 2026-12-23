@@ -1,0 +1,21 @@
+{
+  "dhash_threshold": 4,
+  "eval_sets": {
+    "hard20": 39,
+    "fb_real": 0,
+    "blind_imagelamdong": 13
+  },
+  "eval_images_total": 52,
+  "reference_inbox_images": 0,
+  "eval_vs_reference_pairs_checked": 0,
+  "pct_pairs_dhash_gt_threshold": 100.0,
+  "sha256_duplicates": [],
+  "dhash_violations": [],
+  "raw_images_in_weights": [],
+  "rules": {
+    "sha256_unique": true,
+    "dhash_gt_threshold_all_pairs": true,
+    "weights_have_no_raw_images": true
+  },
+  "passed": true
+}

@@ -1,0 +1,15 @@
+{
+  "catalog_version": "v2_8a77f63ed007",
+  "catalog_content_sha256": "8a77f63ed00712a9fd5f1f1989015f43dac3b228e8430ba9a326cacb7de1a5b9",
+  "location_weights_sha256": "94b80ae3af89fca78539e129dd2929d321247f5ceeeb0a31bc2c31041a253394",
+  "coord_order": "LAT_LON",
+  "num_rows": 26353,
+  "dim": 512,
+  "dtype": "float32",
+  "l2_normalized": true,
+  "build_sec": 3.67,
+  "artifacts": {
+    "geo_embeddings.npy": "5a0048b0c333c8e7bf6166341cdf606ff09245940819f8babfccb9a4f90a73df",
+    "poi_ids.json": "7c0738f6c99136c270f4fd7da5b54d6deef9622ea8c2be7f6a24b7e63e36aed4"
+  }
+}

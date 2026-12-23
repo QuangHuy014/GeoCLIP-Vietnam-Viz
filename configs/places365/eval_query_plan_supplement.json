@@ -1,0 +1,48 @@
+{
+  "plan_version": "p5_wikimedia_supplement_v1.1",
+  "license_whitelist": [
+    "CC0",
+    "Public domain",
+    "CC BY 2.0",
+    "CC BY 2.5",
+    "CC BY 3.0",
+    "CC BY 4.0",
+    "CC BY-SA 2.0",
+    "CC BY-SA 2.5",
+    "CC BY-SA 3.0",
+    "CC BY-SA 4.0"
+  ],
+  "queries": [
+    {"query_id": "Q_VN_N04", "search_query": "\"Tran Quoc Pagoda\"", "group_id": "grp_hanoi_tran_quoc", "preferred_split": "auto", "catalog_membership": "in_catalog", "known_poi_id": "vnp2_1ac4290e40e7cefe", "recognizable": true, "gt_category": "landmark", "gt_region": "Hà Nội", "gt_lat": 21.047814, "gt_lon": 105.836741, "target_count": 2},
+    {"query_id": "Q_VN_N06", "search_query": "\"Ho Chi Minh Mausoleum\"", "group_id": "grp_hanoi_mausoleum", "preferred_split": "auto", "catalog_membership": "in_catalog", "known_poi_id": "vnp2_a85b589c99b367a7", "recognizable": true, "gt_category": "landmark", "gt_region": "Hà Nội", "gt_lat": 21.036814, "gt_lon": 105.834604, "target_count": 2},
+    {"query_id": "Q_VN_N15", "search_query": "\"Fansipan\"", "group_id": "grp_laocai_fansipan", "preferred_split": "auto", "catalog_membership": "in_catalog", "known_poi_id": "vnp2_49db8cf6684e203c", "recognizable": true, "gt_category": "landmark", "gt_region": "Lào Cai", "gt_lat": 22.303387, "gt_lon": 103.775085, "target_count": 2},
+    {"query_id": "Q_VN_N16", "search_query": "\"Ban Gioc\"", "group_id": "grp_caobang_bangioc", "preferred_split": "auto", "catalog_membership": "in_catalog", "known_poi_id": "vnp2_58e8226603528451", "recognizable": true, "gt_category": "nature", "gt_region": "Cao Bằng", "gt_lat": 22.854382, "gt_lon": 106.723481, "target_count": 2},
+    {"query_id": "Q_VN_C01", "search_query": "\"Imperial City, Hue\"", "group_id": "grp_hue_imperial", "preferred_split": "auto", "catalog_membership": "in_catalog", "known_poi_id": "vnp2_2844b5cedeccf2e1", "recognizable": true, "gt_category": "landmark", "gt_region": "Thừa Thiên Huế", "gt_lat": 16.469956, "gt_lon": 107.578644, "target_count": 2},
+    {"query_id": "Q_VN_C11", "search_query": "\"Po Nagar\"", "group_id": "grp_khanhhoa_ponagar", "preferred_split": "auto", "catalog_membership": "in_catalog", "known_poi_id": "vnp2_1d9c87e3ca4e21bd", "recognizable": true, "gt_category": "landmark", "gt_region": "Khánh Hòa", "gt_lat": 12.265392, "gt_lon": 109.195828, "target_count": 2},
+    {"query_id": "Q_VN_S01", "search_query": "\"Independence Palace\" Saigon", "group_id": "grp_hcm_dinhdoclap", "preferred_split": "auto", "catalog_membership": "in_catalog", "known_poi_id": "vnp2_38f758a5d6d0e66b", "recognizable": true, "gt_category": "landmark", "gt_region": "TP. Hồ Chí Minh", "gt_lat": 10.777013, "gt_lon": 106.695427, "target_count": 2},
+    {"query_id": "Q_VN_S05", "search_query": "\"Saigon Central Post Office\"", "group_id": "grp_hcm_postoffice", "preferred_split": "auto", "catalog_membership": "in_catalog", "known_poi_id": "vnp2_9a12f5e1014e5a2d", "recognizable": true, "gt_category": "architecture", "gt_region": "TP. Hồ Chí Minh", "gt_lat": 10.779836, "gt_lon": 106.699971, "target_count": 2},
+    {"query_id": "Q_VN_S13", "search_query": "\"Christ of Vung Tau\"", "group_id": "grp_brvt_christ", "preferred_split": "auto", "catalog_membership": "in_catalog", "known_poi_id": "vnp2_78a25d898041ac50", "recognizable": true, "gt_category": "religious", "gt_region": "Bà Rịa - Vũng Tàu", "gt_lat": 10.324382, "gt_lon": 107.084382, "target_count": 2},
+
+    {"query_id": "Q_AMB_CAFE_07", "search_query": "\"Cafe\" interior tables", "group_id": "grp_amb_cafe_07", "preferred_split": "auto", "catalog_membership": "ambiguous", "known_poi_id": "", "recognizable": false, "gt_category": "cafe", "gt_region": "UNRESOLVED", "gt_lat": "", "gt_lon": "", "target_count": 4},
+    {"query_id": "Q_AMB_CAFE_08", "search_query": "\"Coffee shop\" exterior storefront", "group_id": "grp_amb_cafe_08", "preferred_split": "auto", "catalog_membership": "ambiguous", "known_poi_id": "", "recognizable": false, "gt_category": "cafe", "gt_region": "UNRESOLVED", "gt_lat": "", "gt_lon": "", "target_count": 4},
+    {"query_id": "Q_AMB_CAFE_09", "search_query": "\"Cà phê\" Vietnam", "group_id": "grp_amb_cafe_09", "preferred_split": "auto", "catalog_membership": "ambiguous", "known_poi_id": "", "recognizable": false, "gt_category": "cafe", "gt_region": "UNRESOLVED", "gt_lat": "", "gt_lon": "", "target_count": 4},
+    {"query_id": "Q_AMB_CAFE_10", "search_query": "\"Starbucks\" store interior", "group_id": "grp_amb_cafe_10", "preferred_split": "auto", "catalog_membership": "ambiguous", "known_poi_id": "", "recognizable": false, "gt_category": "cafe", "gt_region": "UNRESOLVED", "gt_lat": "", "gt_lon": "", "target_count": 4},
+    {"query_id": "Q_AMB_HOT_06", "search_query": "\"Homestay\" Vietnam", "group_id": "grp_amb_homestay_03", "preferred_split": "auto", "catalog_membership": "ambiguous", "known_poi_id": "", "recognizable": false, "gt_category": "homestay", "gt_region": "UNRESOLVED", "gt_lat": "", "gt_lon": "", "target_count": 4},
+    {"query_id": "Q_AMB_PRK_02", "search_query": "\"Tao Dan Park\" OR \"Thong Nhat Park\"", "group_id": "grp_amb_park_02", "preferred_split": "auto", "catalog_membership": "ambiguous", "known_poi_id": "", "recognizable": false, "gt_category": "park", "gt_region": "UNRESOLVED", "gt_lat": "", "gt_lon": "", "target_count": 4},
+    {"query_id": "Q_AMB_NAT_03", "search_query": "\"Phu Quoc\" beach", "group_id": "grp_amb_beach_pq", "preferred_split": "auto", "catalog_membership": "ambiguous", "known_poi_id": "", "recognizable": false, "gt_category": "nature", "gt_region": "Kiên Giang", "gt_lat": "", "gt_lon": "", "target_count": 3},
+    {"query_id": "Q_AMB_MKT_02", "search_query": "\"night market\" Vietnam", "group_id": "grp_amb_market_02", "preferred_split": "auto", "catalog_membership": "ambiguous", "known_poi_id": "", "recognizable": false, "gt_category": "market", "gt_region": "UNRESOLVED", "gt_lat": "", "gt_lon": "", "target_count": 3},
+
+    {"query_id": "Q_FOR_02", "search_query": "\"Mount Fuji\"", "group_id": "grp_for_fuji", "preferred_split": "auto", "catalog_membership": "out_of_catalog_foreign", "known_poi_id": "", "recognizable": false, "gt_category": "ood", "gt_region": "UNRESOLVED", "gt_lat": "", "gt_lon": "", "target_count": 2},
+    {"query_id": "Q_FOR_06", "search_query": "\"Taj Mahal\"", "group_id": "grp_for_tajmahal", "preferred_split": "auto", "catalog_membership": "out_of_catalog_foreign", "known_poi_id": "", "recognizable": false, "gt_category": "ood", "gt_region": "UNRESOLVED", "gt_lat": "", "gt_lon": "", "target_count": 2},
+    {"query_id": "Q_FOR_15", "search_query": "\"Sagrada Familia\"", "group_id": "grp_for_sagrada", "preferred_split": "auto", "catalog_membership": "out_of_catalog_foreign", "known_poi_id": "", "recognizable": false, "gt_category": "ood", "gt_region": "UNRESOLVED", "gt_lat": "", "gt_lon": "", "target_count": 2},
+
+    {"query_id": "Q_OOD_04", "search_query": "\"Golden Retriever\"", "group_id": "grp_ood_dog", "preferred_split": "auto", "catalog_membership": "non_place_ood", "known_poi_id": "", "recognizable": false, "gt_category": "ood", "gt_region": "UNRESOLVED", "gt_lat": "", "gt_lon": "", "target_count": 3},
+    {"query_id": "Q_OOD_05", "search_query": "\"Felis catus\" portrait", "group_id": "grp_ood_cat", "preferred_split": "auto", "catalog_membership": "non_place_ood", "known_poi_id": "", "recognizable": false, "gt_category": "ood", "gt_region": "UNRESOLVED", "gt_lat": "", "gt_lon": "", "target_count": 3},
+    {"query_id": "Q_OOD_06", "search_query": "\"Laptop\" keyboard", "group_id": "grp_ood_laptop", "preferred_split": "auto", "catalog_membership": "non_place_ood", "known_poi_id": "", "recognizable": false, "gt_category": "ood", "gt_region": "UNRESOLVED", "gt_lat": "", "gt_lon": "", "target_count": 3},
+    {"query_id": "Q_OOD_07", "search_query": "\"Margherita pizza\"", "group_id": "grp_ood_pizza", "preferred_split": "auto", "catalog_membership": "non_place_ood", "known_poi_id": "", "recognizable": false, "gt_category": "ood", "gt_region": "UNRESOLVED", "gt_lat": "", "gt_lon": "", "target_count": 3},
+    {"query_id": "Q_OOD_08", "search_query": "\"Mango\" fruit", "group_id": "grp_ood_fruit", "preferred_split": "auto", "catalog_membership": "non_place_ood", "known_poi_id": "", "recognizable": false, "gt_category": "ood", "gt_region": "UNRESOLVED", "gt_lat": "", "gt_lon": "", "target_count": 3},
+    {"query_id": "Q_OOD_09", "search_query": "\"Wristwatch\"", "group_id": "grp_ood_watch", "preferred_split": "auto", "catalog_membership": "non_place_ood", "known_poi_id": "", "recognizable": false, "gt_category": "ood", "gt_region": "UNRESOLVED", "gt_lat": "", "gt_lon": "", "target_count": 3},
+    {"query_id": "Q_OOD_10", "search_query": "\"Running shoe\"", "group_id": "grp_ood_shoe", "preferred_split": "auto", "catalog_membership": "non_place_ood", "known_poi_id": "", "recognizable": false, "gt_category": "ood", "gt_region": "UNRESOLVED", "gt_lat": "", "gt_lon": "", "target_count": 3},
+    {"query_id": "Q_OOD_12", "search_query": "\"Association football\" ball", "group_id": "grp_ood_ball", "preferred_split": "auto", "catalog_membership": "non_place_ood", "known_poi_id": "", "recognizable": false, "gt_category": "ood", "gt_region": "UNRESOLVED", "gt_lat": "", "gt_lon": "", "target_count": 3}
+  ]
+}

@@ -1,0 +1,809 @@
+{
+  "schema_version": "lamdong_anchor_pois_v1.0",
+  "region_id": "lamdong",
+  "enriched_missing_osm": 0,
+  "count": 80,
+  "priority_matched": 51,
+  "anchors": [
+    {
+      "poi_id": "lamdong_osm_9f10239acca268e2",
+      "name": "Quảng trường Lâm Viên",
+      "category": "public_space",
+      "lat": 11.938841,
+      "lon": 108.445013,
+      "wiki_query": "Lam Vien Square Da Lat",
+      "source_dataset": "osm_overpass_lamdong",
+      "priority": true
+    },
+    {
+      "poi_id": "lamdong_osm_5f9300ad857d7d0a",
+      "name": "Hồ Xuân Hương",
+      "category": "viewpoint",
+      "lat": 11.945011,
+      "lon": 108.445363,
+      "wiki_query": "Xuan Huong Lake Da Lat",
+      "source_dataset": "osm_overpass_lamdong",
+      "priority": true
+    },
+    {
+      "poi_id": "lamdong_osm_cfab57f342fa87f2",
+      "name": "Ga Đà Lạt",
+      "category": "landmark",
+      "lat": 11.941638,
+      "lon": 108.454489,
+      "wiki_query": "Da Lat Railway Station",
+      "source_dataset": "osm_overpass_lamdong",
+      "priority": true
+    },
+    {
+      "poi_id": "lamdong_osm_e225ec1775e27147",
+      "name": "Chợ Đà Lạt",
+      "category": "market",
+      "lat": 11.94352,
+      "lon": 108.43721,
+      "wiki_query": "Da Lat Market",
+      "source_dataset": "osm_overpass_lamdong",
+      "priority": true
+    },
+    {
+      "poi_id": "lamdong_osm_3b742f88e8a8a414",
+      "name": "Nhà thờ Domaine de Marie",
+      "category": "religious",
+      "lat": 11.949662,
+      "lon": 108.430137,
+      "wiki_query": "Domaine de Marie Da Lat",
+      "source_dataset": "osm_overpass_lamdong",
+      "priority": true
+    },
+    {
+      "poi_id": "vnp2_db66fbb5d7d1d76a",
+      "name": "Thiền Viện Trúc Lâm",
+      "category": "religious",
+      "lat": 11.903632,
+      "lon": 108.435621,
+      "wiki_query": "Truc Lam Monastery Da Lat",
+      "source_dataset": "vietnam_landmarks_csv+hotosm_verified",
+      "priority": true
+    },
+    {
+      "poi_id": "lamdong_osm_71f74bd9a06b9881",
+      "name": "Hồ Tuyền Lâm",
+      "category": "viewpoint",
+      "lat": 11.899554,
+      "lon": 108.437298,
+      "wiki_query": "Tuyen Lam Lake",
+      "source_dataset": "osm_overpass_lamdong",
+      "priority": true
+    },
+    {
+      "poi_id": "lamdong_osm_1d4940dbedf23646",
+      "name": "Thác Datanla",
+      "category": "landmark",
+      "lat": 11.901238,
+      "lon": 108.448976,
+      "wiki_query": "Datanla Waterfall",
+      "source_dataset": "osm_overpass_lamdong",
+      "priority": true
+    },
+    {
+      "poi_id": "lamdong_osm_17e6037217ead9bf",
+      "name": "Đèo Prenn",
+      "category": "viewpoint",
+      "lat": 11.91505,
+      "lon": 108.446181,
+      "wiki_query": "Prenn Pass Da Lat",
+      "source_dataset": "osm_overpass_lamdong",
+      "priority": true
+    },
+    {
+      "poi_id": "vnp2_aacf948c59877cf1",
+      "name": "Biệt Thự Hằng Nga",
+      "category": "hotel_or_resort",
+      "lat": 11.934689,
+      "lon": 108.43074,
+      "wiki_query": "Hang Nga Guesthouse Crazy House",
+      "source_dataset": "vietnam_landmarks_csv+hotosm_verified",
+      "priority": true
+    },
+    {
+      "poi_id": "lamdong_osm_9f1d352ee137511a",
+      "name": "Crazy House",
+      "category": "museum",
+      "lat": 11.934561,
+      "lon": 108.430681,
+      "wiki_query": "Crazy House Da Lat",
+      "source_dataset": "osm_overpass_lamdong",
+      "priority": true
+    },
+    {
+      "poi_id": "lamdong_osm_e593f9a493be6605",
+      "name": "Dinh III Bảo Đại",
+      "category": "landmark",
+      "lat": 11.930047,
+      "lon": 108.429674,
+      "wiki_query": "Bao Dai Summer Palace Da Lat",
+      "source_dataset": "osm_overpass_lamdong",
+      "priority": true
+    },
+    {
+      "poi_id": "lamdong_osm_35a29c4fa7af6545",
+      "name": "Dinh Bao Dai 1",
+      "category": "landmark",
+      "lat": 11.944455,
+      "lon": 108.469868,
+      "wiki_query": "Bao Dai Palace 1 Da Lat",
+      "source_dataset": "osm_overpass_lamdong",
+      "priority": true
+    },
+    {
+      "poi_id": "lamdong_osm_27d6850aa053c212",
+      "name": "Dinh Toàn Quyền",
+      "category": "landmark",
+      "lat": 11.935623,
+      "lon": 108.447958,
+      "wiki_query": "Dinh II Da Lat",
+      "source_dataset": "osm_overpass_lamdong",
+      "priority": true
+    },
+    {
+      "poi_id": "lamdong_osm_d92605a8b697c52b",
+      "name": "Đồi chè Cầu Đất",
+      "category": "landmark",
+      "lat": 11.877753,
+      "lon": 108.560337,
+      "wiki_query": "Cau Dat Tea Hill Da Lat",
+      "source_dataset": "osm_overpass_lamdong",
+      "priority": true
+    },
+    {
+      "poi_id": "lamdong_osm_115b0f4d9e9b1eb4",
+      "name": "Vườn hoa thành phố Đà Lạt",
+      "category": "park",
+      "lat": 11.950281,
+      "lon": 108.449945,
+      "wiki_query": "Dalat Flower Garden",
+      "source_dataset": "osm_overpass_lamdong",
+      "priority": true
+    },
+    {
+      "poi_id": "lamdong_osm_5d942e3e935b4dfb",
+      "name": "Thung Lũng Tình Yêu",
+      "category": "viewpoint",
+      "lat": 11.978185,
+      "lon": 108.449923,
+      "wiki_query": "Valley of Love Da Lat",
+      "source_dataset": "osm_overpass_lamdong",
+      "priority": true
+    },
+    {
+      "poi_id": "lamdong_osm_0620783ffe1a4912",
+      "name": "Hồ Than Thở",
+      "category": "viewpoint",
+      "lat": 11.957021,
+      "lon": 108.478325,
+      "wiki_query": "Lake of Sighs Da Lat",
+      "source_dataset": "osm_overpass_lamdong",
+      "priority": true
+    },
+    {
+      "poi_id": "lamdong_osm_777cdd2af2c7fbe3",
+      "name": "Đường hầm điêu khắc",
+      "category": "landmark",
+      "lat": 11.882871,
+      "lon": 108.411222,
+      "wiki_query": "Clay Tunnel Da Lat",
+      "source_dataset": "osm_overpass_lamdong",
+      "priority": true
+    },
+    {
+      "poi_id": "lamdong_osm_80f7084ea9e585f7",
+      "name": "Núi Lang Biang",
+      "category": "viewpoint",
+      "lat": 12.047257,
+      "lon": 108.440583,
+      "wiki_query": "Lang Biang mountain",
+      "source_dataset": "osm_overpass_lamdong",
+      "priority": true
+    },
+    {
+      "poi_id": "lamdong_osm_1812084f2f73c2e2",
+      "name": "Làng Cu Lần",
+      "category": "park",
+      "lat": 12.026544,
+      "lon": 108.361873,
+      "wiki_query": "Cu Lan Village Da Lat",
+      "source_dataset": "osm_overpass_lamdong",
+      "priority": true
+    },
+    {
+      "poi_id": "lamdong_osm_837c831392787076",
+      "name": "Hồ Suối Vàng",
+      "category": "viewpoint",
+      "lat": 11.999708,
+      "lon": 108.370415,
+      "wiki_query": "Suoi Vang Lake Da Lat",
+      "source_dataset": "osm_overpass_lamdong",
+      "priority": true
+    },
+    {
+      "poi_id": "lamdong_osm_e01f6ff8daf8f54b",
+      "name": "Da Phu hill",
+      "category": "viewpoint",
+      "lat": 11.982128,
+      "lon": 108.404055,
+      "wiki_query": "Da Phu Hill Da Lat",
+      "source_dataset": "osm_overpass_lamdong",
+      "priority": true
+    },
+    {
+      "poi_id": "lamdong_osm_08fff07157401c04",
+      "name": "Ga Trại Mát",
+      "category": "landmark",
+      "lat": 11.946268,
+      "lon": 108.501005,
+      "wiki_query": "Trai Mat Railway Station",
+      "source_dataset": "osm_overpass_lamdong",
+      "priority": true
+    },
+    {
+      "poi_id": "lamdong_osm_0da31cc87895c5d8",
+      "name": "Đường Hầm Hỏa Xa Đà Lạt",
+      "category": "landmark",
+      "lat": 11.900491,
+      "lon": 108.531767,
+      "wiki_query": "Trai Mat Da Lat",
+      "source_dataset": "osm_overpass_lamdong",
+      "priority": true
+    },
+    {
+      "poi_id": "lamdong_osm_1aace85d2f58c293",
+      "name": "XQ Da Lat Historical Village",
+      "category": "museum",
+      "lat": 11.977262,
+      "lon": 108.447434,
+      "wiki_query": "XQ Historical Village Da Lat",
+      "source_dataset": "osm_overpass_lamdong",
+      "priority": true
+    },
+    {
+      "poi_id": "lamdong_osm_1760caac8e2f5c28",
+      "name": "Vườn hoa Trần Hưng Đạo",
+      "category": "park",
+      "lat": 11.936714,
+      "lon": 108.443835,
+      "wiki_query": "Tran Hung Dao Da Lat",
+      "source_dataset": "osm_overpass_lamdong",
+      "priority": true
+    },
+    {
+      "poi_id": "lamdong_osm_180d39445ddb36aa",
+      "name": "Hồ Đa Thiện",
+      "category": "viewpoint",
+      "lat": 11.984175,
+      "lon": 108.451525,
+      "wiki_query": "Da Thien Lake Da Lat",
+      "source_dataset": "osm_overpass_lamdong",
+      "priority": true
+    },
+    {
+      "poi_id": "lamdong_osm_1f56ab1d7150ac7e",
+      "name": "cây thông Cô Đơn",
+      "category": "viewpoint",
+      "lat": 12.020285,
+      "lon": 108.38412,
+      "wiki_query": "Lonely Pine Tree Suoi Vang Da Lat",
+      "source_dataset": "osm_overpass_lamdong",
+      "priority": true
+    },
+    {
+      "poi_id": "lamdong_osm_9c0c30c91d8b9824",
+      "name": "Chùa Linh Sơn",
+      "category": "religious",
+      "lat": 11.950259,
+      "lon": 108.437023,
+      "wiki_query": "Linh Son Pagoda Da Lat",
+      "source_dataset": "osm_overpass_lamdong",
+      "priority": true
+    },
+    {
+      "poi_id": "lamdong_osm_50144c79335b724a",
+      "name": "Bảo Tàng Lâm Đồng",
+      "category": "museum",
+      "lat": 11.940576,
+      "lon": 108.459904,
+      "wiki_query": "Lam Dong Museum Da Lat",
+      "source_dataset": "osm_overpass_lamdong",
+      "priority": true
+    },
+    {
+      "poi_id": "lamdong_osm_465bbdbfdb775171",
+      "name": "Đèo Mimosa",
+      "category": "viewpoint",
+      "lat": 11.88982,
+      "lon": 108.466299,
+      "wiki_query": "Mimosa Pass Da Lat",
+      "source_dataset": "osm_overpass_lamdong",
+      "priority": true
+    },
+    {
+      "poi_id": "lamdong_osm_2450b45eeda452ed",
+      "name": "Đồi Tỉnh Trưởng",
+      "category": "park",
+      "lat": 11.946005,
+      "lon": 108.437748,
+      "wiki_query": "Da Lat",
+      "source_dataset": "osm_overpass_lamdong",
+      "priority": true
+    },
+    {
+      "poi_id": "lamdong_osm_189c62c6f022f137",
+      "name": "Chợ Lạc Dương",
+      "category": "market",
+      "lat": 12.009338,
+      "lon": 108.421558,
+      "wiki_query": "Lac Duong Lam Dong",
+      "source_dataset": "osm_overpass_lamdong",
+      "priority": true
+    },
+    {
+      "poi_id": "lamdong_osm_22518e9fdf883406",
+      "name": "Thác Đạ Sar",
+      "category": "viewpoint",
+      "lat": 12.028117,
+      "lon": 108.538195,
+      "wiki_query": "Da Sar Lac Duong",
+      "source_dataset": "osm_overpass_lamdong",
+      "priority": true
+    },
+    {
+      "poi_id": "lamdong_osm_26e4ff971ff65682",
+      "name": "Thác Đambri",
+      "category": "viewpoint",
+      "lat": 11.641966,
+      "lon": 107.742917,
+      "wiki_query": "Dambri Waterfall Bao Loc",
+      "source_dataset": "osm_overpass_lamdong",
+      "priority": true
+    },
+    {
+      "poi_id": "lamdong_osm_2bd0986d9f8409cc",
+      "name": "Hồ Dambri",
+      "category": "viewpoint",
+      "lat": 11.639591,
+      "lon": 107.743213,
+      "wiki_query": "Dambri Bao Loc",
+      "source_dataset": "osm_overpass_lamdong",
+      "priority": true
+    },
+    {
+      "poi_id": "lamdong_osm_5dd8a4de798ff7ca",
+      "name": "Linh Quy Pháp Ấn",
+      "category": "religious",
+      "lat": 11.434973,
+      "lon": 107.815925,
+      "wiki_query": "Linh Quy Phap An Bao Loc",
+      "source_dataset": "osm_overpass_lamdong",
+      "priority": true
+    },
+    {
+      "poi_id": "lamdong_osm_958026bad2ba25d2",
+      "name": "Hồ Nam Phương",
+      "category": "viewpoint",
+      "lat": 11.565811,
+      "lon": 107.816989,
+      "wiki_query": "Nam Phuong Lake Bao Loc",
+      "source_dataset": "osm_overpass_lamdong",
+      "priority": true
+    },
+    {
+      "poi_id": "lamdong_osm_0c82c2755212b840",
+      "name": "Chợ Bảo Lộc",
+      "category": "market",
+      "lat": 11.546699,
+      "lon": 107.810534,
+      "wiki_query": "Bao Loc Market",
+      "source_dataset": "osm_overpass_lamdong",
+      "priority": true
+    },
+    {
+      "poi_id": "lamdong_osm_65db3113a4819536",
+      "name": "Bia chiến thắng Đèo Bảo Lộc",
+      "category": "landmark",
+      "lat": 11.463325,
+      "lon": 107.730349,
+      "wiki_query": "Bao Loc Pass",
+      "source_dataset": "osm_overpass_lamdong",
+      "priority": true
+    },
+    {
+      "poi_id": "lamdong_osm_1f86512d97883933",
+      "name": "Cầu Đại Nga",
+      "category": "landmark",
+      "lat": 11.534377,
+      "lon": 107.878001,
+      "wiki_query": "Bao Loc Lam Dong",
+      "source_dataset": "osm_overpass_lamdong",
+      "priority": true
+    },
+    {
+      "poi_id": "lamdong_osm_4929253afdae723a",
+      "name": "Thác Pongour",
+      "category": "landmark",
+      "lat": 11.688168,
+      "lon": 108.265079,
+      "wiki_query": "Pongour Waterfall Lam Dong",
+      "source_dataset": "osm_overpass_lamdong",
+      "priority": true
+    },
+    {
+      "poi_id": "lamdong_osm_8cacb665d8e8f8ba",
+      "name": "Thác Voi",
+      "category": "landmark",
+      "lat": 11.823509,
+      "lon": 108.334904,
+      "wiki_query": "Elephant Waterfall Nam Ban Lam Ha",
+      "source_dataset": "osm_overpass_lamdong",
+      "priority": true
+    },
+    {
+      "poi_id": "lamdong_osm_b7ce380517691b76",
+      "name": "Linh Ẩn Tự",
+      "category": "religious",
+      "lat": 11.824408,
+      "lon": 108.333607,
+      "wiki_query": "Linh An Pagoda Nam Ban",
+      "source_dataset": "osm_overpass_lamdong",
+      "priority": true
+    },
+    {
+      "poi_id": "lamdong_osm_565c004f93b99b7f",
+      "name": "Thác Bảo Đại",
+      "category": "landmark",
+      "lat": 11.606176,
+      "lon": 108.350311,
+      "wiki_query": "Bao Dai Waterfall Duc Trong",
+      "source_dataset": "osm_overpass_lamdong",
+      "priority": true
+    },
+    {
+      "poi_id": "lamdong_osm_1c49201ff5e72af7",
+      "name": "Thác Bobla",
+      "category": "viewpoint",
+      "lat": 11.574127,
+      "lon": 108.02047,
+      "wiki_query": "Bobla Waterfall Di Linh",
+      "source_dataset": "osm_overpass_lamdong",
+      "priority": true
+    },
+    {
+      "poi_id": "lamdong_osm_04f293a97f2e3fd5",
+      "name": "Đèo D'Ran",
+      "category": "viewpoint",
+      "lat": 11.845652,
+      "lon": 108.58705,
+      "wiki_query": "Dran Pass Don Duong Lam Dong",
+      "source_dataset": "osm_overpass_lamdong",
+      "priority": true
+    },
+    {
+      "poi_id": "lamdong_osm_20d5c5d328855b3e",
+      "name": "Samten Hills",
+      "category": "landmark",
+      "lat": 11.692869,
+      "lon": 108.42392,
+      "wiki_query": "Samten Hills Dalat Don Duong",
+      "source_dataset": "osm_overpass_lamdong",
+      "priority": true
+    },
+    {
+      "poi_id": "lamdong_osm_03762458a0e7a38b",
+      "name": "Chợ Tu Tra",
+      "category": "market",
+      "lat": 11.714555,
+      "lon": 108.452079,
+      "wiki_query": "Tu Tra Don Duong",
+      "source_dataset": "osm_overpass_lamdong",
+      "priority": true
+    },
+    {
+      "poi_id": "lamdong_osm_b1d9f3a3243f3d38",
+      "name": "Chợ Liên Nghĩa",
+      "category": "market",
+      "lat": 11.729265,
+      "lon": 108.373992,
+      "wiki_query": "Lien Nghia Duc Trong",
+      "source_dataset": "osm_overpass_lamdong",
+      "priority": true
+    },
+    {
+      "poi_id": "lamdong_osm_e1db05b0cfa3a635",
+      "name": "3D World",
+      "category": "museum",
+      "lat": 11.942975,
+      "lon": 108.438012,
+      "wiki_query": "3D World",
+      "source_dataset": "osm_overpass_lamdong",
+      "priority": false
+    },
+    {
+      "poi_id": "lamdong_osm_a36ca386f402a49c",
+      "name": "Bao Dai waterfall",
+      "category": "viewpoint",
+      "lat": 11.606123,
+      "lon": 108.349934,
+      "wiki_query": "Bao Dai waterfall",
+      "source_dataset": "osm_overpass_lamdong",
+      "priority": false
+    },
+    {
+      "poi_id": "lamdong_osm_5f10ff9871c29305",
+      "name": "Bùng Binh Hà Giang",
+      "category": "park",
+      "lat": 11.540041,
+      "lon": 107.823154,
+      "wiki_query": "Bùng Binh Hà Giang",
+      "source_dataset": "osm_overpass_lamdong",
+      "priority": false
+    },
+    {
+      "poi_id": "lamdong_osm_ef5550874e0bfa1b",
+      "name": "Bùng binh Lâm Hà",
+      "category": "park",
+      "lat": 11.792896,
+      "lon": 108.239813,
+      "wiki_query": "Bùng binh Lâm Hà",
+      "source_dataset": "osm_overpass_lamdong",
+      "priority": false
+    },
+    {
+      "poi_id": "lamdong_osm_d6a484051ef5c2a2",
+      "name": "Bảo Lộc Garden",
+      "category": "park",
+      "lat": 11.465248,
+      "lon": 107.760805,
+      "wiki_query": "Bảo Lộc Garden",
+      "source_dataset": "osm_overpass_lamdong",
+      "priority": false
+    },
+    {
+      "poi_id": "lamdong_osm_1fb6e541ad510b85",
+      "name": "Bờ hồ Đinh Văn",
+      "category": "viewpoint",
+      "lat": 11.787594,
+      "lon": 108.243323,
+      "wiki_query": "Bờ hồ Đinh Văn",
+      "source_dataset": "osm_overpass_lamdong",
+      "priority": false
+    },
+    {
+      "poi_id": "lamdong_osm_88bae43fc37fc3d7",
+      "name": "Cho Dinh Vanh",
+      "category": "market",
+      "lat": 11.790612,
+      "lon": 108.244617,
+      "wiki_query": "Cho Dinh Vanh",
+      "source_dataset": "osm_overpass_lamdong",
+      "priority": false
+    },
+    {
+      "poi_id": "lamdong_osm_860911bec06188dd",
+      "name": "Cho trai mat",
+      "category": "market",
+      "lat": 11.946099,
+      "lon": 108.499269,
+      "wiki_query": "Cho trai mat",
+      "source_dataset": "osm_overpass_lamdong",
+      "priority": false
+    },
+    {
+      "poi_id": "lamdong_osm_8bf06a55bb0f9351",
+      "name": "Chợ Bảo Lâm",
+      "category": "market",
+      "lat": 11.627187,
+      "lon": 107.838445,
+      "wiki_query": "Chợ Bảo Lâm",
+      "source_dataset": "osm_overpass_lamdong",
+      "priority": false
+    },
+    {
+      "poi_id": "lamdong_osm_2a6488f9a855c39b",
+      "name": "Chợ Chi Lăng",
+      "category": "market",
+      "lat": 11.955126,
+      "lon": 108.468937,
+      "wiki_query": "Chợ Chi Lăng",
+      "source_dataset": "osm_overpass_lamdong",
+      "priority": false
+    },
+    {
+      "poi_id": "lamdong_osm_14a53daf1c566063",
+      "name": "Chợ Châu Sơn",
+      "category": "market",
+      "lat": 11.82052,
+      "lon": 108.568586,
+      "wiki_query": "Chợ Châu Sơn",
+      "source_dataset": "osm_overpass_lamdong",
+      "priority": false
+    },
+    {
+      "poi_id": "lamdong_osm_6708e609593e83d5",
+      "name": "Chợ Di Linh",
+      "category": "market",
+      "lat": 11.593253,
+      "lon": 108.0793,
+      "wiki_query": "Chợ Di Linh",
+      "source_dataset": "osm_overpass_lamdong",
+      "priority": false
+    },
+    {
+      "poi_id": "lamdong_osm_53dfbaea35f47294",
+      "name": "Chợ Hòa Ninh",
+      "category": "market",
+      "lat": 11.539468,
+      "lon": 107.944723,
+      "wiki_query": "Chợ Hòa Ninh",
+      "source_dataset": "osm_overpass_lamdong",
+      "priority": false
+    },
+    {
+      "poi_id": "lamdong_osm_e91d902baee0b68a",
+      "name": "Chợ Liên Hiệp",
+      "category": "market",
+      "lat": 11.765284,
+      "lon": 108.370672,
+      "wiki_query": "Chợ Liên Hiệp",
+      "source_dataset": "osm_overpass_lamdong",
+      "priority": false
+    },
+    {
+      "poi_id": "lamdong_osm_e4129961ac508bcd",
+      "name": "Chợ Lạc Nghiệp",
+      "category": "market",
+      "lat": 11.845398,
+      "lon": 108.599519,
+      "wiki_query": "Chợ Lạc Nghiệp",
+      "source_dataset": "osm_overpass_lamdong",
+      "priority": false
+    },
+    {
+      "poi_id": "lamdong_osm_53b34ef82edd686a",
+      "name": "Chợ Lộc Quảng",
+      "category": "market",
+      "lat": 11.61013,
+      "lon": 107.813123,
+      "wiki_query": "Chợ Lộc Quảng",
+      "source_dataset": "osm_overpass_lamdong",
+      "priority": false
+    },
+    {
+      "poi_id": "lamdong_osm_b17875e4c53c2f90",
+      "name": "Chợ Mỹ Thành",
+      "category": "market",
+      "lat": 11.942622,
+      "lon": 108.428071,
+      "wiki_query": "Chợ Mỹ Thành",
+      "source_dataset": "osm_overpass_lamdong",
+      "priority": false
+    },
+    {
+      "poi_id": "lamdong_osm_ba396fb3dea01134",
+      "name": "Chợ Phan Chu Trinh",
+      "category": "market",
+      "lat": 11.947127,
+      "lon": 108.462943,
+      "wiki_query": "Chợ Phan Chu Trinh",
+      "source_dataset": "osm_overpass_lamdong",
+      "priority": false
+    },
+    {
+      "poi_id": "lamdong_osm_cc0713f41cffb0c5",
+      "name": "Chợ Thái Phiên",
+      "category": "market",
+      "lat": 11.968531,
+      "lon": 108.477044,
+      "wiki_query": "Chợ Thái Phiên",
+      "source_dataset": "osm_overpass_lamdong",
+      "priority": false
+    },
+    {
+      "poi_id": "lamdong_osm_3a2a83f8c1277d28",
+      "name": "Chợ Thạnh Mỹ",
+      "category": "market",
+      "lat": 11.759965,
+      "lon": 108.483725,
+      "wiki_query": "Chợ Thạnh Mỹ",
+      "source_dataset": "osm_overpass_lamdong",
+      "priority": false
+    },
+    {
+      "poi_id": "lamdong_osm_419c4990dadedf90",
+      "name": "Chợ đêm Da Lat",
+      "category": "market",
+      "lat": 11.941808,
+      "lon": 108.437097,
+      "wiki_query": "Chợ đêm Da Lat",
+      "source_dataset": "osm_overpass_lamdong",
+      "priority": false
+    },
+    {
+      "poi_id": "lamdong_osm_7a2ec4aef20c0bd3",
+      "name": "Clay Tunnels - Dalat Star",
+      "category": "park",
+      "lat": 11.883215,
+      "lon": 108.411163,
+      "wiki_query": "Clay Tunnels - Dalat Star",
+      "source_dataset": "osm_overpass_lamdong",
+      "priority": false
+    },
+    {
+      "poi_id": "lamdong_osm_c4b3084a1750ed2a",
+      "name": "Công Viên Alumin Tân Rai",
+      "category": "park",
+      "lat": 11.66474,
+      "lon": 107.798671,
+      "wiki_query": "Công Viên Alumin Tân Rai",
+      "source_dataset": "osm_overpass_lamdong",
+      "priority": false
+    },
+    {
+      "poi_id": "lamdong_osm_841d6449f6f4a9ea",
+      "name": "Công Viên Bùng Binh Đồng Nai",
+      "category": "park",
+      "lat": 11.542397,
+      "lon": 107.811074,
+      "wiki_query": "Công Viên Bùng Binh Đồng Nai",
+      "source_dataset": "osm_overpass_lamdong",
+      "priority": false
+    },
+    {
+      "poi_id": "lamdong_osm_5ae1cb525af4436a",
+      "name": "Công Viên Văn Hóa Di Linh",
+      "category": "park",
+      "lat": 11.579379,
+      "lon": 108.075418,
+      "wiki_query": "Công Viên Văn Hóa Di Linh",
+      "source_dataset": "osm_overpass_lamdong",
+      "priority": false
+    },
+    {
+      "poi_id": "lamdong_osm_34b0f97e2cebbf0d",
+      "name": "Công trường Cộng Hòa",
+      "category": "park",
+      "lat": 11.936769,
+      "lon": 108.43764,
+      "wiki_query": "Công trường Cộng Hòa",
+      "source_dataset": "osm_overpass_lamdong",
+      "priority": false
+    },
+    {
+      "poi_id": "lamdong_osm_673277c43b73314b",
+      "name": "Công viên Bảo Lâm",
+      "category": "park",
+      "lat": 11.628471,
+      "lon": 107.83735,
+      "wiki_query": "Công viên Bảo Lâm",
+      "source_dataset": "osm_overpass_lamdong",
+      "priority": false
+    },
+    {
+      "poi_id": "lamdong_osm_43bc102e7e88137e",
+      "name": "Công viên Golf Valley",
+      "category": "park",
+      "lat": 11.946264,
+      "lon": 108.441688,
+      "wiki_query": "Công viên Golf Valley",
+      "source_dataset": "osm_overpass_lamdong",
+      "priority": false
+    },
+    {
+      "poi_id": "lamdong_osm_eb66efa0b3958ae3",
+      "name": "Công viên Nguyễn Lương Bằng",
+      "category": "park",
+      "lat": 11.95179,
+      "lon": 108.436181,
+      "wiki_query": "Công viên Nguyễn Lương Bằng",
+      "source_dataset": "osm_overpass_lamdong",
+      "priority": false
+    }
+  ]
+}

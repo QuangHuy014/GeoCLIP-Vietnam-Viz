@@ -1,0 +1,223 @@
+# Kế hoạch V5 — Nhận diện Địa điểm Lâm Đồng bằng Kho ảnh POI & Model Nhóm Tự Train
+
+- **Ngày lập:** 24/12/2026
+- **Trạng thái:** `ĐÃ DUYỆT HƯỚNG — CHỜ BẮT ĐẦU GIAI ĐOẠN 0`
+- **Phạm vi:** Chỉ Lâm Đồng. TP.HCM giữ nguyên `HCMCV3Engine` (0 hồi quy) cho tới Giai đoạn 6.
+- **Bỏ:** toàn bộ hướng FB-Real (ảnh chụp màn hình Facebook / check-in).
+- **Kế thừa từ:** [`lamdong_v4_report.md`](./lamdong_v4_report.md) (số liệu sạch V4-4 là baseline).
+
+---
+
+## 1. Bài toán nghiệp vụ & Lý do đổi hướng
+
+**Nghiệp vụ:** Người dùng gửi một bức ảnh (lấy trên Google / internet, hoặc ảnh người khác chụp tại Lâm Đồng) → hệ thống trả **5 địa điểm**, trong đó **phải có địa điểm đúng** (ưu tiên đúng ở hạng #1), kèm `% tin cậy`, tọa độ, địa chỉ tiếng Việt và `poi_id` khớp CSDL VivuPlan.
+
+**Vì sao V3/V4 không đạt (số liệu V4-4, kho sạch):**
+
+| Vấn đề | Bằng chứng |
+|---|---|
+| Đoán GPS rồi “hút” POI lân cận → đúng khu, sai tên | `RIGHT_AREA_WRONG_POI_NAME` (Chợ Đà Lạt → TTC Ngọc Lan, Hồ Xuân Hương → Dalat Palace) |
+| Dữ liệu train là ảnh dashcam đường phố, không phải ảnh du lịch | MegaLoc-LĐ test `Acc@1km = 8.8%`, median `16 km`; GeoCLIP-LĐ test `Acc@1km = 24.6%`, val dừng cải thiện từ epoch ~5 |
+| Nhánh dự phòng `GEOCLIP_REGIONAL_RESCUE` sinh “5 kết quả đều sai” | Top-5 đúng **3/15 ca** (20%); nhánh Visual Anchor đúng 13/16 |
+| Kho ảnh mẫu quá mỏng | Chỉ **48 POI / 255 vector (~5 ảnh/POI)** trên ~1.800 POI |
+| Ngưỡng chỉnh tay quá nhiều, tập test quá nhỏ | Arbiter 5 tầng chỉnh trên 39 ảnh; rò rỉ từng thổi Top-5 từ 69% lên 82% |
+
+**Hướng mới:** bài toán là **nhận diện địa điểm trong danh sách đóng** (instance retrieval), không phải hồi quy GPS.
+
+---
+
+## 2. Kiến trúc đích (V5)
+
+```mermaid
+flowchart TD
+    IN["Ảnh đầu vào (Google / internet / ảnh người khác chụp)"] --> PRE["Xóa EXIF + cắt viền/watermark nhẹ<br/>(image_input.py, giữ lại phần chung của social_image_adapter nếu ablation có lợi)"]
+    PRE --> ENC["Place Encoder do nhóm fine-tune (Colab)<br/>nền chọn bằng benchmark: CLIP ViT-L/14 · MegaLoc · DINOv2 · SigLIP 2"]
+    ENC --> KNN["Tra Kho ảnh POI (150–250 POI × 15–60 ảnh)<br/>gộp điểm theo POI → Top-20"]
+    KNN --> RR["Re-rank hình học Top-20<br/>(LightGlue + ALIKED/SuperPoint, đếm inlier)"]
+    PRE --> OCR["EasyOCR + OCRPOIMatcher (giữ)"]
+    PRE --> SC["Places365 loại cảnh (giữ)"]
+    RR & OCR & SC --> FUS["Bộ chấm điểm học trên tập val<br/>(Logistic / LightGBM, ít tham số)"]
+    FUS --> CAL["Hiệu chỉnh % tin cậy (isotonic/Platt)"]
+    CAL --> GATE{"Đủ tin cậy?"}
+    GATE -- Có --> TOP5["Top-5 POI đa dạng + % tin cậy + địa chỉ"]
+    GATE -- Không --> NF["NOT_FOUND / chỉ báo khu vực (GeoCLIP + RFF làm gợi ý vùng)"]
+    TOP5 & NF --> SAN["sanitize_public_response() → API / UI (không đổi contract)"]
+```
+
+**Điểm nối:** engine mới cài đặt đúng interface `predict_pil()` / `predict_bytes()` và trả `raw_result` cùng định dạng mà `sanitize_public_response()` đang đọc (`status_code`, `candidates[].poi_id/name/lat/lon/...`) → `src/api/`, BE_Travel, `app_v2_test.py` gần như không phải sửa. Lâm Đồng chọn engine qua `configs/regions/lamdong.json` (`"engine": "poi_retrieval_v5"`).
+
+---
+
+## 3. Nguyên tắc xuyên suốt
+
+1. **TP.HCM 0 hồi quy:** không sửa hành vi `HCMCV3Engine`; mọi thay đổi code chung phải giữ test HCMC PASS.
+2. **Runtime 100% offline** (`HF_HUB_OFFLINE=1`). Chỉ cần mạng khi gom ảnh (GĐ 1) và tải backbone mới (GĐ 2) một lần.
+3. **Không lưu/phát tán ảnh gốc trong repo:** repo chỉ giữ manifest (URL, nguồn, giấy phép, tác giả, SHA-256, dHash) + embedding. Ảnh tải về để mã hóa nằm ở cache ngoài repo: `P:\CITD\HK3\Lập trình Python\DuAn\poi_gallery_cache\`.
+4. **Chống rò rỉ bắt buộc** giữa kho ảnh và tập test: khác URL, khác tác giả/nguồn, dHash > 4, cosine embedding < 0.97 (tái dùng bộ kiểm tra V4-4).
+5. **Mỗi giai đoạn có Gate đo được**; không chỉnh tham số trên tập test — chỉ trên tập val.
+6. **Mỗi giai đoạn 1 commit**, artifact cũ backup ngoài repo; có tag `v4-4-baseline` để quay lại.
+
+---
+
+## 4. Bộ dữ liệu đánh giá mới
+
+| Tập | Nội dung | Cỡ dự kiến | Dùng để |
+|---|---|---|---|
+| **T1 — Internet chưa thấy** | Ảnh internet của POI trong danh sách, **không có trong kho** (khác URL/tác giả, qua kiểm tra rò rỉ) | 200–300 ảnh (1–2 ảnh/POI) | **Chỉ tiêu chính** |
+| **T2 — Internet đã có trong kho** | Ảnh tìm Google mà trùng/gần trùng ảnh trong kho | 50–100 | Báo riêng (mô phỏng người dùng lấy ảnh top Google) |
+| **T3 — Hard-20 cũ** | `eval_manifest_lamdong_hard20.csv` (39 ảnh Wikimedia) | 39 | So sánh liên tục với V3/V4 (sau khi loại ảnh trùng kho) |
+| **T4 — Ngoài danh sách (OOD)** | Ảnh nơi khác (HCMC, Hà Nội, nước ngoài) + POI Lâm Đồng ngoài danh sách | ~50 | Đo tỷ lệ từ chối đúng |
+| **T5 — Hồi quy HCMC** | Các tập HCMC hiện có | như cũ | Gate 0 hồi quy |
+| **VAL** | Tách từ kho theo tác giả/nguồn (không trùng T1) | ~10% kho | Chỉnh fusion, calibration, ngưỡng |
+
+Mỗi ảnh test có `fame_tier` của POI: `famous` (địa danh nổi tiếng) / `long_tail` (cafe, homestay, thác nhỏ, chùa địa phương…) để so sánh với ChatGPT.
+
+---
+
+## 5. Chỉ tiêu nghiệm thu cuối (đo trên T1 trừ khi ghi khác)
+
+| Chỉ số | Gate |
+|---|---|
+| Top-5 POI (có địa điểm đúng trong 5) | **≥ 90%** |
+| Top-1 POI | **≥ 70%** |
+| Top-5 riêng nhóm `long_tail` | ≥ 85% |
+| Top-1 trên T2 (ảnh đã có trong kho) | ≥ 95% |
+| T4: từ chối đúng ảnh ngoài danh sách | ≥ 80% |
+| T1: từ chối nhầm ảnh hợp lệ | ≤ 5% |
+| Sai số hiệu chỉnh % tin cậy (ECE) | ≤ 0.08 |
+| Độ trễ median (GPU RTX 3050) / (CPU) | ≤ 2 s / ≤ 6 s |
+| TP.HCM | 0 hồi quy |
+
+> Đây là chỉ tiêu mục tiêu, không phải cam kết; yếu tố quyết định là số ảnh mẫu mỗi POI.
+
+---
+
+## 6. Các Giai đoạn
+
+### GĐ 0 — Baseline, dọn dẹp & chốt danh sách POI (1–2 ngày)
+
+| # | Việc | File / Sản phẩm | Ai |
+|---|---|---|---|
+| 0.1 | Commit trạng thái hiện tại + tag `v4-4-baseline` (cần anh duyệt commit) | git | Claude |
+| 0.2 | Gỡ FB-Real: xóa `tools/build_lamdong_fb_real_manifest.py`, phần FB trong `tools/eval_lamdong_v3.py`, `tools/ingest_tourism_reference_bank.py`, `tests/test_ld_v4_4_fb_real_and_bank.py` (giữ phần test bank/leak còn dùng) | code | Claude |
+| 0.3 | Dựng danh sách POI chủ: hợp nhất `lamdong_curated_venues.csv` (64) + `lamdong_anchor_pois.json` (80, bỏ chợ huyện nhiễu) + bổ sung long-tail từ OSM (`viewpoint/landmark/religious/cafe/homestay`) | `tools/build_lamdong_poi_master.py` → `data/lamdong_v1/lamdong_poi_master.csv` (`poi_id, name, aliases, category, lat, lon, district, fame_tier, source`) | Claude |
+| 0.4 | Duyệt danh sách: đánh dấu `fame_tier`, bổ sung tọa độ 7 venue còn thiếu (Kombi Land, Chuyện Của Nắng, Gió Cầu Đất, Thung Lũng Đèn, Phía Chân Đồi, Tiệm Cà Phê Trong Rừng, Cú Trên Cây) | CSV đã duyệt | **Nhóm** |
+| 0.5 | Cài PyTorch bản CUDA cho RTX 3050 trong `.venv` (hiện là `torch 2.13.0+cpu`), kiểm tra VRAM & fp16 (cần anh duyệt) | `.venv` | Claude |
+
+**Gate 0:** danh sách POI 150–250 điểm được nhóm duyệt; test suite hiện tại vẫn PASS sau khi gỡ FB-Real; `torch.cuda.is_available() == True` (hoặc ghi nhận chạy CPU).
+
+### GĐ 1 — Gom kho ảnh tự động + bổ sung tay (3–5 ngày, chạy song song với nhóm)
+
+| # | Việc | File / Sản phẩm | Ai |
+|---|---|---|---|
+| 1.1 | Tool gom ảnh theo tên + tọa độ POI, mỗi nguồn là 1 adapter, có cache + throttle + tôn trọng `Retry-After`: **(A)** Openverse (đã gồm ảnh Flickr CC + Wikimedia, không cần Flickr Pro), **(A)** Wikimedia Commons geosearch/search (tái dùng `search_wikimedia_commons_urls`, gọi tuần tự), **(B — đã chốt)** SerpApi Google Images (`engine=google_images`) chỉ cho POI còn < 15 ảnh sau tầng A, ưu tiên cafe/homestay/khách sạn; ngân sách gói free 250 lượt/tháng, tool có bộ đếm quota + cache truy vấn để không tốn lượt lặp lại, chạy `--dry-run` liệt kê truy vấn trước khi tiêu lượt | `tools/collect_poi_reference_images.py` → `data/lamdong_v1/poi_gallery_manifest.jsonl` | Claude |
+| 1.2 | Đăng ký ứng dụng Openverse miễn phí (OAuth `client_id/secret` → `.env`: `OPENVERSE_CLIENT_ID`, `OPENVERSE_CLIENT_SECRET`); chọn User-Agent có URL/email liên hệ của nhóm cho Wikimedia (`WIKIMEDIA_UA`); tạo tài khoản SerpApi gói free và dán key vào `.env` (`SERPAPI_KEY`) | `.env` | **Anh** |
+| 1.3 | Tự làm sạch: lọc trùng SHA/dHash, cổng CLIP image-text (tái dùng), loại ảnh lạc cụm (cosine tới tâm POI thấp), ảnh quá nhỏ | trong 1.1 | Claude |
+| 1.4 | Tách tập: VAL theo tác giả/nguồn; T1/T2 theo kiểm tra rò rỉ | `docs/places365/eval_manifest_lamdong_v5_{t1,t2,t4}.csv` | Claude |
+| 1.5 | Báo cáo độ phủ: liệt kê POI < 15 ảnh kho → checklist cho nhóm | `tools/report_poi_coverage.py` | Claude |
+| 1.6 | Bổ sung tay: với POI thiếu, lưu ảnh Google vào `..\eval_images\lamdong_reference_inbox\<venue_slug>\` (~2–3 phút/POI) và 1–2 ảnh/POI vào `..\eval_images\lamdong_v5_test_inbox\<venue_slug>\` cho T1; xác nhận nhãn | ảnh + nhãn | **Nhóm** |
+| 1.7 | Đo lại hệ thống V4-4 hiện tại trên T1/T2/T4 làm baseline | `docs/places365/lamdong_v5_baseline_results.json` | Claude |
+
+**Gate 1:** ≥ 80% POI có ≥ 15 ảnh kho; T1 ≥ 200 ảnh với 100% nhãn được nhóm xác nhận; kiểm tra rò rỉ PASS; có số baseline V4-4 trên T1.
+
+### GĐ 2 — Benchmark backbone & Kho tra cứu theo POI (2–3 ngày) — **mốc quyết định**
+
+| # | Việc | File / Sản phẩm |
+|---|---|---|
+| 2.1 | Wrapper encoder thống nhất: CLIP ViT-L/14 & MegaLoc (đã có cache), DINOv2 ViT-B/L, SigLIP 2 (tải 1 lần); tùy chọn TTA đa crop | `src/core/place_encoder.py` |
+| 2.2 | Kho tra cứu: build/load `npy fp16` + meta + SHA-256 manifest, cosine kNN, gộp điểm theo POI (max / trung bình top-3), Top-K | `src/retrieval/poi_gallery_index.py` |
+| 2.3 | Benchmark Top-1/5/20 theo backbone × loại hình × `fame_tier` × độ trễ; ablation cắt viền on/off | `tools/bench_poi_retrieval.py` → `docs/places365/lamdong_v5_backbone_bench.json` |
+
+**Gate 2:** backbone tốt nhất (chưa fine-tune) đạt Top-5 ≥ 75% và Recall@20 ≥ 90% trên T1. **Nếu không đạt → quay lại GĐ 1 bổ sung dữ liệu**, không thêm model.
+
+### GĐ 3 — Fine-tune Place Encoder trên Colab (3–4 ngày)
+
+| # | Việc | File / Sản phẩm |
+|---|---|---|
+| 3.1 | Script train metric learning: backbone đã chọn, mở băng vài block cuối hoặc LoRA + projection head; loss Sub-center ArcFace hoặc SupCon; mỗi POI = 1 lớp | `training/train_poi_retrieval.py` |
+| 3.2 | Tăng cường mô phỏng ảnh internet: RandomResizedCrop, màu, blur, nén JPEG, phối cảnh, chèn chữ/watermark, viền letterbox | trong 3.1 |
+| 3.2b | (Tùy chọn) Tiền huấn luyện trên một subset Google Landmarks Dataset v2 trước khi fine-tune POI Lâm Đồng, giúp model khái quát tốt hơn khi mỗi POI có ít ảnh | trong 3.1 |
+| 3.3 | Notebook Colab + bundle (tái dùng cách đóng gói `training/package_v3_colab_bundle.py`) | `training/lamdong_v5_poi_retrieval_colab.ipynb` |
+| 3.4 | Xuất trọng số head `.pth` + kho đã mã hóa lại + manifest SHA-256; giữ kiểm tra checksum khi nạp | `weights/lamdong_v5/` |
+
+Ai: Claude viết script/notebook; **nhóm chạy trên Colab GPU** và tải artifact về.
+
+**Gate 3:** model fine-tune hơn model gốc **≥ +5 điểm %** Top-5 trên T1 và không giảm ở nhóm `famous`. Nếu không đạt → dùng model gốc, vẫn báo cáo kết quả thử nghiệm.
+
+### GĐ 4 — Re-rank, Hợp nhất tín hiệu, % tin cậy, Từ chối ngoài danh sách (3–4 ngày)
+
+| # | Việc | File / Sản phẩm |
+|---|---|---|
+| 4.1 | Re-rank hình học Top-20 POI × 2 ảnh mẫu tốt nhất (LightGlue + ALIKED; SuperPoint chỉ dùng nếu chấp nhận giấy phép phi thương mại), ảnh 512–640 px, fp16 GPU | `src/retrieval/geometric_reranker.py` |
+| 4.2 | Bộ chấm điểm: đặc trưng `sim top-1, margin, log(inlier), điểm OCR (tái dùng ocr_poi_matcher), độ hợp cảnh (tái dùng scene_mapping), bộ lọc loại hình`; Logistic Regression / LightGBM ranker train trên VAL | `src/retrieval/poi_score_fusion.py` |
+| 4.3 | Hiệu chỉnh % tin cậy (isotonic/Platt trên VAL), vẽ reliability diagram, đo ECE; thay tham số trong `calibration.py` | `src/core/calibration.py`, `configs/regions/lamdong.json` |
+| 4.4 | Từ chối ngoài danh sách: ngưỡng chọn trên VAL + T4 → `NOT_FOUND` hoặc chỉ báo khu vực (GeoCLIP + RFF làm gợi ý vùng) | trong engine |
+| 4.5 | Luật đa dạng Top-5: không trùng POI/chi nhánh; 4 vị trí còn lại ưu tiên cùng khu vực hoặc cùng loại cảnh | trong engine |
+
+**Gate 4:** đạt các chỉ tiêu ở mục 5 trên T1/T2/T4 (trừ độ trễ & HCMC đo ở GĐ 5).
+
+### GĐ 5 — Tích hợp API/UI & Gỡ module cũ khỏi Lâm Đồng (2–3 ngày)
+
+| # | Việc | File |
+|---|---|---|
+| 5.1 | Engine mới `LamDongPOIRecognitionEngine` (`predict_pil/predict_bytes`, cùng định dạng `raw_result`) | `src/retrieval/poi_recognition_engine.py` |
+| 5.2 | Chọn engine theo vùng trong `RegionPackManager` / `MultiRegionRouter`; HCMC giữ `HCMCV3Engine` | `src/api/region_manager.py`, `src/retrieval/multi_region_router.py`, `configs/regions/lamdong.json` |
+| 5.3 | Gỡ khỏi runtime Lâm Đồng: `GEOCLIP_REGIONAL_RESCUE`, `arbiter_thresholds`, `snap_pois_around_point` làm nguồn Top-5, kho MegaLoc street-view `weights/lamdong_v3/` (backup ra ngoài repo) | config + code |
+| 5.4 | Cập nhật UI (bộ lọc loại hình, bản đồ, hiển thị % tin cậy) | `app_v2_test.py`, `src/viz/map_builder.py` |
+| 5.5 | Test mới: kho tra cứu, fusion, contract engine, anti-leak keys; gỡ test V3/V4 Lâm Đồng lỗi thời; toàn bộ suite PASS | `tests/test_ld_v5_*.py` |
+
+**Gate 5:** toàn bộ test PASS; test API contract & anti-leak PASS; HCMC 0 hồi quy; độ trễ đạt mục 5; RAM không vượt mức hiện tại.
+
+### GĐ 6 — So sánh ChatGPT, Báo cáo & Nhân rộng TP.HCM (2–3 ngày + tùy chọn)
+
+| # | Việc | Ai |
+|---|---|---|
+| 6.1 | Lấy 60–100 ảnh từ T1 (50% `famous` / 50% `long_tail`); hỏi ChatGPT “Ảnh này chụp ở địa điểm cụ thể nào?”; chấm khớp tên; so với Top-1/Top-5 của model nhóm | **Nhóm** chạy ChatGPT, Claude chấm & lập bảng |
+| 6.2 | Báo cáo `docs/places365/lamdong_v5_report.md` + sơ đồ cho slide bảo vệ; cập nhật `README.md` (đang mô tả bản v1) | Claude |
+| 6.3 | Lập kế hoạch áp dụng cùng pipeline cho TP.HCM | Claude |
+
+---
+
+## 7. Phân công tổng hợp
+
+| Claude (em) | Nhóm / Anh |
+|---|---|
+| Toàn bộ code tool, engine, train script, notebook, test, eval, báo cáo | Duyệt commit / cài CUDA (GĐ 0) |
+| Gom ảnh tự động, làm sạch, tách tập, kiểm tra rò rỉ | Duyệt danh sách POI + `fame_tier`, bổ sung tọa độ thiếu |
+| Benchmark, chọn backbone, chỉnh fusion/calibration trên VAL | Đăng ký app Openverse, chọn User-Agent Wikimedia, tạo key SerpApi (gói free) |
+| | Bổ sung ảnh inbox cho POI thiếu + ảnh test, xác nhận nhãn |
+| | Chạy notebook trên Colab GPU, tải artifact về |
+| | Chạy ChatGPT cho bảng so sánh |
+
+**Ước lượng tổng:** ~16–24 ngày làm việc; phần chậm nhất là GĐ 1 (phụ thuộc thời gian nhóm bổ sung ảnh).
+
+---
+
+## 8. Rủi ro & Phương án
+
+| Rủi ro | Phương án |
+|---|---|
+| POI long-tail có quá ít ảnh trên mạng | Bổ sung tay qua inbox; nếu vẫn < 10 ảnh → để ngoài danh sách (trả “chưa hỗ trợ”) |
+| Flickr API chỉ cấp key cho Pro | Lấy ảnh Flickr CC gián tiếp qua Openverse |
+| Openverse ẩn danh chỉ 10 lượt tìm/ngày (đã gặp 429 khi thử) | Đăng ký app miễn phí; tool cache kết quả, chạy dần nhiều ngày nếu hạn mức vẫn thấp |
+| Wikimedia trả 429 với User-Agent chung chung | UA có thông tin liên hệ, gọi tuần tự, backoff theo `Retry-After` |
+| Nhiều ảnh CC là `NC` (phi thương mại) | Đủ cho đồ án; nếu VivuPlan thương mại hóa → lọc `by/by-sa/cc0` |
+| Ảnh từ SerpApi (Google Images) thuộc bản quyền chủ ảnh | Chỉ dùng nội bộ nghiên cứu, chỉ lưu embedding + URL, ghi rõ trong báo cáo |
+| Hết 250 lượt SerpApi/tháng | Chỉ gọi cho POI thiếu ảnh, 1 truy vấn/POI trước (tên + "Đà Lạt"), lượt 2 chỉ khi vẫn thiếu; dời phần còn lại sang tháng sau hoặc bổ sung tay qua inbox |
+| Ảnh Google Images trùng ảnh người dùng sẽ thử | Kiểm tra rò rỉ với T1; ảnh trùng chuyển sang T2 (báo riêng) |
+| RTX 3050 VRAM thấp / không cài được CUDA | fp16, batch nhỏ; chạy CPU với re-rank Top-10 |
+| Ảnh nội thất cafe giống nhau | Dựa OCR + re-rank; báo số liệu riêng theo loại hình |
+| Overfit khi chỉnh trên VAL nhỏ | Bộ chấm điểm ít tham số, kiểm tra chéo theo tác giả |
+| Giấy phép: trọng số SuperPoint phi thương mại | Mặc định ALIKED/DISK |
+| Ảnh Google trùng ảnh kho làm số liệu “đẹp giả” | Báo riêng T1 (chưa thấy) và T2 (đã có trong kho) |
+
+**Quay lui:** tag `v4-4-baseline`; mỗi giai đoạn 1 commit; artifact cũ backup tại `P:\CITD\HK3\Lập trình Python\DuAn\backups\`.
+
+---
+
+## 9. Điểm cần anh duyệt khi thực hiện
+
+1. GĐ 0.1 — commit + tag baseline (repo đang có rất nhiều file chưa track).
+2. GĐ 0.5 — cài PyTorch CUDA vào `.venv`.
+3. GĐ 0.4 — danh sách POI chủ.
+4. GĐ 2 — quyết định sau Gate 2 (đi tiếp fine-tune hay quay lại bổ sung dữ liệu).

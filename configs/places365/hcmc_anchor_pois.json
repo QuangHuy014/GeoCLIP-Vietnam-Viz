@@ -1,0 +1,907 @@
+{
+  "schema_version": "hcmc_anchor_pois_v1.0",
+  "count": 90,
+  "priority_matched": 51,
+  "anchors": [
+    {
+      "poi_id": "hcmc_osm_21d3fd8844d4e0a9",
+      "name": "Cầu Kinh Thanh Đa",
+      "category": "landmark",
+      "lat": 10.813873,
+      "lon": 106.716958,
+      "wiki_query": "Cau Thanh Da Ho Chi Minh",
+      "source_dataset": "osm_overpass_hcmc",
+      "priority": true
+    },
+    {
+      "poi_id": "hcmc_osm_b340f66b1942903e",
+      "name": "Công viên Gia Định",
+      "category": "park",
+      "lat": 10.812539,
+      "lon": 106.675234,
+      "wiki_query": "Cong vien Gia Dinh Ho Chi Minh",
+      "source_dataset": "osm_overpass_hcmc",
+      "priority": true
+    },
+    {
+      "poi_id": "vnp2_719cbed8db0c2da8",
+      "name": "Nhà thờ Đức Bà",
+      "category": "religious",
+      "lat": 10.779785,
+      "lon": 106.699018,
+      "wiki_query": "Notre-Dame Cathedral Basilica of Saigon",
+      "source_dataset": "vietnam_landmarks_csv",
+      "priority": true
+    },
+    {
+      "poi_id": "hcmc_osm_0e72be49ee3bae43",
+      "name": "Bưu điện Trung tâm Sài Gòn",
+      "category": "landmark",
+      "lat": 10.779981,
+      "lon": 106.700021,
+      "wiki_query": "Saigon Central Post Office",
+      "source_dataset": "osm_overpass_hcmc",
+      "priority": true
+    },
+    {
+      "poi_id": "hcmc_osm_7c42d8408d868752",
+      "name": "Chợ Bến Thành",
+      "category": "market",
+      "lat": 10.772571,
+      "lon": 106.698017,
+      "wiki_query": "Ben Thanh Market",
+      "source_dataset": "osm_overpass_hcmc",
+      "priority": true
+    },
+    {
+      "poi_id": "hcmc_osm_9a5bf9fa4f1ac085",
+      "name": "Dinh Độc Lập",
+      "category": "landmark",
+      "lat": 10.777017,
+      "lon": 106.695403,
+      "wiki_query": "Independence Palace Ho Chi Minh City",
+      "source_dataset": "osm_overpass_hcmc",
+      "priority": true
+    },
+    {
+      "poi_id": "hcmc_osm_a6a979d431198147",
+      "name": "Công viên Tao Đàn",
+      "category": "park",
+      "lat": 10.774507,
+      "lon": 106.692668,
+      "wiki_query": "Tao Dan Park",
+      "source_dataset": "osm_overpass_hcmc",
+      "priority": true
+    },
+    {
+      "poi_id": "hcmc_osm_b657270952de187e",
+      "name": "Hồ Con Rùa",
+      "category": "landmark",
+      "lat": 10.782588,
+      "lon": 106.695889,
+      "wiki_query": "Ho Con Rua Ho Chi Minh",
+      "source_dataset": "osm_overpass_hcmc",
+      "priority": true
+    },
+    {
+      "poi_id": "hcmc_osm_03981b5779a18b5c",
+      "name": "Chợ Bà Chiểu",
+      "category": "market",
+      "lat": 10.801682,
+      "lon": 106.698818,
+      "wiki_query": "Cho Ba Chieu",
+      "source_dataset": "osm_overpass_hcmc",
+      "priority": true
+    },
+    {
+      "poi_id": "hcmc_osm_3b9aaccd0ae91f2f",
+      "name": "Cầu Mống",
+      "category": "landmark",
+      "lat": 10.768069,
+      "lon": 106.703669,
+      "wiki_query": "Cau Mong Ho Chi Minh",
+      "source_dataset": "osm_overpass_hcmc",
+      "priority": true
+    },
+    {
+      "poi_id": "hcmc_osm_162d5706cf27fc39",
+      "name": "Công viên Bến Bạch Đằng",
+      "category": "park",
+      "lat": 10.77228,
+      "lon": 106.706489,
+      "wiki_query": "Bach Dang Wharf",
+      "source_dataset": "osm_overpass_hcmc",
+      "priority": true
+    },
+    {
+      "poi_id": "hcmc_osm_431324d28d2fe989",
+      "name": "Cầu Ba Son",
+      "category": "landmark",
+      "lat": 10.779366,
+      "lon": 106.710561,
+      "wiki_query": "Ba Son Bridge Ho Chi Minh",
+      "source_dataset": "osm_overpass_hcmc",
+      "priority": true
+    },
+    {
+      "poi_id": "hcmc_osm_3f502f6e298948d0",
+      "name": "Cầu Thủ Thiêm",
+      "category": "landmark",
+      "lat": 10.789644,
+      "lon": 106.716063,
+      "wiki_query": "Thu Thiem Bridge",
+      "source_dataset": "osm_overpass_hcmc",
+      "priority": true
+    },
+    {
+      "poi_id": "vnp2_3ec262e6d7603ef2",
+      "name": "Landmark 81",
+      "category": "architecture",
+      "lat": 10.795021,
+      "lon": 106.721542,
+      "wiki_query": "Landmark 81 Ho Chi Minh",
+      "source_dataset": "vietnam_landmarks_csv",
+      "priority": true
+    },
+    {
+      "poi_id": "vnp2_c4a2c069020fe36e",
+      "name": "Tòa tháp Bitexco Financial Tower",
+      "category": "architecture",
+      "lat": 10.771542,
+      "lon": 106.704218,
+      "wiki_query": "Bitexco Financial Tower",
+      "source_dataset": "vietnam_landmarks_csv",
+      "priority": true
+    },
+    {
+      "poi_id": "vnp2_aaa150e5c56134d0",
+      "name": "Bến Nhà Rồng",
+      "category": "museum",
+      "lat": 10.768142,
+      "lon": 106.706782,
+      "wiki_query": "Nha Rong Wharf",
+      "source_dataset": "vietnam_landmarks_csv",
+      "priority": true
+    },
+    {
+      "poi_id": "vnp2_752aaaf0c74810fe",
+      "name": "Phố đi bộ Nguyễn Huệ",
+      "category": "public_space",
+      "lat": 10.773821,
+      "lon": 106.703214,
+      "wiki_query": "Nguyen Hue Street Ho Chi Minh",
+      "source_dataset": "vietnam_landmarks_csv",
+      "priority": true
+    },
+    {
+      "poi_id": "hcmc_osm_d1e0605d6404c4bb",
+      "name": "Nhà hát Thành phố",
+      "category": "landmark",
+      "lat": 10.776711,
+      "lon": 106.703219,
+      "wiki_query": "Municipal Theatre Ho Chi Minh City",
+      "source_dataset": "osm_overpass_hcmc",
+      "priority": true
+    },
+    {
+      "poi_id": "hcmc_osm_a281e9d8705c9219",
+      "name": "Chợ Bình Tây",
+      "category": "market",
+      "lat": 10.749331,
+      "lon": 106.651068,
+      "wiki_query": "Binh Tay Market",
+      "source_dataset": "osm_overpass_hcmc",
+      "priority": true
+    },
+    {
+      "poi_id": "hcmc_osm_0b163c3dfd6366b2",
+      "name": "Chợ Tân Định",
+      "category": "market",
+      "lat": 10.7899,
+      "lon": 106.690051,
+      "wiki_query": "Tan Dinh Market",
+      "source_dataset": "osm_overpass_hcmc",
+      "priority": true
+    },
+    {
+      "poi_id": "hcmc_osm_1da0ca827035d564",
+      "name": "Nhà thờ Tân Định",
+      "category": "religious",
+      "lat": 10.788349,
+      "lon": 106.690658,
+      "wiki_query": "Tan Dinh Church",
+      "source_dataset": "osm_overpass_hcmc",
+      "priority": true
+    },
+    {
+      "poi_id": "hcmc_osm_6655d21ecff37583",
+      "name": "Chùa Vĩnh Nghiêm",
+      "category": "religious",
+      "lat": 10.790363,
+      "lon": 106.682294,
+      "wiki_query": "Vinh Nghiem Pagoda Ho Chi Minh",
+      "source_dataset": "osm_overpass_hcmc",
+      "priority": true
+    },
+    {
+      "poi_id": "hcmc_osm_24246e61021b6b99",
+      "name": "Chùa Ngọc Hoàng",
+      "category": "religious",
+      "lat": 10.791528,
+      "lon": 106.697687,
+      "wiki_query": "Jade Emperor Pagoda",
+      "source_dataset": "osm_overpass_hcmc",
+      "priority": true
+    },
+    {
+      "poi_id": "hcmc_osm_77239b390af3fdd7",
+      "name": "Chùa Giác Lâm",
+      "category": "religious",
+      "lat": 10.77803,
+      "lon": 106.64923,
+      "wiki_query": "Giac Lam Pagoda",
+      "source_dataset": "osm_overpass_hcmc",
+      "priority": true
+    },
+    {
+      "poi_id": "hcmc_osm_5a02fecc119ba06c",
+      "name": "chùa Bà Thiên Hậu",
+      "category": "religious",
+      "lat": 10.784471,
+      "lon": 106.757196,
+      "wiki_query": "Thien Hau Temple Ho Chi Minh",
+      "source_dataset": "osm_overpass_hcmc",
+      "priority": true
+    },
+    {
+      "poi_id": "hcmc_osm_f351dff19195ddeb",
+      "name": "Thảo Cầm Viên Sài Gòn",
+      "category": "park",
+      "lat": 10.787808,
+      "lon": 106.706457,
+      "wiki_query": "Saigon Zoo and Botanical Gardens",
+      "source_dataset": "osm_overpass_hcmc",
+      "priority": true
+    },
+    {
+      "poi_id": "hcmc_osm_25683ed54dbd55df",
+      "name": "Công viên Lê Văn Tám",
+      "category": "park",
+      "lat": 10.788241,
+      "lon": 106.693757,
+      "wiki_query": "Le Van Tam Park",
+      "source_dataset": "osm_overpass_hcmc",
+      "priority": true
+    },
+    {
+      "poi_id": "hcmc_osm_67e54d64819a8cf0",
+      "name": "Công viên 23 tháng 9",
+      "category": "park",
+      "lat": 10.769568,
+      "lon": 106.693941,
+      "wiki_query": "23 September Park Ho Chi Minh",
+      "source_dataset": "osm_overpass_hcmc",
+      "priority": true
+    },
+    {
+      "poi_id": "hcmc_osm_1ef1021c90a038ea",
+      "name": "Công viên Hoàng Văn Thụ",
+      "category": "park",
+      "lat": 10.80251,
+      "lon": 106.664516,
+      "wiki_query": "Hoang Van Thu Park",
+      "source_dataset": "osm_overpass_hcmc",
+      "priority": true
+    },
+    {
+      "poi_id": "hcmc_osm_8030c68e9347d420",
+      "name": "Công viên Lê Thị Riêng",
+      "category": "park",
+      "lat": 10.784822,
+      "lon": 106.664588,
+      "wiki_query": "Le Thi Rieng Park",
+      "source_dataset": "osm_overpass_hcmc",
+      "priority": true
+    },
+    {
+      "poi_id": "hcmc_osm_8ee9f1597ee5681f",
+      "name": "Công viên Vinhomes Central Park",
+      "category": "park",
+      "lat": 10.793491,
+      "lon": 106.724229,
+      "wiki_query": "Vinhomes Central Park",
+      "source_dataset": "osm_overpass_hcmc",
+      "priority": true
+    },
+    {
+      "poi_id": "hcmc_osm_68ba8ac7307a8325",
+      "name": "Trụ sở Ủy ban nhân dân Thành phố Hồ Chí Minh",
+      "category": "landmark",
+      "lat": 10.776596,
+      "lon": 106.700955,
+      "wiki_query": "Ho Chi Minh City Hall",
+      "source_dataset": "osm_overpass_hcmc",
+      "priority": true
+    },
+    {
+      "poi_id": "hcmc_osm_044212d3e4c6004e",
+      "name": "Cầu Sài Gòn",
+      "category": "landmark",
+      "lat": 10.79884,
+      "lon": 106.72718,
+      "wiki_query": "Saigon Bridge",
+      "source_dataset": "osm_overpass_hcmc",
+      "priority": true
+    },
+    {
+      "poi_id": "hcmc_osm_132a890f3b1ead76",
+      "name": "Cầu Phú Mỹ",
+      "category": "landmark",
+      "lat": 10.747152,
+      "lon": 106.749015,
+      "wiki_query": "Phu My Bridge",
+      "source_dataset": "osm_overpass_hcmc",
+      "priority": true
+    },
+    {
+      "poi_id": "hcmc_osm_1d05baf63c441044",
+      "name": "Cầu Bình Lợi",
+      "category": "landmark",
+      "lat": 10.823932,
+      "lon": 106.706385,
+      "wiki_query": "Binh Loi Bridge",
+      "source_dataset": "osm_overpass_hcmc",
+      "priority": true
+    },
+    {
+      "poi_id": "hcmc_osm_380a8eaad7cfb117",
+      "name": "Cầu Ánh Sao",
+      "category": "landmark",
+      "lat": 10.724845,
+      "lon": 106.718517,
+      "wiki_query": "Starlight Bridge Ho Chi Minh",
+      "source_dataset": "osm_overpass_hcmc",
+      "priority": true
+    },
+    {
+      "poi_id": "hcmc_osm_91d5a3b5edeb0d72",
+      "name": "Khu Du Lịch Bình Qưới",
+      "category": "landmark",
+      "lat": 10.829499,
+      "lon": 106.739254,
+      "wiki_query": "Binh Quoi Village",
+      "source_dataset": "osm_overpass_hcmc",
+      "priority": true
+    },
+    {
+      "poi_id": "hcmc_osm_3b398fe2b129988a",
+      "name": "Công Viên Văn hóa Đầm Sen",
+      "category": "park",
+      "lat": 10.765897,
+      "lon": 106.638642,
+      "wiki_query": "Dam Sen Cultural Park",
+      "source_dataset": "osm_overpass_hcmc",
+      "priority": true
+    },
+    {
+      "poi_id": "hcmc_osm_d697672676514110",
+      "name": "Đường Sách",
+      "category": "landmark",
+      "lat": 10.780573,
+      "lon": 106.699695,
+      "wiki_query": "Ho Chi Minh City Book Street",
+      "source_dataset": "osm_overpass_hcmc",
+      "priority": true
+    },
+    {
+      "poi_id": "hcmc_osm_5de44037992e0a9e",
+      "name": "Tân Sơn",
+      "category": "landmark",
+      "lat": 10.824237,
+      "lon": 106.64081,
+      "wiki_query": "Tan Son Nhat International Airport",
+      "source_dataset": "osm_overpass_hcmc",
+      "priority": true
+    },
+    {
+      "poi_id": "hcmc_osm_b3ea691b3ce8dfdb",
+      "name": "Việt Nam Quốc tự",
+      "category": "religious",
+      "lat": 10.772071,
+      "lon": 106.673279,
+      "wiki_query": "Viet Nam Quoc Tu",
+      "source_dataset": "osm_overpass_hcmc",
+      "priority": true
+    },
+    {
+      "poi_id": "hcmc_osm_6ec8dbd0a68a5f1c",
+      "name": "Nhà thờ Huyện Sỹ",
+      "category": "religious",
+      "lat": 10.768609,
+      "lon": 106.688957,
+      "wiki_query": "Huyen Sy Church",
+      "source_dataset": "osm_overpass_hcmc",
+      "priority": true
+    },
+    {
+      "poi_id": "hcmc_osm_a7a212ef8bc6d4c0",
+      "name": "Nhà thờ Chợ Quán",
+      "category": "religious",
+      "lat": 10.757331,
+      "lon": 106.681733,
+      "wiki_query": "Cho Quan Church",
+      "source_dataset": "osm_overpass_hcmc",
+      "priority": true
+    },
+    {
+      "poi_id": "hcmc_osm_13edeb9db95b1538",
+      "name": "Chợ An Đông",
+      "category": "market",
+      "lat": 10.758105,
+      "lon": 106.672184,
+      "wiki_query": "An Dong Market",
+      "source_dataset": "osm_overpass_hcmc",
+      "priority": true
+    },
+    {
+      "poi_id": "hcmc_osm_aa1623eb621957d8",
+      "name": "Chợ Hoa Hồ Thị Kỷ",
+      "category": "market",
+      "lat": 10.765672,
+      "lon": 106.677406,
+      "wiki_query": "Ho Thi Ky Flower Market",
+      "source_dataset": "osm_overpass_hcmc",
+      "priority": true
+    },
+    {
+      "poi_id": "hcmc_osm_347c8a9c87ec535d",
+      "name": "Chợ Hạnh Thông Tây",
+      "category": "market",
+      "lat": 10.835642,
+      "lon": 106.658679,
+      "wiki_query": "Hanh Thong Tay Market",
+      "source_dataset": "osm_overpass_hcmc",
+      "priority": true
+    },
+    {
+      "poi_id": "hcmc_osm_7380040deca582d9",
+      "name": "Cầu Chữ Y",
+      "category": "landmark",
+      "lat": 10.752282,
+      "lon": 106.684001,
+      "wiki_query": "Chu Y Bridge Ho Chi Minh",
+      "source_dataset": "osm_overpass_hcmc",
+      "priority": true
+    },
+    {
+      "poi_id": "hcmc_osm_c9c33c9d5d3cd51e",
+      "name": "Cầu Nguyễn Văn Cừ",
+      "category": "landmark",
+      "lat": 10.754395,
+      "lon": 106.687653,
+      "wiki_query": "Nguyen Van Cu Bridge",
+      "source_dataset": "osm_overpass_hcmc",
+      "priority": true
+    },
+    {
+      "poi_id": "hcmc_osm_49be4896ceb9c7c4",
+      "name": "Cầu Calmette",
+      "category": "landmark",
+      "lat": 10.765491,
+      "lon": 106.701116,
+      "wiki_query": "Calmette Bridge",
+      "source_dataset": "osm_overpass_hcmc",
+      "priority": true
+    },
+    {
+      "poi_id": "hcmc_osm_2b0dd949e04d5f0b",
+      "name": "Cầu Ông Lãnh",
+      "category": "landmark",
+      "lat": 10.764099,
+      "lon": 106.697885,
+      "wiki_query": "Ong Lanh Bridge",
+      "source_dataset": "osm_overpass_hcmc",
+      "priority": true
+    },
+    {
+      "poi_id": "hcmc_osm_3091050b82b248a7",
+      "name": "Công viên bờ sông Sài Gòn",
+      "category": "landmark",
+      "lat": 10.771667,
+      "lon": 106.709736,
+      "wiki_query": "Saigon Riverside Park Thu Thiem",
+      "source_dataset": "osm_overpass_hcmc",
+      "priority": true
+    },
+    {
+      "poi_id": "hcmc_osm_d56980ff540de6c8",
+      "name": "Bến Linh Đông",
+      "category": "public_space",
+      "lat": 10.83496,
+      "lon": 106.746407,
+      "wiki_query": "Bến Linh Đông",
+      "source_dataset": "osm_overpass_hcmc",
+      "priority": false
+    },
+    {
+      "poi_id": "hcmc_osm_9de7b7ec83a90ae0",
+      "name": "Chung cư City Garden",
+      "category": "park",
+      "lat": 10.793756,
+      "lon": 106.712116,
+      "wiki_query": "Chung cư City Garden",
+      "source_dataset": "osm_overpass_hcmc",
+      "priority": false
+    },
+    {
+      "poi_id": "hcmc_osm_b2966ceca36608dd",
+      "name": "Chợ An Dương Vương",
+      "category": "market",
+      "lat": 10.741925,
+      "lon": 106.622299,
+      "wiki_query": "Chợ An Dương Vương",
+      "source_dataset": "osm_overpass_hcmc",
+      "priority": false
+    },
+    {
+      "poi_id": "hcmc_osm_12a861c7768b7899",
+      "name": "Chợ An Lạc",
+      "category": "market",
+      "lat": 10.741818,
+      "lon": 106.620112,
+      "wiki_query": "Chợ An Lạc",
+      "source_dataset": "osm_overpass_hcmc",
+      "priority": false
+    },
+    {
+      "poi_id": "hcmc_osm_595981e82412b29b",
+      "name": "Chợ Ba Đình",
+      "category": "market",
+      "lat": 10.748236,
+      "lon": 106.668448,
+      "wiki_query": "Chợ Ba Đình",
+      "source_dataset": "osm_overpass_hcmc",
+      "priority": false
+    },
+    {
+      "poi_id": "hcmc_osm_586777de53e9d77c",
+      "name": "Chợ Bà Hoa",
+      "category": "market",
+      "lat": 10.791689,
+      "lon": 106.647484,
+      "wiki_query": "Chợ Bà Hoa",
+      "source_dataset": "osm_overpass_hcmc",
+      "priority": false
+    },
+    {
+      "poi_id": "hcmc_osm_0a0c61e5be49f322",
+      "name": "Chợ Bà Điểm",
+      "category": "market",
+      "lat": 10.840268,
+      "lon": 106.600102,
+      "wiki_query": "Chợ Bà Điểm",
+      "source_dataset": "osm_overpass_hcmc",
+      "priority": false
+    },
+    {
+      "poi_id": "hcmc_osm_d4e312a678a778f4",
+      "name": "Chợ Bàn Cờ",
+      "category": "market",
+      "lat": 10.768574,
+      "lon": 106.680412,
+      "wiki_query": "Chợ Bàn Cờ",
+      "source_dataset": "osm_overpass_hcmc",
+      "priority": false
+    },
+    {
+      "poi_id": "hcmc_osm_db75fd3dd466c537",
+      "name": "Chợ Bàu Sen",
+      "category": "market",
+      "lat": 10.758116,
+      "lon": 106.678483,
+      "wiki_query": "Chợ Bàu Sen",
+      "source_dataset": "osm_overpass_hcmc",
+      "priority": false
+    },
+    {
+      "poi_id": "hcmc_osm_7322263a6d2aea96",
+      "name": "Chợ Bình Long",
+      "category": "market",
+      "lat": 10.781893,
+      "lon": 106.616905,
+      "wiki_query": "Chợ Bình Long",
+      "source_dataset": "osm_overpass_hcmc",
+      "priority": false
+    },
+    {
+      "poi_id": "hcmc_osm_6bd3a34b4cb50fa6",
+      "name": "Chợ Bình Thới",
+      "category": "market",
+      "lat": 10.759419,
+      "lon": 106.642536,
+      "wiki_query": "Chợ Bình Thới",
+      "source_dataset": "osm_overpass_hcmc",
+      "priority": false
+    },
+    {
+      "poi_id": "hcmc_osm_6b24eb70ec73ec76",
+      "name": "Chợ Bình Trưng",
+      "category": "market",
+      "lat": 10.788955,
+      "lon": 106.755615,
+      "wiki_query": "Chợ Bình Trưng",
+      "source_dataset": "osm_overpass_hcmc",
+      "priority": false
+    },
+    {
+      "poi_id": "hcmc_osm_41901f13168560dc",
+      "name": "Chợ Bình Trị Đông",
+      "category": "market",
+      "lat": 10.763585,
+      "lon": 106.612579,
+      "wiki_query": "Chợ Bình Trị Đông",
+      "source_dataset": "osm_overpass_hcmc",
+      "priority": false
+    },
+    {
+      "poi_id": "hcmc_osm_7a45a41a307faf03",
+      "name": "Chợ Bốn Xã mới",
+      "category": "market",
+      "lat": 10.773189,
+      "lon": 106.620791,
+      "wiki_query": "Chợ Bốn Xã mới",
+      "source_dataset": "osm_overpass_hcmc",
+      "priority": false
+    },
+    {
+      "poi_id": "hcmc_osm_1ec6f9cce8b6d5e5",
+      "name": "Chợ Campuchia",
+      "category": "market",
+      "lat": 10.763367,
+      "lon": 106.677602,
+      "wiki_query": "Chợ Campuchia",
+      "source_dataset": "osm_overpass_hcmc",
+      "priority": false
+    },
+    {
+      "poi_id": "hcmc_osm_42bdcfbc6d613a64",
+      "name": "Chợ Cây Quéo",
+      "category": "market",
+      "lat": 10.808929,
+      "lon": 106.686875,
+      "wiki_query": "Chợ Cây Quéo",
+      "source_dataset": "osm_overpass_hcmc",
+      "priority": false
+    },
+    {
+      "poi_id": "hcmc_osm_49129c7517f485ad",
+      "name": "Chợ Cầu Đồng",
+      "category": "market",
+      "lat": 10.868873,
+      "lon": 106.684051,
+      "wiki_query": "Chợ Cầu Đồng",
+      "source_dataset": "osm_overpass_hcmc",
+      "priority": false
+    },
+    {
+      "poi_id": "hcmc_osm_fa04eddab3759c24",
+      "name": "Chợ Gò Vấp",
+      "category": "market",
+      "lat": 10.823505,
+      "lon": 106.68722,
+      "wiki_query": "Chợ Gò Vấp",
+      "source_dataset": "osm_overpass_hcmc",
+      "priority": false
+    },
+    {
+      "poi_id": "hcmc_osm_c8a9f471d09449f7",
+      "name": "Chợ Hiệp Bình Chánh",
+      "category": "market",
+      "lat": 10.830826,
+      "lon": 106.729071,
+      "wiki_query": "Chợ Hiệp Bình Chánh",
+      "source_dataset": "osm_overpass_hcmc",
+      "priority": false
+    },
+    {
+      "poi_id": "hcmc_osm_7315b9d5a9936148",
+      "name": "Chợ Hiệp Tân",
+      "category": "market",
+      "lat": 10.772025,
+      "lon": 106.629699,
+      "wiki_query": "Chợ Hiệp Tân",
+      "source_dataset": "osm_overpass_hcmc",
+      "priority": false
+    },
+    {
+      "poi_id": "hcmc_osm_3905a2ab8be24d67",
+      "name": "Chợ Hoa Tươi Đầm Sen",
+      "category": "market",
+      "lat": 10.769697,
+      "lon": 106.642783,
+      "wiki_query": "Chợ Hoa Tươi Đầm Sen",
+      "source_dataset": "osm_overpass_hcmc",
+      "priority": false
+    },
+    {
+      "poi_id": "hcmc_osm_378af5f4b1c3cb55",
+      "name": "Chợ Hòa Bình",
+      "category": "market",
+      "lat": 10.752048,
+      "lon": 106.675648,
+      "wiki_query": "Chợ Hòa Bình",
+      "source_dataset": "osm_overpass_hcmc",
+      "priority": false
+    },
+    {
+      "poi_id": "hcmc_osm_dfafff87f352cf7f",
+      "name": "Chợ Hóc Môn",
+      "category": "market",
+      "lat": 10.888885,
+      "lon": 106.597021,
+      "wiki_query": "Chợ Hóc Môn",
+      "source_dataset": "osm_overpass_hcmc",
+      "priority": false
+    },
+    {
+      "poi_id": "hcmc_osm_5773beee8e5b8c90",
+      "name": "Chợ Nguyễn Đình Chiểu",
+      "category": "market",
+      "lat": 10.804636,
+      "lon": 106.680005,
+      "wiki_query": "Chợ Nguyễn Đình Chiểu",
+      "source_dataset": "osm_overpass_hcmc",
+      "priority": false
+    },
+    {
+      "poi_id": "hcmc_osm_5e9cfec858dad02d",
+      "name": "Chợ Ngã Ba Bầu",
+      "category": "market",
+      "lat": 10.87017,
+      "lon": 106.615434,
+      "wiki_query": "Chợ Ngã Ba Bầu",
+      "source_dataset": "osm_overpass_hcmc",
+      "priority": false
+    },
+    {
+      "poi_id": "hcmc_osm_9598ebd120e804b2",
+      "name": "Chợ Phú Lợi",
+      "category": "market",
+      "lat": 10.723942,
+      "lon": 106.63546,
+      "wiki_query": "Chợ Phú Lợi",
+      "source_dataset": "osm_overpass_hcmc",
+      "priority": false
+    },
+    {
+      "poi_id": "hcmc_osm_69304201f200fda8",
+      "name": "Chợ Phú Thuận",
+      "category": "market",
+      "lat": 10.727925,
+      "lon": 106.736031,
+      "wiki_query": "Chợ Phú Thuận",
+      "source_dataset": "osm_overpass_hcmc",
+      "priority": false
+    },
+    {
+      "poi_id": "hcmc_osm_cc5c218f09910b2c",
+      "name": "Chợ Phú Định",
+      "category": "market",
+      "lat": 10.748235,
+      "lon": 106.633198,
+      "wiki_query": "Chợ Phú Định",
+      "source_dataset": "osm_overpass_hcmc",
+      "priority": false
+    },
+    {
+      "poi_id": "hcmc_osm_eea3d7e18aae2989",
+      "name": "Chợ Phạm Thế Hiển",
+      "category": "market",
+      "lat": 10.743229,
+      "lon": 106.671111,
+      "wiki_query": "Chợ Phạm Thế Hiển",
+      "source_dataset": "osm_overpass_hcmc",
+      "priority": false
+    },
+    {
+      "poi_id": "hcmc_osm_04115738f03d9f5a",
+      "name": "Chợ Phạm Văn Hai",
+      "category": "market",
+      "lat": 10.794773,
+      "lon": 106.6627,
+      "wiki_query": "Chợ Phạm Văn Hai",
+      "source_dataset": "osm_overpass_hcmc",
+      "priority": false
+    },
+    {
+      "poi_id": "hcmc_osm_cacc314bf68834c7",
+      "name": "Chợ Rạch Ông",
+      "category": "market",
+      "lat": 10.746806,
+      "lon": 106.686454,
+      "wiki_query": "Chợ Rạch Ông",
+      "source_dataset": "osm_overpass_hcmc",
+      "priority": false
+    },
+    {
+      "poi_id": "hcmc_osm_ab3a548899dda525",
+      "name": "Chợ Thiếc",
+      "category": "market",
+      "lat": 10.759805,
+      "lon": 106.656723,
+      "wiki_query": "Chợ Thiếc",
+      "source_dataset": "osm_overpass_hcmc",
+      "priority": false
+    },
+    {
+      "poi_id": "hcmc_osm_bb44222312e7d0ce",
+      "name": "Chợ Thạnh Mỹ Lợi",
+      "category": "market",
+      "lat": 10.769532,
+      "lon": 106.767562,
+      "wiki_query": "Chợ Thạnh Mỹ Lợi",
+      "source_dataset": "osm_overpass_hcmc",
+      "priority": false
+    },
+    {
+      "poi_id": "hcmc_osm_63514d68f51b79da",
+      "name": "Chợ Trần Hữu Trang",
+      "category": "market",
+      "lat": 10.793498,
+      "lon": 106.671822,
+      "wiki_query": "Chợ Trần Hữu Trang",
+      "source_dataset": "osm_overpass_hcmc",
+      "priority": false
+    },
+    {
+      "poi_id": "hcmc_osm_7f8fb6e72d2330a3",
+      "name": "Chợ Trần Văn Quang",
+      "category": "market",
+      "lat": 10.778651,
+      "lon": 106.646954,
+      "wiki_query": "Chợ Trần Văn Quang",
+      "source_dataset": "osm_overpass_hcmc",
+      "priority": false
+    },
+    {
+      "poi_id": "hcmc_osm_cf6b5b59291c6059",
+      "name": "Chợ Tân Bình",
+      "category": "market",
+      "lat": 10.786077,
+      "lon": 106.653281,
+      "wiki_query": "Chợ Tân Bình",
+      "source_dataset": "osm_overpass_hcmc",
+      "priority": false
+    },
+    {
+      "poi_id": "hcmc_osm_cea396fca74decfc",
+      "name": "Chợ Tân Hòa Đông",
+      "category": "market",
+      "lat": 10.759992,
+      "lon": 106.627241,
+      "wiki_query": "Chợ Tân Hòa Đông",
+      "source_dataset": "osm_overpass_hcmc",
+      "priority": false
+    },
+    {
+      "poi_id": "hcmc_osm_a8266e935eaf9330",
+      "name": "Chợ Tân Hưng (Chợ Ông Địa)",
+      "category": "market",
+      "lat": 10.779118,
+      "lon": 106.652659,
+      "wiki_query": "Chợ Tân Hưng (Chợ Ông Địa)",
+      "source_dataset": "osm_overpass_hcmc",
+      "priority": false
+    },
+    {
+      "poi_id": "hcmc_osm_7606657c2fab4943",
+      "name": "Chợ Tân Kiểng 1",
+      "category": "market",
+      "lat": 10.75152,
+      "lon": 106.705498,
+      "wiki_query": "Chợ Tân Kiểng 1",
+      "source_dataset": "osm_overpass_hcmc",
+      "priority": false
+    }
+  ]
+}

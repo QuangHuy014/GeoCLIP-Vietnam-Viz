@@ -1,0 +1,65 @@
+venue_slug,poi_id,name,category,lat,lon,district,province,address,aliases,wiki_query
+quang_truong_lam_vien,lamdong_osm_9f10239acca268e2,Quảng trường Lâm Viên,public_space,11.938841,108.445013,TP. Đà Lạt,Tỉnh Lâm Đồng,"Quảng trường Lâm Viên, Phường 10, TP. Đà Lạt, Tỉnh Lâm Đồng","Quang truong Lam Vien|Nu hoa Atiso|Hoa Da Quy Da Lat",Quảng trường Lâm Viên|Lam Vien Da Lat
+nha_tho_con_ga,lamdong_osm_249727423,Nhà thờ Chính tòa Đà Lạt,religious,11.936157,108.437704,TP. Đà Lạt,Tỉnh Lâm Đồng,"15 Trần Phú, TP. Đà Lạt, Tỉnh Lâm Đồng","Nha tho Chanh toa|Nha tho Con Ga|Da Lat Cathedral",Cathedral Da Lat|Nhà thờ Con Gà
+ho_xuan_huong,lamdong_osm_5f9300ad857d7d0a,Hồ Xuân Hương,viewpoint,11.945011,108.445363,TP. Đà Lạt,Tỉnh Lâm Đồng,"Hồ Xuân Hương, TP. Đà Lạt, Tỉnh Lâm Đồng",Ho Xuan Huong Da Lat,Xuan Huong Lake
+ga_da_lat,lamdong_osm_cfab57f342fa87f2,Ga Đà Lạt,landmark,11.941638,108.454489,TP. Đà Lạt,Tỉnh Lâm Đồng,"01 Quang Trung, TP. Đà Lạt, Tỉnh Lâm Đồng",Da Lat Railway Station,Da Lat station|Ga Đà Lạt
+cho_da_lat,lamdong_osm_e225ec1775e27147,Chợ Đà Lạt,market,11.943520,108.437210,TP. Đà Lạt,Tỉnh Lâm Đồng,"Đường Nguyễn Thị Minh Khai, TP. Đà Lạt, Tỉnh Lâm Đồng",Cho dem Da Lat|Da Lat Market,Da Lat Market|Chợ Đà Lạt
+nha_tho_domaine,lamdong_osm_3b742f88e8a8a414,Nhà thờ Domaine de Marie,religious,11.949662,108.430137,TP. Đà Lạt,Tỉnh Lâm Đồng,"1 Ngô Quyền, TP. Đà Lạt, Tỉnh Lâm Đồng",Domaine de Marie Da Lat,Domaine de Marie
+thien_vien_truc_lam,vnp2_db66fbb5d7d1d76a,Thiền Viện Trúc Lâm,religious,11.903632,108.435621,TP. Đà Lạt,Tỉnh Lâm Đồng,"Núi Phụng Hoàng, Hồ Tuyền Lâm, TP. Đà Lạt, Tỉnh Lâm Đồng",Truc Lam Zen Monastery,Truc Lam Monastery|Thiền Viện Trúc Lâm
+ho_tuyen_lam,lamdong_osm_71f74bd9a06b9881,Hồ Tuyền Lâm,viewpoint,11.899554,108.437298,TP. Đà Lạt,Tỉnh Lâm Đồng,"Hồ Tuyền Lâm, TP. Đà Lạt, Tỉnh Lâm Đồng",Tuyen Lam Lake,Tuyen Lam Lake|Hồ Tuyền Lâm
+thac_datanla,lamdong_osm_1d4940dbedf23646,Thác Datanla,landmark,11.901238,108.448976,TP. Đà Lạt,Tỉnh Lâm Đồng,"Quốc lộ 20 Đèo Prenn, TP. Đà Lạt, Tỉnh Lâm Đồng",Datanla Waterfall,Datanla
+doi_che_cau_dat,curated_doi_che_cau_dat,Đồi chè Cầu Đất,viewpoint,11.882245,108.557478,TP. Đà Lạt,Tỉnh Lâm Đồng,"Xuân Trường, TP. Đà Lạt, Tỉnh Lâm Đồng","Cau Dat Tea Hill|Doi tra Cau Dat",Cầu Đất|Cau Dat tea
+dinh_iii_bao_dai,curated_dinh_iii_bao_dai,Dinh III Bảo Đại,landmark,11.930047,108.429674,TP. Đà Lạt,Tỉnh Lâm Đồng,"1 Triệu Việt Vương, TP. Đà Lạt, Tỉnh Lâm Đồng","Dinh 3 Bao Dai|Bao Dai Summer Palace",Bao Dai Palace|Dinh Bảo Đại
+biet_thu_hang_nga,lamdong_osm_9f1d352ee137511a,Biệt Thự Hằng Nga - Crazy House,museum,11.934689,108.430740,TP. Đà Lạt,Tỉnh Lâm Đồng,"03 Huỳnh Thúc Kháng, TP. Đà Lạt, Tỉnh Lâm Đồng","Crazy House|Biet thu Hang Nga",Crazy House Dalat|Hang Nga
+thung_lung_tinh_yeu,curated_thung_lung_tinh_yeu,Thung lũng Tình Yêu,park,11.979382,108.452382,TP. Đà Lạt,Tỉnh Lâm Đồng,"5–7 Mai Anh Đào, TP. Đà Lạt, Tỉnh Lâm Đồng",Valley of Love Da Lat,Thung lũng Tình Yêu|Valley of Love Dalat
+vuon_hoa_thanh_pho,curated_vuon_hoa_da_lat,Vườn hoa thành phố Đà Lạt,park,11.947800,108.451900,TP. Đà Lạt,Tỉnh Lâm Đồng,"Trần Quốc Toản, TP. Đà Lạt, Tỉnh Lâm Đồng",Dalat Flower Garden,Dalat Flower Park|Vườn hoa Đà Lạt
+chua_linh_phuoc,curated_chua_linh_phuoc,Chùa Linh Phước (Chùa Ve Chai),religious,11.944700,108.500800,TP. Đà Lạt,Tỉnh Lâm Đồng,"120 Tự Phước, Trại Mát, TP. Đà Lạt, Tỉnh Lâm Đồng","Chua Linh Phuoc|Chua Ve Chai",Linh Phuoc Pagoda|Chùa Linh Phước
+cao_dang_su_pham,curated_cao_dang_su_pham,Trường Cao đẳng Sư phạm Đà Lạt,landmark,11.945400,108.455700,TP. Đà Lạt,Tỉnh Lâm Đồng,"109 Yersin, TP. Đà Lạt, Tỉnh Lâm Đồng",Grand Lycee Yersin Da Lat,Pedagogical College Da Lat|Sư phạm Đà Lạt
+nui_langbiang,curated_nui_langbiang,Núi Lang Biang,viewpoint,12.047257,108.440583,Huyện Lạc Dương,Tỉnh Lâm Đồng,"Thị trấn Lạc Dương, Huyện Lạc Dương, Tỉnh Lâm Đồng",LangBiang Mountain,Langbiang
+zoodoo_da_lat,curated_zoodoo_dalat,ZooDoo Đà Lạt (Vườn thú & Cafe),park,12.112208,108.586289,Huyện Lạc Dương,Tỉnh Lâm Đồng,"Tiểu khu 94A, Xã Đạ Nhim, Huyện Lạc Dương, Tỉnh Lâm Đồng","ZooDoo|ZooDoo Cafe|ZooDoo Zoo",
+puppy_farm_da_lat,curated_puppy_farm_dalat,Nông Trại Cún Puppy Farm,park,11.962664,108.389072,TP. Đà Lạt,Tỉnh Lâm Đồng,"Cam Ly, Măng Lin, Phường 7, TP. Đà Lạt, Tỉnh Lâm Đồng","Puppy Farm|Nong trai Cun|Chika Farm",
+thac_pongour,curated_thac_pongour,Thác Pongour,viewpoint,11.688168,108.265079,Huyện Đức Trọng,Tỉnh Lâm Đồng,"Xã Tân Hội, Huyện Đức Trọng, Tỉnh Lâm Đồng",Pongour Waterfall,Pongour
+thac_dambri,curated_thac_dambri,Thác Đambri,viewpoint,11.641966,107.742917,TP. Bảo Lộc,Tỉnh Lâm Đồng,"Thôn 14, Xã Đamb'ri, TP. Bảo Lộc, Tỉnh Lâm Đồng",Dambri Waterfall,Dambri Waterfall|Thác Đambri
+linh_quy_phap_an,curated_linh_quy_phap_an,Chùa Linh Quy Pháp Ấn,religious,11.434973,107.815925,Huyện Bảo Lâm,Tỉnh Lâm Đồng,"Đồi 45, Thôn 4, Xã Lộc Thành, Huyện Bảo Lâm, Tỉnh Lâm Đồng",Linh Quy Phap An,Linh Quy Phap An
+tui_mo_to_cafe,curated_tui_mo_to,Tiệm Cà Phê Túi Mơ To,cafe,11.946518,108.488504,TP. Đà Lạt,Tỉnh Lâm Đồng,"Hẻm 31 Sào Nam, TP. Đà Lạt, Tỉnh Lâm Đồng",Tui Mo To Coffee,
+binh_minh_oi_cafe,curated_binh_minh_oi,Tiệm Cà Phê Bình Minh Ơi,cafe,11.931276,108.464472,TP. Đà Lạt,Tỉnh Lâm Đồng,"89 Hoàng Hoa Thám, TP. Đà Lạt, Tỉnh Lâm Đồng",Binh Minh Oi Cafe,
+lung_chung_cafe,curated_lung_chung,Lưng Chừng Coffee,cafe,11.925539,108.446845,TP. Đà Lạt,Tỉnh Lâm Đồng,"Hẻm 31/8 Đường 3 Tháng 4, TP. Đà Lạt, Tỉnh Lâm Đồng",Lung Chung Coffee,
+horizon_cafe,curated_horizon_cafe,Horizon Coffee Đà Lạt,cafe,11.925197,108.446806,TP. Đà Lạt,Tỉnh Lâm Đồng,"31/6 Đường 3 Tháng 4, TP. Đà Lạt, Tỉnh Lâm Đồng",Horizon Coffee,
+me_linh_coffee,curated_me_linh_coffee,Mê Linh Coffee Garden,cafe,11.899964,108.347103,TP. Đà Lạt,Tỉnh Lâm Đồng,"Tổ 20, Thôn 4, Xã Tà Nung, TP. Đà Lạt, Tỉnh Lâm Đồng",Me Linh Coffee Garden,
+cau_dat_farm_cafe,curated_cau_dat_farm_cafe,Cầu Đất Farm Cafe,cafe,11.884704,108.563305,TP. Đà Lạt,Tỉnh Lâm Đồng,"Thôn Trường Thọ, Xã Xuân Trường, TP. Đà Lạt, Tỉnh Lâm Đồng",Cau Dat Farm Cafe,
+hoa_do_homestay,curated_hoa_do_homestay,Hoa Đỏ Homestay,homestay,11.942796,108.428553,TP. Đà Lạt,Tỉnh Lâm Đồng,"100A Hoàng Diệu, TP. Đà Lạt, Tỉnh Lâm Đồng","Hoa Do Homestay|100A Hoang Dieu",
+doi_mot_nguoi,curated_doi_mot_nguoi,Đợi Một Người Homestay & Cafe,homestay,11.910058,108.452729,TP. Đà Lạt,Tỉnh Lâm Đồng,"Tổ Dân Phố 65, Đèo Prenn, TP. Đà Lạt, Tỉnh Lâm Đồng",Doi Mot Nguoi,
+dalat_palace_hotel,curated_dalat_palace,Dalat Palace Heritage Hotel,hotel_or_resort,11.937524,108.440410,TP. Đà Lạt,Tỉnh Lâm Đồng,"02 Trần Phú, TP. Đà Lạt, Tỉnh Lâm Đồng",Dalat Palace Hotel,Dalat Palace Hotel
+ana_mandara_dalat,curated_ana_mandara,Ana Mandara Villas Dalat Resort,hotel_or_resort,11.945358,108.423058,TP. Đà Lạt,Tỉnh Lâm Đồng,"Đường Lê Lai, TP. Đà Lạt, Tỉnh Lâm Đồng",Ana Mandara Dalat,
+terracotta_dalat,curated_terracotta_dalat,Terracotta Hotel & Resort Đà Lạt,hotel_or_resort,11.894725,108.439719,TP. Đà Lạt,Tỉnh Lâm Đồng,"Phân khu chức năng 7.9 KDL Hồ Tuyền Lâm, TP. Đà Lạt, Tỉnh Lâm Đồng",Terracotta Dalat,
+ttc_ngoc_lan_hotel,curated_ttc_ngoc_lan,TTC Hotel Ngọc Lan,hotel_or_resort,11.940738,108.436549,TP. Đà Lạt,Tỉnh Lâm Đồng,"42 Nguyễn Chí Thanh, TP. Đà Lạt, Tỉnh Lâm Đồng",TTC Ngoc Lan,
+colline_dalat_hotel,curated_colline_dalat,Colline Dalat Hotel,hotel_or_resort,11.943970,108.438126,TP. Đà Lạt,Tỉnh Lâm Đồng,"10 Phan Bội Châu, TP. Đà Lạt, Tỉnh Lâm Đồng",Hotel Colline Dalat,
+merperle_dalat_hotel,curated_merperle_dalat,MerPerle Dalat Hotel,hotel_or_resort,11.941028,108.458435,TP. Đà Lạt,Tỉnh Lâm Đồng,"1 Hùng Vương, TP. Đà Lạt, Tỉnh Lâm Đồng",MerPerle Dalat,
+saphir_dalat_hotel,curated_saphir_dalat,Saphir Dalat Hotel,hotel_or_resort,11.942139,108.434456,TP. Đà Lạt,Tỉnh Lâm Đồng,"22–24 Phan Như Thạch, TP. Đà Lạt, Tỉnh Lâm Đồng",Saphir Dalat Hotel,
+mongo_land,curated_mongo_land,Mongo Land Đà Lạt,landmark,11.915643,108.339226,TP. Đà Lạt,Tỉnh Lâm Đồng,"Măng Lin, Phường 7, TP. Đà Lạt, Tỉnh Lâm Đồng",Mongo Land|Mongoland,Mongo Land Dalat
+samten_hills,curated_samten_hills,Samten Hills Dalat,landmark,11.692869,108.42392,Huyện Đức Trọng,Tỉnh Lâm Đồng,"Xã Tu Tra, Huyện Đức Trọng, Tỉnh Lâm Đồng",Samten Hills|Samten,
+tuyet_tinh_coc,curated_tuyet_tinh_coc,Tuyệt Tình Cốc Đà Lạt,landmark,12.0462,108.338479,TP. Đà Lạt,Tỉnh Lâm Đồng,"Hồ Đa Thiện, Phường 8, TP. Đà Lạt, Tỉnh Lâm Đồng",Tuyet Tinh Coc|Dap Da Thien,
+clay_tunnel,curated_clay_tunnel,Đường hầm Đất sét (Clay Tunnel),landmark,11.883215,108.411163,TP. Đà Lạt,Tỉnh Lâm Đồng,"Khu du lịch Hồ Tuyền Lâm, TP. Đà Lạt, Tỉnh Lâm Đồng",Clay Tunnel|Duong ham Dat set|Dalat Star,
+thac_voi,curated_thac_voi,Thác Voi (Elephant Waterfall),landmark,11.823509,108.334904,Huyện Lâm Hà,Tỉnh Lâm Đồng,"Thị trấn Nam Ban, Huyện Lâm Hà, Tỉnh Lâm Đồng",Thac Voi|Elephant Waterfall,Elephant Falls Vietnam
+thac_hang_cop,curated_thac_hang_cop,Thác Hang Cọp,viewpoint,11.949388,108.547973,TP. Đà Lạt,Tỉnh Lâm Đồng,"Xã Xuân Thọ, TP. Đà Lạt, Tỉnh Lâm Đồng",Thac Hang Cop|Tiger Waterfall,
+ho_than_tho,curated_ho_than_tho,Hồ Than Thở,viewpoint,11.957021,108.478325,TP. Đà Lạt,Tỉnh Lâm Đồng,"Phường 12, TP. Đà Lạt, Tỉnh Lâm Đồng",Ho Than Tho|Lake of Sighs,Ho Than Tho Da Lat
+ga_trai_mat,curated_ga_trai_mat,Ga Trại Mát,landmark,11.946268,108.501005,TP. Đà Lạt,Tỉnh Lâm Đồng,"Trại Mát, Phường 11, TP. Đà Lạt, Tỉnh Lâm Đồng",Ga Trai Mat|Trai Mat Station,
+thung_lung_vang,curated_thung_lung_vang,Thung Lũng Vàng,landmark,12.006701,108.382789,TP. Đà Lạt,Tỉnh Lâm Đồng,"Hồ Đankia, Xã Lát, TP. Đà Lạt, Tỉnh Lâm Đồng",Thung Lung Vang|Golden Valley,
+lang_hoa_van_thanh,curated_lang_hoa_van_thanh,Làng hoa Vạn Thành,landmark,11.947577,108.408453,TP. Đà Lạt,Tỉnh Lâm Đồng,"Phường 5, TP. Đà Lạt, Tỉnh Lâm Đồng",Lang hoa Van Thanh|Van Thanh Flower Village,
+thien_vien_van_hanh,curated_thien_vien_van_hanh,Thiền viện Vạn Hạnh,religious,11.96401,108.443862,TP. Đà Lạt,Tỉnh Lâm Đồng,"39 Phù Đổng Thiên Vương, Phường 8, TP. Đà Lạt, Tỉnh Lâm Đồng",Thien vien Van Hanh|Van Hanh Zen,
+linh_an_tu,curated_linh_an_tu,Chùa Linh Ẩn (Linh Ẩn Tự),religious,11.824408,108.333607,Huyện Lâm Hà,Tỉnh Lâm Đồng,"Thị trấn Nam Ban, Huyện Lâm Hà, Tỉnh Lâm Đồng",Linh An Tu|Chua Linh An,
+chua_linh_son,curated_chua_linh_son,Chùa Linh Sơn,religious,11.950259,108.437023,TP. Đà Lạt,Tỉnh Lâm Đồng,"120 Nguyễn Văn Trỗi, Phường 2, TP. Đà Lạt, Tỉnh Lâm Đồng",Chua Linh Son|Linh Son Pagoda,
+doi_da_phu,curated_doi_da_phu,Đồi Đa Phú (Săn mây),viewpoint,11.982128,108.404055,TP. Đà Lạt,Tỉnh Lâm Đồng,"Phường 7, TP. Đà Lạt, Tỉnh Lâm Đồng",Da Phu|Doi Da Phu|San may Da Phu,
+cheo_veo_cafe,curated_cheo_veo,Tiệm Cà Phê Cheo Veooo,cafe,11.938275,108.482295,TP. Đà Lạt,Tỉnh Lâm Đồng,"Trại Mát, Phường 11, TP. Đà Lạt, Tỉnh Lâm Đồng",Cheo Veo|Cheo Veooo,
+san_may_nha_go,curated_san_may_nha_go,Săn Mây Nhà Gỗ Cầu Đất,cafe,11.893467,108.56614,TP. Đà Lạt,Tỉnh Lâm Đồng,"Xã Xuân Trường, TP. Đà Lạt, Tỉnh Lâm Đồng",San May Nha Go|Nha Go Cau Dat,
+still_cafe,curated_still_cafe,Still Cafe Đà Lạt,cafe,11.944332,108.454585,TP. Đà Lạt,Tỉnh Lâm Đồng,"Phường 10, TP. Đà Lạt, Tỉnh Lâm Đồng",Still Cafe,
+the_mountain_view_cafe,curated_the_mountain_view,The Mountain View Cafe,cafe,11.938534,108.463355,TP. Đà Lạt,Tỉnh Lâm Đồng,"Phường 9, TP. Đà Lạt, Tỉnh Lâm Đồng",Mountain View|The Mountain View,
+he_maison_cafe,curated_he_maison,Hé Maison Home & Cafe,cafe,11.929983,108.461709,TP. Đà Lạt,Tỉnh Lâm Đồng,"Phường 9, TP. Đà Lạt, Tỉnh Lâm Đồng",He Maison|Maison Home Cafe,
+elephant_cafe,curated_elephant_cafe,Elephant Café (Thác Voi),cafe,11.823257,108.335621,Huyện Lâm Hà,Tỉnh Lâm Đồng,"Thị trấn Nam Ban, Huyện Lâm Hà, Tỉnh Lâm Đồng",Elephant Cafe,
+the_cloud_forest_cafe,curated_cloud_forest,The Cloud Forest Đà Lạt,cafe,11.978525,108.458243,TP. Đà Lạt,Tỉnh Lâm Đồng,"Phường 12, TP. Đà Lạt, Tỉnh Lâm Đồng",Cloud Forest,
+la_nha_homestay,curated_la_nha,Là Nhà Homestay,homestay,11.942416,108.425844,TP. Đà Lạt,Tỉnh Lâm Đồng,"Phường 5, TP. Đà Lạt, Tỉnh Lâm Đồng",La Nha Homestay,
+dalat_wonder_resort,curated_dalat_wonder,Dalat Wonder Resort,hotel_or_resort,11.895616,108.414557,TP. Đà Lạt,Tỉnh Lâm Đồng,"Khu du lịch Hồ Tuyền Lâm, TP. Đà Lạt, Tỉnh Lâm Đồng",Dalat Wonder Resort,
+golf_valley_hotel,curated_golf_valley,Golf Valley Hotel,hotel_or_resort,11.947435,108.440677,TP. Đà Lạt,Tỉnh Lâm Đồng,"73 Nguyễn Thị Minh Khai, Phường 1, TP. Đà Lạt, Tỉnh Lâm Đồng",Golf Valley Hotel,
+dalat_view_hotel,curated_dalat_view,Dalat View Hotel,hotel_or_resort,11.953662,108.433926,TP. Đà Lạt,Tỉnh Lâm Đồng,"Phường 2, TP. Đà Lạt, Tỉnh Lâm Đồng",Dalat View|Da Lat View,
+du_parc_hotel,curated_du_parc,Du Parc Hotel Dalat,hotel_or_resort,11.936708,108.439023,TP. Đà Lạt,Tỉnh Lâm Đồng,"7 Trần Phú, TP. Đà Lạt, Tỉnh Lâm Đồng",Du Parc|Novotel Dalat,
+tiny_tigers_homestay,curated_tiny_tigers,Tiny Tigers Hostel,homestay,11.937406,108.429195,TP. Đà Lạt,Tỉnh Lâm Đồng,"Phường 4, TP. Đà Lạt, Tỉnh Lâm Đồng",Tiny Tigers,

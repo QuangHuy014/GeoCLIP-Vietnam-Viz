@@ -1,0 +1,38 @@
+eval_id,file_reference,group_id,catalog_membership,known_poi_id,recognizable,gt_category,gt_region,gt_lat,gt_lon,source_note
+P6H_001,images/IMG_0001.jpg,grp_p6_thaibinh_chuakeo,in_catalog,vnp2_dc0c8482c74f63dd,true,religious,Bắc Bộ,20.391279,106.301869,wikimedia:CC0
+P6H_002,images/IMG_0002.jpg,grp_p6_thaibinh_chuakeo,in_catalog,vnp2_dc0c8482c74f63dd,true,religious,Bắc Bộ,20.391279,106.301869,wikimedia:CC BY 3.0
+P6H_003,images/IMG_0003.jpg,grp_p6_phuyen_muidien,in_catalog,vnp2_eb949e71995639d9,true,landmark,Trung Bộ,12.894382,109.454382,wikimedia:CC BY-SA 3.0
+P6H_004,images/IMG_0004.jpg,grp_p6_gialai_bienho,in_catalog,vnp2_78a1245f85fc2f00,true,landmark,Tây Nguyên,14.053421,108.000382,wikimedia:CC0
+P6H_005,images/IMG_0005.jpg,grp_p6_gialai_bienho,in_catalog,vnp2_78a1245f85fc2f00,true,landmark,Tây Nguyên,14.053421,108.000382,wikimedia:CC0
+P6H_006,images/IMG_0006.jpg,grp_p6_for_sagrada,out_of_catalog_foreign,,false,architecture,FOREIGN,,,wikimedia:CC BY-SA 4.0
+P6H_007,images/IMG_0007.jpg,grp_p6_for_sagrada,out_of_catalog_foreign,,false,architecture,FOREIGN,,,wikimedia:CC BY-SA 4.0
+P6H_008,images/IMG_0008.jpg,grp_p6_for_brandenburg,out_of_catalog_foreign,,false,landmark,FOREIGN,,,wikimedia:CC BY-SA 2.5
+P6H_009,images/IMG_0009.jpg,grp_p6_for_brandenburg,out_of_catalog_foreign,,false,landmark,FOREIGN,,,wikimedia:CC BY-SA 3.0
+P6H_010,images/IMG_0010.jpg,grp_p6_for_acropolis,out_of_catalog_foreign,,false,landmark,FOREIGN,,,wikimedia:CC BY-SA 3.0
+P6H_011,images/IMG_0011.jpg,grp_p6_for_acropolis,out_of_catalog_foreign,,false,landmark,FOREIGN,,,wikimedia:CC0
+P6H_012,images/IMG_0012.jpg,grp_p6_obj_bicycle,non_place_ood,,false,,NON_PLACE,,,wikimedia:CC BY-SA 4.0
+P6H_013,images/IMG_0013.jpg,grp_p6_obj_bicycle,non_place_ood,,false,,NON_PLACE,,,wikimedia:CC BY-SA 2.0
+P6H_014,images/IMG_0014.jpg,grp_p6_obj_sunflower,non_place_ood,,false,,NON_PLACE,,,wikimedia:CC BY-SA 4.0
+P6H_015,images/IMG_0015.jpg,grp_p6_obj_sunflower,non_place_ood,,false,,NON_PLACE,,,wikimedia:CC0
+P6H_016,images/IMG_0016.jpg,grp_p6_binhdinh_eogio,in_catalog,vnp2_0e77067c31faf4d5,true,landmark,Bình Định,13.884382,109.304382,wikimedia:CC BY-SA 4.0
+P6H_017,images/IMG_0017.jpg,grp_p6_binhdinh_eogio,in_catalog,vnp2_0e77067c31faf4d5,true,landmark,Bình Định,13.884382,109.304382,wikimedia:Public domain
+P6H_018,images/IMG_0018.jpg,grp_p6_lamdong_tuyenlam,in_catalog,vnp2_cef003b610ace61b,true,landmark,Lâm Đồng,11.895392,108.435281,wikimedia:Public domain
+P6H_019,images/IMG_0019.jpg,grp_p6_lamdong_tuyenlam,in_catalog,vnp2_cef003b610ace61b,true,landmark,Lâm Đồng,11.895392,108.435281,wikimedia:Public domain
+P6H_020,images/IMG_0020.jpg,grp_p6_camau_muicamau,in_catalog,vnp2_4388e4fc99ae57ca,true,landmark,Nam Bộ,8.604672,104.717789,wikimedia:Public domain
+P6H_021,images/IMG_0021.jpg,grp_p6_camau_muicamau,in_catalog,vnp2_4388e4fc99ae57ca,true,landmark,Nam Bộ,8.604672,104.717789,wikimedia:CC BY 4.0
+P6H_022,images/IMG_0022.jpg,grp_p6_amb_nightmarket,ambiguous,,false,market,UNRESOLVED,,,wikimedia:Public domain
+P6H_023,images/IMG_0023.jpg,grp_p6_amb_nightmarket,ambiguous,,false,market,UNRESOLVED,,,wikimedia:CC BY-SA 4.0
+P6H_024,images/IMG_0026.jpg,grp_p6_for_burjkhalifa,out_of_catalog_foreign,,false,architecture,FOREIGN,,,wikimedia:CC BY-SA 2.0
+P6H_025,images/IMG_0027.jpg,grp_p6_for_burjkhalifa,out_of_catalog_foreign,,false,architecture,FOREIGN,,,wikimedia:CC BY 4.0
+P6H_026,images/IMG_0028.jpg,grp_p6_obj_sunglasses,non_place_ood,,false,,NON_PLACE,,,wikimedia:CC BY-SA 4.0
+P6H_027,images/IMG_0029.jpg,grp_p6_obj_sunglasses,non_place_ood,,false,,NON_PLACE,,,wikimedia:CC BY-SA 4.0
+P6H_028,images/IMG_0030.jpg,grp_p6_lamdong_truclam,in_catalog,vnp2_db66fbb5d7d1d76a,true,religious,Lâm Đồng,11.903632,108.435621,wikimedia:CC BY-SA 3.0
+P6H_029,images/IMG_0031.jpg,grp_p6_lamdong_truclam,in_catalog,vnp2_db66fbb5d7d1d76a,true,religious,Lâm Đồng,11.903632,108.435621,wikimedia:CC0
+P6H_030,images/IMG_0032.jpg,grp_p6_haiduong_conson,in_catalog,vnp2_2466ce076fde6441,true,religious,Bắc Bộ,21.15059,106.38203,wikimedia:CC BY-SA 4.0
+P6H_031,images/IMG_0033.jpg,grp_p6_haiduong_conson,in_catalog,vnp2_2466ce076fde6441,true,religious,Bắc Bộ,21.15059,106.38203,wikimedia:CC BY-SA 3.0
+P6H_032,images/IMG_0034.jpg,grp_p6_obj_guitar,non_place_ood,,false,,NON_PLACE,,,wikimedia:CC0
+P6H_033,images/IMG_0035.jpg,grp_p6_obj_guitar,non_place_ood,,false,,NON_PLACE,,,wikimedia:CC BY 2.0
+P6H_034,images/IMG_0036.jpg,grp_p6_obj_ramen,non_place_ood,,false,,NON_PLACE,,,wikimedia:CC0
+P6H_035,images/IMG_0037.jpg,grp_p6_obj_ramen,non_place_ood,,false,,NON_PLACE,,,wikimedia:Public domain
+P6H_036,images/IMG_0038.jpg,grp_p6_for_stonehenge,out_of_catalog_foreign,,false,landmark,FOREIGN,,,wikimedia:CC BY-SA 4.0
+P6H_037,images/IMG_0039.jpg,grp_p6_for_stonehenge,out_of_catalog_foreign,,false,landmark,FOREIGN,,,wikimedia:CC BY-SA 3.0

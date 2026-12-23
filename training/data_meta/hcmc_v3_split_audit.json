@@ -1,0 +1,104 @@
+{
+  "total_clean_rows": 44358,
+  "split_counts": {
+    "train": 37704,
+    "val": 3327,
+    "test": 3327
+  },
+  "unique_sequences": {
+    "train": 5029,
+    "val": 441,
+    "test": 441
+  },
+  "sequence_overlap_count": 0,
+  "record_uid_overlap_count": 0,
+  "leakage_clean": true,
+  "source_breakdown": {
+    "train": {
+      "mapillary_v4": 35842,
+      "wikimedia_geosearch": 1692,
+      "wikimedia_anchor": 170
+    },
+    "val": {
+      "mapillary_v4": 3150,
+      "wikimedia_geosearch": 161,
+      "wikimedia_anchor": 16
+    },
+    "test": {
+      "mapillary_v4": 3193,
+      "wikimedia_geosearch": 120,
+      "wikimedia_anchor": 14
+    }
+  },
+  "inputs": {
+    "mapillary_v3_rows": 40000,
+    "wikimedia_rows": 1973,
+    "poi_centric_rows": 2835,
+    "kartaview_rows_included": 0,
+    "removed_hard20_holdout_leakage": 387,
+    "excluded_hard20_sequences_count": 16
+  },
+  "density_v3": {
+    "inner_urban_area_km2": 204.09,
+    "inner_urban_count": 27552,
+    "inner_urban_density_per_km2": 135.0,
+    "hard20_within_500m_counts": {
+      "Chợ Thị Nghè": 497,
+      "Công viên Bình Phú": 357,
+      "Công viên Tầm Vu": 515,
+      "Cầu Băng Ky": 428,
+      "Công viên Chân Cầu Bình Lợi": 425,
+      "Cầu Rạch Lăng": 421,
+      "Chợ Cây Quéo": 440,
+      "Chợ Bàu Cát": 449,
+      "Chợ Phạm Văn Hai": 364,
+      "Chợ Hoàng Hoa Thám": 520,
+      "Công viên Làng Hoa Gò Vấp": 306,
+      "Công viên Đặng Thùy Trâm": 156,
+      "Công viên Phú Lâm": 427,
+      "Cầu Bùi Hữu Nghĩa": 521,
+      "Cầu Công Lý": 534,
+      "Cầu Rạch Đỉa": 401,
+      "Tu Viện Quảng Hương Già Lam": 356,
+      "Đình Bình Hòa": 399,
+      "Cư xá Thanh Đa": 415,
+      "Chung cư Cửu Long": 467
+    },
+    "hard20_min_within_500m": 156,
+    "hard20_median_within_500m": 427
+  },
+  "density_v2_baseline": {
+    "inner_urban_area_km2": 204.09,
+    "inner_urban_count": 5470,
+    "inner_urban_density_per_km2": 26.8,
+    "hard20_within_500m_counts": {
+      "Chợ Thị Nghè": 20,
+      "Công viên Bình Phú": 1,
+      "Công viên Tầm Vu": 92,
+      "Cầu Băng Ky": 73,
+      "Công viên Chân Cầu Bình Lợi": 30,
+      "Cầu Rạch Lăng": 74,
+      "Chợ Cây Quéo": 21,
+      "Chợ Bàu Cát": 3,
+      "Chợ Phạm Văn Hai": 8,
+      "Chợ Hoàng Hoa Thám": 3,
+      "Công viên Làng Hoa Gò Vấp": 1,
+      "Công viên Đặng Thùy Trâm": 1,
+      "Công viên Phú Lâm": 6,
+      "Cầu Bùi Hữu Nghĩa": 43,
+      "Cầu Công Lý": 40,
+      "Cầu Rạch Đỉa": 22,
+      "Tu Viện Quảng Hương Già Lam": 51,
+      "Đình Bình Hòa": 0,
+      "Cư xá Thanh Đa": 135,
+      "Chung cư Cửu Long": 74
+    },
+    "hard20_min_within_500m": 0,
+    "hard20_median_within_500m": 22
+  },
+  "cdn_probe_train": {
+    "probed": 20,
+    "reachable": 20,
+    "reachable_pct": 100.0
+  }
+}

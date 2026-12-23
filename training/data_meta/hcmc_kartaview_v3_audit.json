@@ -1,0 +1,29 @@
+{
+  "dry_run": false,
+  "total_grid_cells": 143,
+  "raw_collected": 17537,
+  "balanced_saved": 15992,
+  "unique_sequences": 11820,
+  "cdn_probe": {
+    "probed": 12,
+    "reachable": 0,
+    "reachable_pct": 0.0,
+    "distinct_hosts_seen": [
+      "storage1.openstreetcam.org",
+      "storage100.openstreetcam.org",
+      "storage101.openstreetcam.org",
+      "storage102.openstreetcam.org",
+      "storage103.openstreetcam.org",
+      "storage104.openstreetcam.org",
+      "storage105.openstreetcam.org",
+      "storage106.openstreetcam.org",
+      "storage107.openstreetcam.org",
+      "storage108.openstreetcam.org",
+      "storage13.openstreetcam.org"
+    ],
+    "error_summary": {
+      "URLError": 12
+    }
+  },
+  "meta_csv": "P:\\CITD\\HK3\\Lập trình Python\\DuAn\\source\\training\\data_meta\\hcmc_kartaview_v3_meta.csv"
+}

@@ -1,0 +1,59 @@
+eval_id,file_reference,group_id,catalog_membership,known_poi_id,recognizable,gt_category,gt_region,gt_lat,gt_lon,source_note
+DEV_001,images/IMG_0149.jpg,grp_amb_cafe_06,ambiguous,,false,cafe,UNRESOLVED,,,wikimedia:Public domain
+DEV_002,images/IMG_0150.jpg,grp_amb_cafe_06,ambiguous,,false,cafe,UNRESOLVED,,,wikimedia:CC BY-SA 3.0
+DEV_003,images/IMG_0151.jpg,grp_amb_cafe_06,ambiguous,,false,cafe,UNRESOLVED,,,wikimedia:CC BY-SA 4.0
+DEV_004,images/IMG_0152.jpg,grp_amb_cafe_06,ambiguous,,false,cafe,UNRESOLVED,,,wikimedia:CC BY-SA 4.0
+DEV_005,images/IMG_0024.jpg,grp_amb_hotel_03,ambiguous,,false,hotel_or_resort,UNRESOLVED,,,wikimedia:CC BY-SA 4.0
+DEV_006,images/IMG_0025.jpg,grp_amb_hotel_03,ambiguous,,false,hotel_or_resort,UNRESOLVED,,,wikimedia:CC BY-SA 4.0
+DEV_007,images/IMG_0026.jpg,grp_amb_hotel_03,ambiguous,,false,hotel_or_resort,UNRESOLVED,,,wikimedia:CC BY-SA 4.0
+DEV_008,images/IMG_0027.jpg,grp_amb_hotel_03,ambiguous,,false,hotel_or_resort,UNRESOLVED,,,wikimedia:CC BY-SA 4.0
+DEV_009,images/IMG_0197.jpg,grp_amb_cafe_11,ambiguous,,false,cafe,UNRESOLVED,,,wikimedia:CC BY 2.0
+DEV_010,images/IMG_0198.jpg,grp_amb_cafe_11,ambiguous,,false,cafe,UNRESOLVED,,,wikimedia:CC BY 4.0
+DEV_011,images/IMG_0199.jpg,grp_amb_cafe_11,ambiguous,,false,cafe,UNRESOLVED,,,wikimedia:CC BY 4.0
+DEV_012,images/IMG_0200.jpg,grp_amb_cafe_11,ambiguous,,false,cafe,UNRESOLVED,,,wikimedia:CC0
+DEV_013,images/IMG_0201.jpg,grp_amb_cafe_11,ambiguous,,false,cafe,UNRESOLVED,,,wikimedia:CC BY 2.0
+DEV_014,images/IMG_0212.jpg,grp_amb_homestay_04,ambiguous,,false,homestay,UNRESOLVED,,,wikimedia:CC BY 2.0
+DEV_015,images/IMG_0141.jpg,grp_amb_highlands_nt,ambiguous,,false,cafe,Khánh Hòa,,,wikimedia:CC BY-SA 4.0
+DEV_016,images/IMG_0016.jpg,grp_amb_rest_01,ambiguous,,false,restaurant,UNRESOLVED,,,wikimedia:CC BY-SA 2.0
+DEV_017,images/IMG_0017.jpg,grp_amb_rest_01,ambiguous,,false,restaurant,UNRESOLVED,,,wikimedia:CC BY-SA 2.0
+DEV_018,images/IMG_0018.jpg,grp_amb_rest_01,ambiguous,,false,restaurant,UNRESOLVED,,,wikimedia:CC BY-SA 2.0
+DEV_019,images/IMG_0019.jpg,grp_amb_rest_01,ambiguous,,false,restaurant,UNRESOLVED,,,wikimedia:CC BY-SA 4.0
+DEV_020,images/IMG_0087.jpg,grp_amb_cafe_05,ambiguous,,false,cafe,UNRESOLVED,,,wikimedia:CC BY 2.0
+DEV_021,images/IMG_0077.jpg,grp_hcm_nharong,in_catalog,vnp2_aaa150e5c56134d0,true,museum,TP. Hồ Chí Minh,10.768142,106.706782,wikimedia:CC BY-SA 4.0
+DEV_022,images/IMG_0078.jpg,grp_hcm_nharong,in_catalog,vnp2_aaa150e5c56134d0,true,museum,TP. Hồ Chí Minh,10.768142,106.706782,wikimedia:CC BY-SA 4.0
+DEV_023,images/IMG_0044.jpg,grp_hanoi_hoan_kiem,in_catalog,vnp2_e49bd9d1b89a9917,true,landmark,Hà Nội,21.028667,105.852148,wikimedia:CC BY 4.0
+DEV_024,images/IMG_0045.jpg,grp_hanoi_hoan_kiem,in_catalog,vnp2_e49bd9d1b89a9917,true,landmark,Hà Nội,21.028667,105.852148,wikimedia:CC BY-SA 3.0
+DEV_025,images/IMG_0001.jpg,grp_hanoi_st_joseph,in_catalog,vnp2_1009df8e0ae7e877,true,religious,Hà Nội,21.028741,105.849382,wikimedia:CC BY-SA 2.0
+DEV_026,images/IMG_0002.jpg,grp_hanoi_st_joseph,in_catalog,vnp2_1009df8e0ae7e877,true,religious,Hà Nội,21.028741,105.849382,wikimedia:CC BY-SA 4.0
+DEV_027,images/IMG_0058.jpg,grp_hue_khaidinh,in_catalog,vnp2_90abafd415d20c2c,true,landmark,Thừa Thiên Huế,16.398741,107.590382,wikimedia:CC BY 4.0
+DEV_028,images/IMG_0059.jpg,grp_hue_khaidinh,in_catalog,vnp2_90abafd415d20c2c,true,landmark,Thừa Thiên Huế,16.398741,107.590382,wikimedia:CC BY 2.0
+DEV_029,images/IMG_0125.jpg,grp_danang_marblemtn,in_catalog,vnp2_7707da9b5be561bc,true,landmark,Đà Nẵng,16.004812,108.263821,wikimedia:CC BY 4.0
+DEV_030,images/IMG_0126.jpg,grp_danang_marblemtn,in_catalog,vnp2_7707da9b5be561bc,true,landmark,Đà Nẵng,16.004812,108.263821,wikimedia:CC BY 4.0
+DEV_031,images/IMG_0079.jpg,grp_hcm_nguyenhue,in_catalog,vnp2_752aaaf0c74810fe,true,public_space,TP. Hồ Chí Minh,10.773821,106.703214,wikimedia:CC BY-SA 4.0
+DEV_032,images/IMG_0080.jpg,grp_hcm_nguyenhue,in_catalog,vnp2_752aaaf0c74810fe,true,public_space,TP. Hồ Chí Minh,10.773821,106.703214,wikimedia:CC BY-SA 4.0
+DEV_033,images/IMG_0052.jpg,grp_ninhbinh_baidinh,in_catalog,vnp2_a64525727b6a23bd,true,religious,Ninh Bình,20.274382,105.864382,wikimedia:CC BY-SA 4.0
+DEV_034,images/IMG_0053.jpg,grp_ninhbinh_baidinh,in_catalog,vnp2_a64525727b6a23bd,true,religious,Ninh Bình,20.274382,105.864382,wikimedia:CC BY-SA 3.0
+DEV_035,images/IMG_0075.jpg,grp_hcm_benthanh,in_catalog,vnp2_7c5e6bf5c01abc51,true,market,TP. Hồ Chí Minh,10.772545,106.698042,wikimedia:CC BY 2.0
+DEV_036,images/IMG_0076.jpg,grp_hcm_benthanh,in_catalog,vnp2_7c5e6bf5c01abc51,true,market,TP. Hồ Chí Minh,10.772545,106.698042,wikimedia:CC BY-SA 2.0
+DEV_037,images/IMG_0119.jpg,grp_hanoi_sheraton,in_catalog,vnp2_22dff1fe0e5faebe,true,hotel_or_resort,Hà Nội,21.059744,105.832012,wikimedia:CC BY-SA 4.0
+DEV_038,images/IMG_0138.jpg,grp_binhthuan_muine,in_catalog,vnp2_746af7ec2e34b514,true,nature,Bình Thuận,10.957519,108.293402,wikimedia:CC BY 4.0
+DEV_039,images/IMG_0139.jpg,grp_binhthuan_muine,in_catalog,vnp2_746af7ec2e34b514,true,nature,Bình Thuận,10.957519,108.293402,wikimedia:CC BY 4.0
+DEV_040,images/IMG_0132.jpg,grp_hcm_bitexco,in_catalog,vnp2_c4a2c069020fe36e,true,architecture,TP. Hồ Chí Minh,10.771542,106.704218,wikimedia:CC BY-SA 3.0
+DEV_041,images/IMG_0133.jpg,grp_hcm_bitexco,in_catalog,vnp2_c4a2c069020fe36e,true,architecture,TP. Hồ Chí Minh,10.771542,106.704218,wikimedia:CC BY-SA 3.0
+DEV_042,images/IMG_0171.jpg,grp_hanoi_mausoleum,in_catalog,vnp2_a85b589c99b367a7,true,landmark,Hà Nội,21.036814,105.834604,wikimedia:CC BY-SA 2.0
+DEV_043,images/IMG_0172.jpg,grp_hanoi_mausoleum,in_catalog,vnp2_a85b589c99b367a7,true,landmark,Hà Nội,21.036814,105.834604,wikimedia:CC BY-SA 3.0
+DEV_044,images/IMG_0048.jpg,grp_ninhbinh_tamcoc,in_catalog,vnp2_35f69ce0f6016af2,true,landmark,Ninh Bình,20.218741,105.934382,wikimedia:CC BY 4.0
+DEV_045,images/IMG_0049.jpg,grp_ninhbinh_tamcoc,in_catalog,vnp2_35f69ce0f6016af2,true,landmark,Ninh Bình,20.218741,105.934382,wikimedia:CC BY 4.0
+DEV_046,images/IMG_0121.jpg,grp_hue_thienmu,in_catalog,vnp2_6285938c4314aee8,true,religious,Thừa Thiên Huế,16.453392,107.544839,wikimedia:CC BY-SA 3.0
+DEV_047,images/IMG_0122.jpg,grp_hue_thienmu,in_catalog,vnp2_6285938c4314aee8,true,religious,Thừa Thiên Huế,16.453392,107.544839,wikimedia:CC BY-SA 3.0
+DEV_048,images/IMG_0190.jpg,grp_ood_watch,non_place_ood,,false,ood,UNRESOLVED,,,wikimedia:CC BY-SA 4.0
+DEV_049,images/IMG_0191.jpg,grp_ood_watch,non_place_ood,,false,ood,UNRESOLVED,,,wikimedia:CC BY-SA 3.0
+DEV_050,images/IMG_0192.jpg,grp_ood_watch,non_place_ood,,false,ood,UNRESOLVED,,,wikimedia:Public domain
+DEV_051,images/IMG_0161.jpg,grp_for_bigben,out_of_catalog_foreign,,false,ood,UNRESOLVED,,,wikimedia:CC BY-SA 4.0
+DEV_052,images/IMG_0162.jpg,grp_for_bigben,out_of_catalog_foreign,,false,ood,UNRESOLVED,,,wikimedia:CC BY 4.0
+DEV_053,images/IMG_0032.jpg,grp_for_machupicchu,out_of_catalog_foreign,,false,ood,UNRESOLVED,,,wikimedia:CC BY-SA 4.0
+DEV_054,images/IMG_0033.jpg,grp_for_machupicchu,out_of_catalog_foreign,,false,ood,UNRESOLVED,,,wikimedia:Public domain
+DEV_055,images/IMG_0165.jpg,grp_for_watarun,out_of_catalog_foreign,,false,ood,UNRESOLVED,,,wikimedia:CC BY-SA 3.0
+DEV_056,images/IMG_0166.jpg,grp_for_watarun,out_of_catalog_foreign,,false,ood,UNRESOLVED,,,wikimedia:CC BY-SA 3.0
+DEV_057,images/IMG_0163.jpg,grp_for_marinabay,out_of_catalog_foreign,,false,ood,UNRESOLVED,,,wikimedia:CC BY-SA 4.0
+DEV_058,images/IMG_0164.jpg,grp_for_marinabay,out_of_catalog_foreign,,false,ood,UNRESOLVED,,,wikimedia:CC BY-SA 4.0

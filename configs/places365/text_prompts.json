@@ -1,0 +1,13 @@
+{
+  "prompt_version": "poi_text_prompt_v2.0",
+  "default_template_mode": "name_category_trusted_desc",
+  "clip_model_name": "openai/clip-vit-large-patch14",
+  "max_tokens": 77,
+  "templates": {
+    "category_only": "a photo of a {category_label_en} in Vietnam",
+    "name_and_category": "a photo of a {category_label_en} named {name}",
+    "name_category_trusted_desc": "a photo of a {category_label_en} named {name}"
+  },
+  "unknown_category_template": "a photo of a place named {name}",
+  "notes": "Category comes first so CLIP 77-token truncation never cuts off category. Generic template descriptions (... tại Việt Nam) and GPS/address/province fields are strictly excluded."
+}

@@ -1,0 +1,378 @@
+{
+  "benchmark": "HCMC Hard-20 Real-World Benchmark B",
+  "version": "v3_0",
+  "total_locations": 20,
+  "manifest_csv": "docs/places365/eval_manifest_hcmc_hard20.csv",
+  "image_root": "../eval_images/hcmc_hard20_eval",
+  "locations": [
+    {
+      "idx": 1,
+      "tier": "medium_5_6",
+      "name": "Chợ Thị Nghè",
+      "needles": [
+        "cho thi nghe"
+      ],
+      "wiki_queries": [
+        "Chợ Thị Nghè",
+        "Cho Thi Nghe",
+        "Thi Nghe Market"
+      ],
+      "poi_id": "hcmc_osm_272b0d5cded335ad",
+      "poi_name": "Chợ Thị Nghè",
+      "category": "market",
+      "lat": 10.792024,
+      "lon": 106.707553,
+      "source_dataset": "osm_overpass_hcmc"
+    },
+    {
+      "idx": 2,
+      "tier": "medium_5_6",
+      "name": "Công viên Bình Phú",
+      "needles": [
+        "cong vien binh phu"
+      ],
+      "wiki_queries": [
+        "Công viên Bình Phú",
+        "Cong vien Binh Phu",
+        "Binh Phu Park"
+      ],
+      "poi_id": "hcmc_osm_abe8fee7ad8fac7e",
+      "poi_name": "Công viên Bình Phú",
+      "category": "park",
+      "lat": 10.742656,
+      "lon": 106.632167,
+      "source_dataset": "osm_overpass_hcmc"
+    },
+    {
+      "idx": 3,
+      "tier": "hard_7_8",
+      "name": "Công viên Tầm Vu",
+      "needles": [
+        "cong vien tam vu"
+      ],
+      "wiki_queries": [
+        "Công viên Tầm Vu",
+        "Cong vien Tam Vu",
+        "Tam Vu Park"
+      ],
+      "poi_id": "hcmc_osm_b612bc7a568379b3",
+      "poi_name": "Công viên Tầm Vu",
+      "category": "park",
+      "lat": 10.816663,
+      "lon": 106.715287,
+      "source_dataset": "osm_overpass_hcmc"
+    },
+    {
+      "idx": 4,
+      "tier": "hard_7_8",
+      "name": "Cầu Băng Ky",
+      "needles": [
+        "cau bang ky"
+      ],
+      "wiki_queries": [
+        "Cầu Băng Ky",
+        "Cau Bang Ky",
+        "Bang Ky Bridge"
+      ],
+      "poi_id": "hcmc_osm_c1a7c132752578dd",
+      "poi_name": "Cầu Băng Ky",
+      "category": "landmark",
+      "lat": 10.818378,
+      "lon": 106.698709,
+      "source_dataset": "osm_overpass_hcmc"
+    },
+    {
+      "idx": 5,
+      "tier": "very_hard_9_10",
+      "name": "Công viên Chân Cầu Bình Lợi",
+      "needles": [
+        "cau binh loi",
+        "cong vien binh loi"
+      ],
+      "wiki_queries": [
+        "Cầu Bình Lợi",
+        "Cau Binh Loi",
+        "Binh Loi Bridge"
+      ],
+      "poi_id": "hcmc_osm_1d05baf63c441044",
+      "poi_name": "Cầu Bình Lợi",
+      "category": "landmark",
+      "lat": 10.823932,
+      "lon": 106.706385,
+      "source_dataset": "osm_overpass_hcmc"
+    },
+    {
+      "idx": 6,
+      "tier": "very_hard_9_10",
+      "name": "Cầu Rạch Lăng",
+      "needles": [
+        "cau rach lang"
+      ],
+      "wiki_queries": [
+        "Cầu Rạch Lăng",
+        "Cau Rach Lang"
+      ],
+      "poi_id": "hcmc_osm_8ef20cde67549c54",
+      "poi_name": "Cầu Rạch Lăng",
+      "category": "landmark",
+      "lat": 10.82172,
+      "lon": 106.698793,
+      "source_dataset": "osm_overpass_hcmc"
+    },
+    {
+      "idx": 7,
+      "tier": "hard_7_8",
+      "name": "Chợ Cây Quéo",
+      "needles": [
+        "cho cay queo"
+      ],
+      "wiki_queries": [
+        "Chợ Cây Quéo",
+        "Cho Cay Queo"
+      ],
+      "poi_id": "hcmc_osm_42bdcfbc6d613a64",
+      "poi_name": "Chợ Cây Quéo",
+      "category": "market",
+      "lat": 10.808929,
+      "lon": 106.686875,
+      "source_dataset": "osm_overpass_hcmc"
+    },
+    {
+      "idx": 8,
+      "tier": "hard_7_8",
+      "name": "Chợ Bàu Cát",
+      "needles": [
+        "cho bau cat"
+      ],
+      "wiki_queries": [
+        "Chợ Bàu Cát",
+        "Cho Bau Cat"
+      ],
+      "poi_id": "hcmc_osm_752d9c0848873917",
+      "poi_name": "Chợ Bàu Cát",
+      "category": "market",
+      "lat": 10.791584,
+      "lon": 106.642071,
+      "source_dataset": "osm_overpass_hcmc"
+    },
+    {
+      "idx": 9,
+      "tier": "hard_7_8",
+      "name": "Chợ Phạm Văn Hai",
+      "needles": [
+        "cho pham van hai"
+      ],
+      "wiki_queries": [
+        "Chợ Phạm Văn Hai",
+        "Cho Pham Van Hai"
+      ],
+      "poi_id": "hcmc_osm_04115738f03d9f5a",
+      "poi_name": "Chợ Phạm Văn Hai",
+      "category": "market",
+      "lat": 10.794773,
+      "lon": 106.6627,
+      "source_dataset": "osm_overpass_hcmc"
+    },
+    {
+      "idx": 10,
+      "tier": "hard_7_8",
+      "name": "Chợ Hoàng Hoa Thám",
+      "needles": [
+        "cho hoang hoa tham"
+      ],
+      "wiki_queries": [
+        "Chợ Hoàng Hoa Thám",
+        "Cho Hoang Hoa Tham"
+      ],
+      "poi_id": "hcmc_osm_18a759ab953ff0d9",
+      "poi_name": "Chợ Hoàng Hoa Thám",
+      "category": "market",
+      "lat": 10.798381,
+      "lon": 106.646732,
+      "source_dataset": "osm_overpass_hcmc"
+    },
+    {
+      "idx": 11,
+      "tier": "hard_7_8",
+      "name": "Công viên Làng Hoa Gò Vấp",
+      "needles": [
+        "cong vien lang hoa"
+      ],
+      "wiki_queries": [
+        "Công viên Làng Hoa",
+        "Cong vien Lang Hoa Go Vap"
+      ],
+      "poi_id": "hcmc_osm_24f3a7e35649e629",
+      "poi_name": "Công viên Làng Hoa Gò Vấp",
+      "category": "park",
+      "lat": 10.841866,
+      "lon": 106.656038,
+      "source_dataset": "osm_overpass_hcmc"
+    },
+    {
+      "idx": 12,
+      "tier": "hard_7_8",
+      "name": "Công viên Đặng Thùy Trâm",
+      "needles": [
+        "cong vien dang thuy tram"
+      ],
+      "wiki_queries": [
+        "Công viên Đặng Thùy Trâm",
+        "Cong vien Dang Thuy Tram"
+      ],
+      "poi_id": "hcmc_osm_89a274b62d2a2e33",
+      "poi_name": "Công viên Đặng Thùy Trâm",
+      "category": "park",
+      "lat": 10.833328,
+      "lon": 106.699648,
+      "source_dataset": "osm_overpass_hcmc"
+    },
+    {
+      "idx": 13,
+      "tier": "hard_7_8",
+      "name": "Công viên Phú Lâm",
+      "needles": [
+        "cong vien phu lam"
+      ],
+      "wiki_queries": [
+        "Công viên Phú Lâm",
+        "Cong vien Phu Lam",
+        "Phu Lam Park"
+      ],
+      "poi_id": "hcmc_osm_d01c8e83fa452f2d",
+      "poi_name": "Công viên Phú Lâm",
+      "category": "park",
+      "lat": 10.748011,
+      "lon": 106.625325,
+      "source_dataset": "osm_overpass_hcmc"
+    },
+    {
+      "idx": 14,
+      "tier": "hard_7_8",
+      "name": "Cầu Bùi Hữu Nghĩa",
+      "needles": [
+        "cau bui huu nghia"
+      ],
+      "wiki_queries": [
+        "Cầu Bùi Hữu Nghĩa",
+        "Cau Bui Huu Nghia"
+      ],
+      "poi_id": "hcmc_osm_5ce8747a614fa125",
+      "poi_name": "Cầu Bùi Hữu Nghĩa",
+      "category": "landmark",
+      "lat": 10.793582,
+      "lon": 106.697531,
+      "source_dataset": "osm_overpass_hcmc"
+    },
+    {
+      "idx": 15,
+      "tier": "hard_7_8",
+      "name": "Cầu Công Lý",
+      "needles": [
+        "cau cong ly"
+      ],
+      "wiki_queries": [
+        "Cầu Công Lý",
+        "Cau Cong Ly"
+      ],
+      "poi_id": "hcmc_osm_bf1fc0b9cdb5a957",
+      "poi_name": "Cầu Công Lý",
+      "category": "landmark",
+      "lat": 10.79156,
+      "lon": 106.681893,
+      "source_dataset": "osm_overpass_hcmc"
+    },
+    {
+      "idx": 16,
+      "tier": "hard_7_8",
+      "name": "Cầu Rạch Đỉa",
+      "needles": [
+        "cau rach dia"
+      ],
+      "wiki_queries": [
+        "Cầu Rạch Đỉa",
+        "Cau Rach Dia"
+      ],
+      "poi_id": "hcmc_osm_f83ef5f352f39e46",
+      "poi_name": "Cầu Rạch Đỉa",
+      "category": "landmark",
+      "lat": 10.724197,
+      "lon": 106.698206,
+      "source_dataset": "osm_overpass_hcmc"
+    },
+    {
+      "idx": 17,
+      "tier": "hard_7_8",
+      "name": "Tu Viện Quảng Hương Già Lam",
+      "needles": [
+        "gia lam"
+      ],
+      "wiki_queries": [
+        "Chùa Già Lam",
+        "Chua Gia Lam",
+        "Quang Huong Gia Lam"
+      ],
+      "poi_id": "hcmc_osm_dfef0828c715d220",
+      "poi_name": "Tu Viện Quảng Hương Già Lam",
+      "category": "religious",
+      "lat": 10.8202,
+      "lon": 106.6858,
+      "source_dataset": "osm_overpass_hcmc"
+    },
+    {
+      "idx": 18,
+      "tier": "hard_7_8",
+      "name": "Đình Bình Hòa",
+      "needles": [
+        "dinh binh hoa"
+      ],
+      "wiki_queries": [
+        "Đình Bình Hòa",
+        "Dinh Binh Hoa"
+      ],
+      "poi_id": "hcmc_osm_2b90fb4de995af0e",
+      "poi_name": "Đình Bình Hòa",
+      "category": "religious",
+      "lat": 10.811734,
+      "lon": 106.696432,
+      "source_dataset": "osm_overpass_hcmc"
+    },
+    {
+      "idx": 19,
+      "tier": "very_hard_9_10",
+      "name": "Cư xá Thanh Đa",
+      "needles": [
+        "cu xa thanh da"
+      ],
+      "wiki_queries": [
+        "Cư xá Thanh Đa",
+        "Cu xa Thanh Da",
+        "Thanh Da"
+      ],
+      "poi_id": "hcmc_osm_61ac7b8a31a895c4",
+      "poi_name": "Cư xá Thanh Đa",
+      "category": "architecture",
+      "lat": 10.817154,
+      "lon": 106.717066,
+      "source_dataset": "osm_overpass_hcmc"
+    },
+    {
+      "idx": 20,
+      "tier": "very_hard_9_10",
+      "name": "Chung cư Cửu Long",
+      "needles": [
+        "chung cu cuu long"
+      ],
+      "wiki_queries": [
+        "Chung cư Cửu Long",
+        "Chung cu Cuu Long"
+      ],
+      "poi_id": "hcmc_osm_aa9295d411926d56",
+      "poi_name": "Chung cư Cửu Long",
+      "category": "architecture",
+      "lat": 10.821585,
+      "lon": 106.701129,
+      "source_dataset": "osm_overpass_hcmc"
+    }
+  ]
+}

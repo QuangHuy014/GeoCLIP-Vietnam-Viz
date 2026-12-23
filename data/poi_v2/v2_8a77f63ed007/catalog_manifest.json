@@ -1,0 +1,19 @@
+{
+  "catalog_version": "v2_8a77f63ed007",
+  "catalog_content_sha256": "8a77f63ed00712a9fd5f1f1989015f43dac3b228e8430ba9a326cacb7de1a5b9",
+  "source_csv_sha256": "59ba8275300972ad41b6759a0bac0741edfd6958f29d20493104db888d2f5558",
+  "taxonomy_version": "poi_taxonomy_v2.0",
+  "admin_version": "vn_admin_alias_v1.0",
+  "input_rows": 26353,
+  "active_rows": 26353,
+  "excluded_rows": 0,
+  "quarantined_rows": 0,
+  "artifacts": {
+    "catalog.jsonl": "8a1bebffcd9e097b1c8fdc42dae7057bbd2d394546ad1091f1a6baa246abab46",
+    "row_audit.csv": "7cdbf36a524a7dab133bb1628bccbb12032b717caa6b8c97ef9cffecb2c1036c"
+  },
+  "license_and_provenance": {
+    "primary_catalog": "data/vietnam_landmarks.csv (internal capstone dataset)",
+    "optional_enrichment": "HOTOSM Vietnam Points of Interest (OpenStreetMap ODbL attribution required when displaying OSM-matched fields)"
+  }
+}

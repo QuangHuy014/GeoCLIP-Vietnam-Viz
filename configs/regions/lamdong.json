@@ -1,0 +1,184 @@
+{
+  "schema_version": "region_config_v1.0",
+  "region_id": "lamdong",
+  "region_name": "Tỉnh Lâm Đồng (Đà Lạt – Bảo Lộc – Hành lang QL20)",
+  "province_name": "Tỉnh Lâm Đồng",
+  "province_aliases": [
+    "lam dong",
+    "tinh lam dong",
+    "lam dong province",
+    "da lat",
+    "dalat",
+    "tp da lat",
+    "thanh pho da lat",
+    "da lat city"
+  ],
+  "bounds": {
+    "lat_min": 11.20,
+    "lat_max": 12.35,
+    "lon_min": 107.25,
+    "lon_max": 108.75
+  },
+  "zones": [
+    {
+      "zone_id": "dalat_core",
+      "name": "TP. Đà Lạt – Lạc Dương – Tuyền Lâm – Cầu Đất – LangBiang",
+      "lat_min": 11.80,
+      "lat_max": 12.10,
+      "lon_min": 108.30,
+      "lon_max": 108.62,
+      "step_deg": 0.01
+    },
+    {
+      "zone_id": "baoloc_core",
+      "name": "TP. Bảo Lộc – Đamb'ri – Chùa Linh Quy Pháp Ấn",
+      "lat_min": 11.42,
+      "lat_max": 11.68,
+      "lon_min": 107.68,
+      "lon_max": 107.96,
+      "step_deg": 0.012
+    },
+    {
+      "zone_id": "ql20_corridor_landmarks",
+      "name": "Hành lang QL20 – Đức Trọng – Thác Pongour/Voi – Đơn Dương – Di Linh",
+      "lat_min": 11.50,
+      "lat_max": 11.86,
+      "lon_min": 108.00,
+      "lon_max": 108.65,
+      "mode": "poi_centric_corridor",
+      "corridor_radius_m": 2500
+    }
+  ],
+  "admin_resolution": {
+    "infer_radius_km": 4.5,
+    "centroid_max_km": 35.0,
+    "numeric_district_prefix": null
+  },
+  "admin_units": [
+    {
+      "name": "TP. Đà Lạt",
+      "aliases": [
+        "da lat", "dalat", "tp da lat", "tp. da lat", "thanh pho da lat",
+        "da lat city", "dalat city", "cau dat", "xuan tho", "xuan truong",
+        "ta nung", "tuyen lam"
+      ],
+      "centroids": [[11.9404, 108.4583], [11.8602, 108.5450], [11.8940, 108.3580]]
+    },
+    {
+      "name": "TP. Bảo Lộc",
+      "aliases": [
+        "bao loc", "baoloc", "tp bao loc", "tp. bao loc", "thanh pho bao loc",
+        "bao loc city", "dambri", "dam bri"
+      ],
+      "centroids": [[11.5480, 107.8077], [11.6130, 107.7520]]
+    },
+    {
+      "name": "Huyện Lạc Dương",
+      "aliases": ["lac duong", "huyen lac duong", "lac duong district", "langbiang", "da sar"],
+      "centroids": [[12.0290, 108.4260], [12.0550, 108.5250]]
+    },
+    {
+      "name": "Huyện Đức Trọng",
+      "aliases": ["duc trong", "huyen duc trong", "duc trong district", "lien nghia", "pongour"],
+      "centroids": [[11.7356, 108.3742], [11.6886, 108.3344]]
+    },
+    {
+      "name": "Huyện Đơn Dương",
+      "aliases": ["don duong", "huyen don duong", "don duong district", "thanh my", "dran", "d'ran"],
+      "centroids": [[11.7975, 108.5130], [11.8420, 108.5750]]
+    },
+    {
+      "name": "Huyện Di Linh",
+      "aliases": ["di linh", "huyen di linh", "di linh district"],
+      "centroids": [[11.5790, 108.0750]]
+    },
+    {
+      "name": "Huyện Lâm Hà",
+      "aliases": ["lam ha", "huyen lam ha", "lam ha district", "dinh van", "nam ban"],
+      "centroids": [[11.7870, 108.2090], [11.8255, 108.3360]]
+    },
+    {
+      "name": "Huyện Bảo Lâm",
+      "aliases": ["bao lam", "huyen bao lam", "bao lam district", "loc thang"],
+      "centroids": [[11.6530, 107.8010]]
+    },
+    {
+      "name": "Huyện Đạ Huoai",
+      "aliases": ["da huoai", "huyen da huoai", "da huoai district", "madaguoi"],
+      "centroids": [[11.4250, 107.6190]]
+    },
+    {
+      "name": "Huyện Đạ Tẻh",
+      "aliases": ["da teh", "huyen da teh", "da teh district"],
+      "centroids": [[11.5630, 107.5230]]
+    },
+    {
+      "name": "Huyện Cát Tiên",
+      "aliases": ["cat tien", "huyen cat tien", "cat tien district"],
+      "centroids": [[11.5880, 107.3740]]
+    },
+    {
+      "name": "Huyện Đam Rông",
+      "aliases": ["dam rong", "huyen dam rong", "dam rong district"],
+      "centroids": [[12.0580, 108.1650]]
+    }
+  ],
+  "paths": {
+    "osm_pois_jsonl": "data/lamdong_v1/lamdong_osm_pois.jsonl",
+    "catalog_subset_jsonl": "data/lamdong_v1/lamdong_catalog_v2_subset.jsonl",
+    "curated_venues_csv": "data/lamdong_v1/lamdong_curated_venues.csv",
+    "anchor_pois_json": "configs/places365/lamdong_anchor_pois.json",
+    "geoclip_weights_dir": "weights/geoclip_lamdong",
+    "v3_weights_dir": "weights/lamdong_v3"
+  },
+  "artifacts_filenames": {
+    "geoclip_manifest": "model_manifest.json",
+    "geoclip_mlp": "image_encoder_mlp_lamdong.pth",
+    "geoclip_loc": "location_encoder_lamdong.pth",
+    "geoclip_coords": "lamdong_gps_coords.npy",
+    "geoclip_emb": "lamdong_geo_embeddings.npy",
+    "visual_anchors_npy": "lamdong_visual_anchors.npy",
+    "visual_anchors_vpr_npy": "lamdong_visual_anchors_vpr.npy",
+    "visual_anchors_meta": "lamdong_visual_anchors_meta.json",
+    "v3_manifest": "megaloc_v3_manifest.json",
+    "v3_ref_feats": "megaloc_ref_pca512_fp16.npy",
+    "v3_ref_coords": "megaloc_ref_coords.npy",
+    "v3_ref_seqs": "megaloc_ref_seq_ids.npy"
+  },
+  "arbiter_thresholds": {
+    "vpr_sim_threshold": 0.30,
+    "vpr_strict_threshold": 0.40,
+    "vpr_fallback_lead_threshold": 0.25,
+    "vpr_rescue_va_threshold": 0.36,
+    "vpr_rescue_geoclip_threshold": 0.30,
+    "va_priority_min_sim": 0.78,
+    "va_priority_min_margin": 0.02,
+    "va_priority_override_unconverged_vpr_max": 0.68,
+    "use_social_adapter": true
+  },
+  "training": {
+    "model": {
+      "clip_model_name": "openai/clip-vit-large-patch14",
+      "sigmas": [1.0, 16.0, 256.0, 2048.0, 8192.0],
+      "embed_dim": 512,
+      "use_lora": false
+    },
+    "mapillary": {
+      "limit_per_cell": 500,
+      "balance_cell_deg": 0.001,
+      "max_per_balance_cell": 12,
+      "angle_bins": 4,
+      "target_total_images": 20000,
+      "reject_is_pano": true
+    },
+    "wikimedia": {
+      "gsradius_m": 3000,
+      "gslimit": 50,
+      "target_total_images": 4500
+    },
+    "v3_data": {
+      "target_total_ref": 22000,
+      "v3_split": {"seed": 42, "train_ratio": 0.85, "val_ratio": 0.075, "test_ratio": 0.075}
+    }
+  }
+}

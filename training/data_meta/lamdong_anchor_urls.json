@@ -1,0 +1,747 @@
+{
+  "lamdong_osm_9f10239acca268e2": {
+    "poi_id": "lamdong_osm_9f10239acca268e2",
+    "name": "Quảng trường Lâm Viên",
+    "category": "public_space",
+    "lat": 11.938841,
+    "lon": 108.445013,
+    "urls": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Da_Lat_Flower_Festival_2012_1.JPG/1280px-Da_Lat_Flower_Festival_2012_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Da_Lat_Flower_Festival_2012_10.JPG/1280px-Da_Lat_Flower_Festival_2012_10.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Da_Lat_Flower_Festival_2012_11.JPG/1280px-Da_Lat_Flower_Festival_2012_11.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Da_Lat_Flower_Festival_2012_14.JPG/1280px-Da_Lat_Flower_Festival_2012_14.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Da_Lat_Flower_Festival_2012_15.JPG/1280px-Da_Lat_Flower_Festival_2012_15.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Da_Lat_Flower_Festival_2012_18.JPG/1280px-Da_Lat_Flower_Festival_2012_18.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Da_Lat_Flower_Festival_2012_2.JPG/1280px-Da_Lat_Flower_Festival_2012_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Da_Lat_Flower_Festival_2012_20.JPG/1280px-Da_Lat_Flower_Festival_2012_20.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "lamdong_osm_5f9300ad857d7d0a": {
+    "poi_id": "lamdong_osm_5f9300ad857d7d0a",
+    "name": "Hồ Xuân Hương",
+    "category": "viewpoint",
+    "lat": 11.945011,
+    "lon": 108.445363,
+    "urls": [
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQN7IOS5e0ZWX6jMnQXYg4ljGJU_CftCeTj-_SFGyhLixVHw1neEJSTuPBNwmqnrO-pYMLgfirzK01B6KO1tEALKLtrhvVRmanjnfY6rZ3ALSmYoeOL6ZEDfzBSPLM8dJTaR6WzriFqzPdKPMxQgdFZ_xiFQFdOSKTVreazuKgGyYhU?_nc_oc=AdqCEfs3T4VPITNAfiEe1sfPGaHQmWRFHjy0sO7NfoAhQb_U3GdVWLy4Gxtr4ZqCyELT6wCP-8PGVsSJ9WB15gj1&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=48qFbDjJiGe1Y8eTqml7yg&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U4cyND68lpjE0xAXd3cspEYAwiN_zBl04MZE1swBkquryAWS7OoY3LRoB8t5gQz4EALw799q0rM4I1-p-y8ojfyF_MF3od973hk&oh=00_AQV-PJiaoFhVKOaHSzU2yn3uojXElOvAtfPp89Eme6Qlyw&oe=6B52E24A",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQM4a2LLbSHNusX5EnT5epwJQHAsAAili5Rc2eJkXXoP_fLDAWVK1x2tYvPvcSZQbPiQhyleu32UxRj3iA4i8msjDW7-GnycTZXhbGtKi4Gl4mIOr-25SOC_8Vpyg4xqWIu_CzGpwZfXU_KgpPxEWrFDPous8DcwEFEA7RnMqO14Cz8?_nc_oc=Ado6JzGCUOigIKbDGIN60InhBUvlXNiOh-9Y669Q5LsI9JbTqr0Ex4GYfBBzylsm9qNnIzSRbxJawrjjTLY1tNpM&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=48qFbDjJiGe1Y8eTqml7yg&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U_dcuXSrBMv_3mvIQMIIUDKaGnKCtEc2vAvNSI2SQ88joZWo5_Nu0c6ASiyWSGyw46DI6CMEs9WRzCKb_gDI1Th4Bj4dGMoK1ms&oh=00_AQWncZXBj4GY__tGl1GlpoDSxNYTY0J-2BoW7_Rd2goqvA&oe=6B52F39E",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQP8B2dxwmX5RWlqmabQfuJrGVMKD0uIoe_gh22aKt3YDz6M17LfJMCTZJRJFRCsL4rm7aYQAdSm5Lx2MaB3dCweILMyccHaV_LiW49zE4G4Ra9uVxyncnJJs1KeQxHihDGeDOpvP7pcaJRAC9I-w0jX2FObOFzly1DnPL58zBlJXJQ?_nc_oc=AdqkzM0i5FlQNURsO4JFhCY5eFGsoQyoriUAvtp0kzmO06kvkbPF8NDZ7A_ZEhbFx5HNkPUWIrAEFEoIJduM5QmZ&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=48qFbDjJiGe1Y8eTqml7yg&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U1djAa0IV0LbcErTV4lkD84DLCoFhF5GaBIeeI8KXpWOZmjO2tjv0cA_hv8WXgLwspLK8EPl2kz5bKjfsX5tsXxU2YCA9af1QOY&oh=00_AQV3YqNx-4BrBB1jzgsVrAJDmOGF3ZVYSDGOMIbZcoVLIg&oe=6B52E001",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQPWoTqBy4mUwmRpOckJ8vug0ThpeQwYb-zGt5fo-mkGy8Xi102k0bcuLe3KQUB0dsmzeV6lIT4ZkZBp_kF7yYFvYyKcGbFVY1gjML41kCA_-BXF5svWb7ABYVyP5ESvUzzbtw9u66SjrpZe2115jPOqvyRCpQ6nbBKAIKCYMmdQ97I?_nc_oc=AdoBHbYohmOKlqSdvuN3j6MJ1gyRGDbhOVH5wtQEfk-3Xj8CrTzzRk1rNOeneSYSib6NNHYaHyQc-sEK7qF7sNLh&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=48qFbDjJiGe1Y8eTqml7yg&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U41rWd7tDolTeNeqnjAI4YJVdPwh8z6PgDrjoQHGe3Z8DQF4sXKha2GW8zazF7FifjKMfAf9TwoudlY8IDS0DsbAEAnybfQtI7Y&oh=00_AQWJn0lMJNoYVky5tblSOm0ZQkA_IM0GdtjPzf2NDWJNnQ&oe=6B52EF13"
+    ]
+  },
+  "lamdong_osm_cfab57f342fa87f2": {
+    "poi_id": "lamdong_osm_cfab57f342fa87f2",
+    "name": "Ga Đà Lạt",
+    "category": "landmark",
+    "lat": 11.941638,
+    "lon": 108.454489,
+    "urls": [
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQMAlFD2QGtfyQjbjZGBf36njPdqTXQX4qoqyp0o_fU_1k5pC2MBfzpD_bOsv2KLHX-Mm_ihY44MltFTTnMdZ4O2tNdKvmHeeF9rDxsVCO2EviKcb0C68I6neZMC6j1UJjjkEHfIqT_M3iBUkzEfh96vE4N7FATOjSxNvmTvKF-rHmw?_nc_oc=Adr1q-VxtoT3Sha1Y67CCYNqmU78hV2_uP47WzwJ-39jbCvQyiFiL5s4o64uj8XqZ0WfB4FiDg95fFec_tk8OjpT&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=8H-wpjjdqT7gzjWXPpXQzA&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U9x5TRM-mSQ3pIT7C5YZ8xzu9BDaAV6MA-Ed0MYcZ0wlBYJeC9zS6lWuP3Tw1seFtlkCdlnijDQH0QcR5Y18-PEvKyw_NvjK-0Q&oh=00_AQVJJwxjtb8j5nm2z7gQ986tMc6hOx2wI7h1Zqjfc5ZZKQ&oe=6B52F32F",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQPFVrtJ9AvRvE1yq0UCL3u5tMNy7U8LUhUGT8n4xaCHn1wGZwX14N3OHwvjFSJlBE3YPpElpS8SIXauJH-DrafFLr7z0mbI5FNYo-JWQaDjmzTMsAydvyQfk0PsjQcD1v-E_aTbN0G_egMN5tFj_Wck0vpwmYWd77mPSzYqz3QZzYw?_nc_oc=AdoMeo3Wx_W5trp6FyRbAT4K7gFWTX0twkKSb69hVQF6jOBgH6gZwhzcetXEf-qPPmRg7aVHWJRgk6C9ug6s4u_s&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=8H-wpjjdqT7gzjWXPpXQzA&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U8QW4gT3SNlQAGpbK-5w8lhLvDeqtGtHL0pCACxrj55HXaMmYrcX2pu2I5ehZYuarTWGToE9c-7aH6vgcfH3z1vUH7Qa6u1ATPc&oh=00_AQUkYWKxxW6c6S6MoTwsRgg2_HwH5BQXBBVLrO2zZMareg&oe=6B52D891",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQN4hxHq5rs1Gi0TGYXKLDFnMu7KOtk18NfUNL4oPpJcwwXMMSxT_Isx50lvX3oekJ8DTl1Bj9s87FV18IWMkzPs8oSZrAkpP8c7FHjT8kOlN8i4_lFz0n9w6u6TZ6EZOMrAB-5ABVHonv94IE4gVTQcB6Wpra0jPX23VBAkrb_S3QI?_nc_oc=AdpRnet5MjQf3fGjMLzcnGmGfpGDQWgliKhW9DzzVA0JvGBzXbVlOtWiPcZUzaYoRqdpbaX_8-1UIxv0JbX4HlWU&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=8H-wpjjdqT7gzjWXPpXQzA&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U2dARGpIGzuwR6YsY64m03WITk6RsZoh927E8KJDXPoyLfaOsxh6vbXBIsfIym9f_U-1fAg6t510vZzD1YElpazwUkuWvDHt7no&oh=00_AQXKLP6a0WSEZj6Rsum-BtOjljLSt3uq_JjKCSglUG9M_w&oe=6B52D5F6",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQOoerp89AIO12qmZFB5BRk808S4wJVnxvEVIDQ0hXBiGBSmmZ4GjsAJpYbzrKcjYFl77PKqJ9IhdPGWgF63qXGu9xONZXOf9BfGTW9mN5ek4njOqeQktcPHsgXCHZPILfjP0VO7jyeuk0RIP9i-kIWSGqbRoDbrjUHk9H4LQ0OLvKs?_nc_oc=Adq21zRu87yee65QCeqdF4TTuzkKAEU3BrxhL2vt2eekPOSsD6CSsURRpgkViaiyiVlA9xEUuGjvRzzzYHl7n_yW&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=8H-wpjjdqT7gzjWXPpXQzA&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U-E7Bqi-CYi-GKXDVt93JnhEzhGPsuJlLOBTpu3Ylgze4nBVYOTALvZi0F20e_en2Yu-7Fd2OqGPfdsHnwWEgdlzf6MeHzoHKB8&oh=00_AQWg44pstf92c81ky8vmapdkZcu5f-m2kwdQnFxuOckHNQ&oe=6B52F304"
+    ]
+  },
+  "lamdong_osm_e225ec1775e27147": {
+    "poi_id": "lamdong_osm_e225ec1775e27147",
+    "name": "Chợ Đà Lạt",
+    "category": "market",
+    "lat": 11.94352,
+    "lon": 108.43721,
+    "urls": [
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQM9mS7GDx2VPi2lqS5TcGaxI6OS-2I8vxbyoIm0jVqkQ2mmHS1pte3KhV10AQwZVKqFBbiP0uM2C1qaOvSgX0ZpihuXkXb2pJ2TnaXQ_yWnS-5Q0FYCawbMkeSl0M3Z05kVvoalEXFtGfpuszUoj1l_khI4z5a9xAfQ8wEmfRczWw?_nc_oc=AdojjiSGxXKUIagxYBSFmv5pxfoOpCHS0HpwIdOlik4wDJcBI7xM3crmPG3lcp7pyD9bWo2f7rcE4JhLn_a_PA_I&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=wQatnr2gDWexW_D4xLWDGQ&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U7tXewABBKjGD0zQqi-h0Qk_erRs0O0ivVbw6M43Ov0omYPMCTDWS5h2Nef3JXB3Pk-QL1LqcqHpXko0I_lS0zIUleBIP3OhQSM&oh=00_AQUOw16iK4tn03rqvb7ZZoU4tIDXD56Kq_49eGgSpXyeZQ&oe=6B52EDC5",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQPk61zbbN05-5znFWM_AGRYhNVlgnKLmdrRD9Y6MwX1MZzVvVfPJO6NvYSgC2TEOImWQ1tpEIRlbOG0N-NDECfjQdDg-17aqinwrirZECq1v_0wiyDxfev4D4jLMX5vcTF6fGQ42rfCOq9nm2sBuNR2tGFC-mSP6UWHPWGZGhLPMw?_nc_oc=AdrPzSTK5VCNRmZ5ZyyE29R1H--QcK6JZ-BYguke0V0ittGrKUgT5DpjTc-Yp4rpmHFuvs2JedW45lepcQ9_1Y-U&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x576_tt6&ccb=19-1&_nc_gid=wQatnr2gDWexW_D4xLWDGQ&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U8FNi_vC4TemQylX_-broXSECcZRcEcbodC_yX7er4idmXpwpAEwTGK3O04WqX9pgL7hltaYV7BreHy3YL7YkUcPwDRbuqnCgSg&oh=00_AQVJyzezXUrJC8HrOCwM2W0GehNNcYIb_OrBAtw7WKa7pA&oe=6B52DB17",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQM4R9fkHzcLUjEJpDXiZ9zcWrx1fqvtHmLA-5aXTSRU_XFCq6ZZkSs7XRz-VTtW0tQEZFKBYArDeTnOuK66PQ1qjRpSQ4TUsM6tfgM5NFHY2RfSPnW7_poyBeFStP05K_nyojEZ2C7aUHI6nC9C0MagHPRhTG-82uZDBjn11G2Xig?_nc_oc=Ado_GACvjJHzZwuSSeuIVqOFgBVIOMnzGtE971lO6blwUX8sjp3KBdIgd67plexB2EwI3fYsiEkBJfP5eDjY22w_&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=wQatnr2gDWexW_D4xLWDGQ&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U01rAB5wi8nqUBeumHYuhmu3EO37B85M_ju_3Pkxc60QBSz6GvNrs4wtm-m1jP151ABtdYGcpPl9DMi9-4PRrk-g7eAkrFwAW2I&oh=00_AQUAU3T_QHar4Z8ChxnIuSriSuKpngfJr1cfvF9EGFbVqg&oe=6B52C090",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQOM7yU6VaTSg_cUoH8lrmZmZeUeuSVpAEyrX4INHFJky-KueKz1nxbzpHJfex1N06hCXn9SzyXXZGHJdVrgMues-_QzHDGedNgzOSv8aOe79rcJMgRZgR5GHm2FxcA5_OdsZxsCEY1xudngLIdULUq0VBOo6F93YBFocEn1JuB7DA?_nc_oc=AdpoY80oN4Kfte35s4zs2fQsOpJWW1TRBgMtQ5tJkvOPS-LBaCMurlqkZjseVYZrh6eNNIHkLVMHWrgrNWDYj5UY&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x576_tt6&ccb=19-1&_nc_gid=wQatnr2gDWexW_D4xLWDGQ&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=Uy6ENacOm8m9RwE2y0Jocls-wao8BF4av_P4veYZZyVve8AcSm6cBaBoaa1pnGDI_RerSkQixFc0C8OHWiVEkSEGo6yRxf8ssdc&oh=00_AQWtDBg4fHjo0byt4eh2fh2asvZ-Edx_aYTzC0dpJRj_MQ&oe=6B52F090"
+    ]
+  },
+  "lamdong_osm_3b742f88e8a8a414": {
+    "poi_id": "lamdong_osm_3b742f88e8a8a414",
+    "name": "Nhà thờ Domaine de Marie",
+    "category": "religious",
+    "lat": 11.949662,
+    "lon": 108.430137,
+    "urls": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Domaine_de_Marie%2C_%C4%90%C3%A0_L%E1%BA%A1t.JPG/1280px-Domaine_de_Marie%2C_%C4%90%C3%A0_L%E1%BA%A1t.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Domaine_de_Marie%2C_%C4%90%C3%A0_L%E1%BA%A1t_%282%29.JPG/1280px-Domaine_de_Marie%2C_%C4%90%C3%A0_L%E1%BA%A1t_%282%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Domaine_de_Marie_00.JPG/1280px-Domaine_de_Marie_00.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Domaine_de_Marie_07.JPG/1280px-Domaine_de_Marie_07.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Domaine_de_Marie_12.JPG/1280px-Domaine_de_Marie_12.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Domaine_de_Marie_16.JPG/1280px-Domaine_de_Marie_16.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Domaine_de_Marie_17.JPG/1280px-Domaine_de_Marie_17.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Domaine_de_Marie_18.JPG/1280px-Domaine_de_Marie_18.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "vnp2_db66fbb5d7d1d76a": {
+    "poi_id": "vnp2_db66fbb5d7d1d76a",
+    "name": "Thiền Viện Trúc Lâm",
+    "category": "religious",
+    "lat": 11.903632,
+    "lon": 108.435621,
+    "urls": [
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQNHFK7KuWVKW_9s04SqPwleQffLWD9REU2BhhWMdujSWDb9P7A8NySDOzoD5RK3K0G7nPzZZY5snjY6qEzFQ8XeA581d_qJTFGFRVmbgMRQpxXMa6BtNbuesRqrtg9tPWn6OMBpmpFho_ZgUE3k_suEvY6BydGQiQN02UTy0-AUig?_nc_oc=Adom99vIc7eoZGIPRPQyTummbYBjMWCieLd7IYxrfKdCXauWG6v2JQC4C7WAvHKxr88079UF9HMyqsqlPBV2HLc9&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=zHszp2TQM1SOYPVSoV_tBA&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=UxgA_E-NxVDlCt1qNfAeOb0NcCYgXZUE3ZMjJ1j9hd9__U8Zzgl85AqKKjq7Gq5tBFFYKIA2GwwcOXdQuFzYTEEehoHI7dO2LUo&oh=00_AQVnWlNXgReU1GtDL71N_56oExQ63t6EhWWZ_HSUVHrGcA&oe=6B52D964",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQOeIfRAQSdzo76Kv7C0l33bnrxzYq4Mp3KNHc0n9q714yZRohRD0OQEimw3sJwIEcZSFbkQCaDD75uhxVmy9FpWDLayCv00WyS2QMLVGwvYTf_ysEr7aWUhRQ-y4X8R0yZWln535ARArFpDxe1cqq8U-OaLXz3uTTJ-EseHvhtHzZA?_nc_oc=AdofDK49rbBz1h9I3LKNbj_Pn6NiKGrkX3gFj3-LAzFnXxUfysAd9vu1dwqROKcDQ3HsKew3456TY-Wron5BXeVZ&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=zHszp2TQM1SOYPVSoV_tBA&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U_mDC-AY5EbtbhYEoqVdN_4T0zWaIjM8JRMLzsu42yB--6xQEYaX1K7CusKAgGStL3eE17aUonpuTM6ymOBEn5IPOT3jy_dQcLU&oh=00_AQUMV4zekZU3bvThQk_qF_LF-vCL54out1BEOaoyyeE49w&oe=6B52D977",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQPcqHPfQFpDDPMzLUq-pxKzeS8zSqFr94g2e47VXDK_IhL2RbCWgVq8gsfjlc7a91NcWqFhH3qOYeb3QhooO0KXaYJZFu_AeNeUJltcU-cLIWtTYDfakNCg61e2MknNbmIhASzOchxKxo0mzgV1cvjs1v7I3ToC3lJTcZlNlE7qvg?_nc_oc=AdoaCgVlA4K34zj6Ks6Cwm5iispCEfkrASxHGc76bN33ubJ4X1uwwRQ0tQK8S88NfqP4dF5I-a0VPLB5FtfGEaqK&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=zHszp2TQM1SOYPVSoV_tBA&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U8ZoQSqopFtnZo6eDoIw9RaTybq6GulUvFKPCAsfmw8yMxDwCxJIHUNR6xxmp5McwMNA6LyaYe0RMB0dO5VPuNg6JP0xZr3_0Wc&oh=00_AQXcB1ks4rgOQPpPwU5m8DYOKRgC9WiY10GB8OXPfCi7KQ&oe=6B52C223",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQNmea-gIgekSxkNf5W8dCVyAm8rbNRus92wuBAzDvIuKPrYcsHzUN5uJJjFM1CSReDOL9WdJe3f6tHBBlXbVAISE3hjhIkpvv7gyTvusku30yk4mgBDiquEMBuooB8Qrk0uKPqxcFSDTQ-twToHXxXClM4vx-81KfuVRjjt65SvUg?_nc_oc=Adq6DXkuFTlCPR9eM4hm8kDV7DMF_96rZmbdqcKoVRZAa9GiLEuiaV0Dxtix8n9F5x8zsPFLkNnQDkskFc9cijUZ&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=zHszp2TQM1SOYPVSoV_tBA&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=UxmJr2iBpPOyUiqJHDBt_Ir0QPOQ_r1OWwxHbHvvttYT4Z3LBgWKkepQqrEMp2kR6ljORfdOvs-rIIHSvRxSOx5-868vwc77Znk&oh=00_AQWSyMOyAnauIOVFvuVLAvAAYEwh8j2AS9oHylVfouYVQw&oe=6B52C28D"
+    ]
+  },
+  "lamdong_osm_71f74bd9a06b9881": {
+    "poi_id": "lamdong_osm_71f74bd9a06b9881",
+    "name": "Hồ Tuyền Lâm",
+    "category": "viewpoint",
+    "lat": 11.899554,
+    "lon": 108.437298,
+    "urls": [
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQP43Ezg38_lzk3ANXL7L_lhVVjbZgzVeCGW-6jC0sqYxKre6FhCVa_8tyWn-jQ4rvBo_hW0S4SGovLrkMQkP-MXF736mN_ZSHislQ-8lcH4N1axqv0-BHxR6nvceahLV8Z0IcApYGpqP7ic-cUbcyyqKlIuelF9weoPRs98X0TNOg?_nc_oc=AdoCp4gvF6l1k1bp3QlwRlIODPnmIzRIYHNOovtayFUBDe1xFWuqhZEB1FY8UOxkU3WRDIWqiaq0lxKriKi7NSGg&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=j_R4iKHEEn0HQRtQNQoGwA&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U1fNmzUlYfEohC8UbgXq6mV3LwYEEZ_fhWXZfd7m63y2aXg0w1SMresQ0Lj8Yw-hapKoHvpioxkDuCwPtQwl5sb0hboTGveX608&oh=00_AQWVO8dUu2Deg6TTQZH80pSObQttZgneDToNnw-TOzwzag&oe=6B52CC04",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQN2eWeTalXDLxSrs-81wjZn5YJCX7FLkqe0yLxEOD7mG3WxORfS-VrHaTIjQ6OsmzLKpmFcXwXVc_0ZW0wKskzk8age-35yyNBHv-zRUy0ZiPXrK690WF6hxtZxNzYrD4UtETrfIMDjw1-FjUTg3vsrTchfmHSrnhhwvGiJyqQvNw?_nc_oc=AdrUiPPoUUZCDo87uynmBp3Hj34MJyR9OgilWbgAYyDjHJ56bF55m8zgjFWU3Cg_mwLXxWn2Pm9Yl_KKQgoO1UZ3&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=j_R4iKHEEn0HQRtQNQoGwA&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U89YgmZt8RMo2T2NA1rz9cNwh_GGOvM_yrXhjb5hvvF4KGjib4y4q9pMbN70nHVRHpMHcn1fpBGdPc6Njsd6Ee2Tl7biB92H2Xo&oh=00_AQVzIlJjJFVBXFnLNWaRPL91Ko1erK4o5btXbWOOkPVTWg&oe=6B52CF8E",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQP6mn9MxzV-AJUpgnli-cUNUh_u9ldEWvLbZpu8h-Y6TGo_LSGE2Yuo0Y97orif25voa4q1Uiyc-OuCfc9tUMj__G3X2tU7kDHfbv6KiEp9iNPfZ96J1Tsd_oQDgn01XjxsNiOidHIesUrlQgwQzHJr34fWFPsxH99E7-n2uT5ALw?_nc_oc=Adp5mkyXxVqfncLKOGZnYs8PkcpGZImQtKbw6JF4UEE_5zKogukCrZKa1W6y018PIk9DUKA4bHjSfuSJ1x6ULYnj&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=j_R4iKHEEn0HQRtQNQoGwA&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U2LsbD6wP2K6t3uZOR9MbP0iHbRjdH69yHmigr4PFr94WgTWLvxLU99pqvSu3oPlYjhun6IQj5c9_fkQVHFUNa74URx2JmWarLQ&oh=00_AQXB2V3jLT82JI2-0cpGwuDUl1GMK9QoHMyVemiRiOZ1TQ&oe=6B52EEB6",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQNZuTWDKqL4Hi1pBdh7hdZsIPGa5HyBjZ4etoI-T8k54Sg6xntKH_FsEC4Z5q0-R3wHd4LrqHWl8rRuvrg0ALe6Xy3mnUn-MXe0qeii9kHxZd_I5JQH6_INkIdTobsJOCkL-5XabKTrbtEERTwHPhC4iHyAC4SiZlcN-jLBc01ENA?_nc_oc=AdqmZx4cTr0vXsYZxjzFLFqFN1e1TsVkNF78q6bzB7ug2eYWiMVWGxlXBFP45Xcn0fGCQCDBpMBS3Bh5hyyCGHFz&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=j_R4iKHEEn0HQRtQNQoGwA&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U9trsj1cX1nlvTd6vMsP-774zpbtRxOS9Y_UQvSgzhMZSR3SBaJBvfVadLrWdYrGlF3gI9xt724HQZn9UHRgwiZU9c3BlQatPSo&oh=00_AQXnkfS3TkEtbMnq7hOXRH1hVg4B5zdRXTlRknbYdT_3NA&oe=6B52C86B"
+    ]
+  },
+  "lamdong_osm_1d4940dbedf23646": {
+    "poi_id": "lamdong_osm_1d4940dbedf23646",
+    "name": "Thác Datanla",
+    "category": "landmark",
+    "lat": 11.901238,
+    "lon": 108.448976,
+    "urls": [
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQOVkFvYnvjVYd7p3u8cZurKlsU-BaM5D2iIPRl88qFuEuC24_bViXY9eOKQi88e15re1AlU4DiUtkxt_D5BsLTMkPxVQpm5sn2b9KFfD-OrtDFdFKz36G-q133TlwkwZV_B9MQOWX833cmV8mKd45iFxhVfY-FEPjcvSl4BPTKe-1w?_nc_oc=AdpRb8HpMUcoaMtlnxW3ZGkFoWvGkLdGmEerRjJfT7JjVUt7Gj6KAS4gqLdVlBJNconeNut8QZanc9VC1TglEO9t&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=Nq2cEPfskI8zMyD5flne_Q&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U9z6mti-vF6OaPYGgxnfqo6xkfwJ1EwsyPm0a-sj2eGu13tS7IszIEZ7-f0-vQSpT3kTuyKw4Kr_UQoFU0R3HqVokoXW6T4KAIc&oh=00_AQWAPCHqKiHVsO1FPUJ83dOil1gBGAtN8uLem6Jcy8KigQ&oe=6B52E09F",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQO7ksuZkeI_AZJB_054sXJyMMcVX6vo6BopGzplUZq6i5PJRLVc0-vyag-DUFwRW_ZCIkODQcMsztDqPeALf5YKYkYi7mZRmc1Srtm0gx5FCC2JTTomsOrScOnFEsGs8JtjqdbidFkAZ_mavmwigOPV6tWcZUkQGiazq1ot4evV3Tc?_nc_oc=AdqZ89QfyDejgx72AnbkjOzHYJVgjDx3Rmq1Wf1zCfD5ObJYHrSyLNy31OZ19MMzKGI1YTx72BCLGjItNt43m2-Y&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=Nq2cEPfskI8zMyD5flne_Q&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U9nR0KKmikFNuumcLAUyBQP-WWO028qMfpPAXXivKVi4l7He2JHoBXsPDvOU1QEc_F4UBV2VzOnTbeN0CwWa5yZnbPOzNR3A_NY&oh=00_AQWLECYYnv77cpk__Uf8yexDmK_GzehuUjKr-hhJXsQHDA&oe=6B52E742",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQOAskHAoYIWh7WDbW5WhjYjQLZy5BkufMb1YgqJr8JyvOHl7h8eg1bwMPnSPPXE-dbdnLOCipMg-b7Npgpdg2yzNacmojPELuNitSIdHOi1dimyjV-mHWsfd8fJFGtHlVHIApgi8lNSGTNr9DZ-1Kjk49D3-XuPxGGbaErJadKHPQ?_nc_oc=AdrLN6UyhvTcj9Ko6o5GANS3iwM5nYvZ5V5xz1zaLjfpJADQJ3-ccTv51tmOIGV72vfsGZxi_pkr9t2Azs_AcEad&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=Nq2cEPfskI8zMyD5flne_Q&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=Uz2EJplqZ1OwSgPRt58J73l6LLfktu-SFzsBpfU0ptsaKX8Er7IjvOIPJutcmEAOw4T0aCC0OPLOyd3-BaazGKMPp3U736htY3g&oh=00_AQU9MuKCo9M2pj0WKP1zW8mkAo47DMCd8scVLROFWEgXDQ&oe=6B52CB8B",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQPJJ_zQzs46LbJBTa-feOrG4JLVNnF2djFtNC3D3pbA4zIXr4sC0RIJ6yPc86qjIwmRWJgPO7SoXqz90RvG-6ueAZG5KGXYh5ru14bIkMBgA_0ErVVTfUSid1ySe5EntNhhRXny2rtlUrcwWGBQFtVGcxkqI8h3sZVXK_RtqFSvGZM?_nc_oc=Adrrg4Pb0kq36zBpIhnFSILEzp6rv0px02OFIEOBH8WmfqS7rA9hrLtnj4THmFHUw_XnDWr3KFsEmUQJtbdCr2_E&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=Nq2cEPfskI8zMyD5flne_Q&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=UzjZBmBbUQbqiyAMY3gSepKXhzoeBJkfcfuKjNzGsrcaXbVrjOFoOgnmq6t5xebtcIz-bihtiG24eiBYo9N85v72Ugyohpr71zg&oh=00_AQWJ_uJm_mc9U7tHvGzIYJbef4dqM_aicVax9G3odEVwoQ&oe=6B52D9CB"
+    ]
+  },
+  "lamdong_osm_17e6037217ead9bf": {
+    "poi_id": "lamdong_osm_17e6037217ead9bf",
+    "name": "Đèo Prenn",
+    "category": "viewpoint",
+    "lat": 11.91505,
+    "lon": 108.446181,
+    "urls": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Prenn_Pass_in_moment_of_stop.jpg/1280px-Prenn_Pass_in_moment_of_stop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/%C4%90%C3%A8o_Prenn.JPG/1280px-%C4%90%C3%A8o_Prenn.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "vnp2_aacf948c59877cf1": {
+    "poi_id": "vnp2_aacf948c59877cf1",
+    "name": "Biệt Thự Hằng Nga",
+    "category": "hotel_or_resort",
+    "lat": 11.934689,
+    "lon": 108.43074,
+    "urls": [
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQNqBoZmMj9jGTMc39NMUibd-vU91Ipl3IB6E_0htUA125gToTF10vAdR1HcbXeTLDoChASIgeflq-omxtHpGCjVpN6nDhioQ0lG9jNfdfEGDhfpA9Aw1cFpydGsEu2S-8dzUMT3YJk2iybjnuGLF94X7XiiGfVeNMUqky0zp0ZqEvA?_nc_oc=AdpIGPMUL1-fAcuxUfT-5x7zjkXg_Vi2-5RVOuvqB8kg9cFgoKm4ZDDlMBLfNAWMNNsBOkONwD4QwZvdvnerWN-W&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=AoUHeIoB4dmUBOrg_PzpYQ&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U9D2DqIAE6A1nbRftpHQwrcHQUeP2XDMQDejIyIgv-Tp8T3KpngZPPtSpBH8OJMPiKJULtodJ5v3x1riCsVtzSMzL1oPxObVqEQ&oh=00_AQXPPTQXfPxxBVxk982_8vBP_AA0sEzhZFG9I-3pNnHTEA&oe=6B52CF6D",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQMsZtqdd0Us_bwXzcaLdeflBcxCEfDben-Sqa-Q7SbuXU_6sM5LeYysqlqxJqzJEkze1I_zDRWnt6cO1QUNOz8hCMraih7OOLUiwxUrOU6hHc3OJ7HAqt4-4dYEnBZbvW3RpKfHFnkV4fHj_pYIAwotea7Dn3zAk5oAg2Rh5dFYnQ?_nc_oc=AdrGTDtqBFZ-nhO3-xyKhIUQIhJCO0R3MJAbBEsN1txgtgcjXM3G6bVs6GdfmL1nI5OUVLXs9T3pAADVU75fqoQD&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=AoUHeIoB4dmUBOrg_PzpYQ&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U7cDu-xAYXljVuO74t9QEStto4xKJa_w8PH5zTWVXcaIg5vcVBlOr8jGCelWZXP-x8NYLZvL-cNKHDhevw2ub0CxGbxbjRdYvTk&oh=00_AQXBlEZIskBhtA4Rxvik0Osuos-_44dud33ft8ZevpetqQ&oe=6B52D059",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQPLaStr7Aq1lCCLiskqNIV18MdK-m37wrS5wwNlgbUszrJu1T_Z5gUzkA3GYrhAY6GDMHOsSowcIy_68jwm9V-f2wXHRSr9gEw6tlD4YW9FDp9sYey1cm3mkXSAr-qrprPBAWhu-viaMfnqnEjMAr0bN66rvB-JVL2GjfiCsJ7QGY4?_nc_oc=AdqquV3kzJ04WySoWcp3R193ElMR95Q4Z39ESMwR77dr-hFnoMSW8zohpGlcuIUH5qn9d5pp-GilLfoxCggE2zdV&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=AoUHeIoB4dmUBOrg_PzpYQ&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U2A4F2PMr608yHwlRUJ9yV_bCqOWw0hxofINrBSeLg2NNGcP9LFmFOgcLWQ0Qk6SdzI_Duh1XXbPMGdCtu-0xyF0EANHfwjp4fU&oh=00_AQUgXppcNTRefaUJiVtuMY3SH83cg6UKBD3Fd9FOOwpyWg&oe=6B52DC1E",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQPS4lgb2MBTVEXmGP1ua6mjCUmenpOrpP7yiPZ0g-HWeVbBUX9OzzKsQ2gsJJfdzsk1-ORaC-wySBHGMtDg04IYj4YcH6FV57OargAAwOraEjuonMvNmwVZqHak4vWvtG1QIIU0TioR7Vmdy4STUk42mh2f6BE1u85Iv8WrVRhnWOM?_nc_oc=AdpW1hVcnd4UfFdkJGj58cszOnOXnrnVORp1kHjAsCP5iG2tTz-OVkAbP_iZlcR_xDGpvxNcz3XP5vRBV7000Z9A&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=AoUHeIoB4dmUBOrg_PzpYQ&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U6lh-TxTeH51HHxKWR5lQDtBmbjBNAJeh9zQVE0t3jubhUzj4nI6lhq-d8ek23nr0wB2U7at4cfZO9g4hv0xNnEunTVGh94abA8&oh=00_AQXgWnzF_rTg4jUTrEoZzUm7ORV889mzaS24d2sCQOUCfQ&oe=6B52DBAC"
+    ]
+  },
+  "lamdong_osm_9f1d352ee137511a": {
+    "poi_id": "lamdong_osm_9f1d352ee137511a",
+    "name": "Crazy House",
+    "category": "museum",
+    "lat": 11.934561,
+    "lon": 108.430681,
+    "urls": [
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQNJ7al57OVwd-tjQLFLvtgNa1XOxp8QUA9NBQ09tnXuX1xhRdDcI-0tSIuou-tufwD8BeucLPWux2yYpEfpw3SwSyoElRiJPM3CLoTfO3xQYp73vskjaQvNQlcTGusQ9cSc9JYEMr01aM9A1laHJLaN3cPcmNevrXVwU2F16L3nvg?_nc_oc=Adr6M-6SVSIf_7PgzoH1MbfR4Y1yWkO_wtEoQU0tdiuAJpXGxYhk7KGz01XHbS0I52EONxXSpVI4n_6_vn0fHQvN&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=scL8uQVFAkdkweqMNoWVJA&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U2OEbBDeOwF1sTnl6iUa4oCU0xGwluR9IcE2Nh4tZh_OjY5EVQIGOnrvpCAQ6azcKQb5tYX4faJKgg3bZJMbJir6CkkxJIrftTI&oh=00_AQV3z7Bk5A8ijsj8JF4KIwBFNQYXPZmZXXIKVhtuGs1oNA&oe=6B52C792",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQOzdc9Olibup2xE5N3fKBw9AYADkmJRtHTeyfzjHzBHOL47SEeTW1LZ7v1uHAKJFxBzlOl7bFWTOBInjD80Msc97IAQUdVseUgvi-l509xft5XSRElFOWZN48NILnryc_xqfNjxF4HNvTRJKUSrXUgZhl-XAKO9OHvxBY_IYEhh4Qk?_nc_oc=AdqGSeAKdQQ5IE-n-tftjaeC7vp4oN0qaQH5VfUrPXAOCwC_cU0jSGeHECtpIOM-z_rt9_XwXGZUzwB9jVv3YD0k&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=scL8uQVFAkdkweqMNoWVJA&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U4pjwNmOZo90AHSKtpBQAS3aRk2zNx4Ng1WmSw93qqT-6NhlDV43gooGwxd7A1LZlgLntkuL80IKXT3qxFQVMKhes5IY0pVHvyM&oh=00_AQUBgm6AuJBIB5XS5Ks3UwtAx38-PrW_yBpo1sMbIjJs5w&oe=6B52D48B",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQPqvBpywr251aIZyVwx9Lmn0QY5yGtNiR69wFbhxepT6cUgMYfZ4lbQvn0EoW824E55DU8i4sZgejSovk9FFTKmfJEr6Sy9iQwHvOJSbhccaFNu1ZJLFWrukaEllreCQOHgr-uMUKIFJTK6Cwsol5EeJfY08Hr8mMQ8tNB2gAnSKE8?_nc_oc=AdpGPG9e7KyktlcGG6e0wtJSxKbvLaczDHJ6y0ATtabpVLmOXef0G2kkwP53ZfJ0uNILbtJOAVvQEVbsHbtFCxt8&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=scL8uQVFAkdkweqMNoWVJA&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=UzEm8vXudzn1rk3nsdzfDR9YIo4dcwsgI-Q7no08tkJOAmbzfitlK3Z4z_Q28vwBpPbBUyRPhAxRFM4Hpr6LLhVCRppTc4qcEPw&oh=00_AQVGQD_zcwDuU2kmNiWfbseG0NxZcKNOszQ49hbeAJ5Ynw&oe=6B52C457",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQMDUSteWi2ZNqiM1gKTXWrXO1Ps5ebod1k41bKNBGqKT-liTa8135BQtuoTGq8i0pTyoXJNOX4fkI0Y64VLRE6_CJSf0HiU2y5COZMOzXCXcXlqaMxWbb0EstNohWajklTO15zHUyw6U5GkeBCO27uIaZBjt1cUQfMNaMS0zMgqmhI?_nc_oc=AdpB1kXfIPelPMblJZF73j-GX3BJ6naPfJv7yNErfgr6uh0CPRupsovRSonuNZxgZ9VMXNaUmMxeY8ytOc4VbbXN&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=scL8uQVFAkdkweqMNoWVJA&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=UxeL4b76GzUq8X7aSDF5ouDi58ynHkPkaxk4cMtNlDQO6h8z7uybfHNLis94VbU2Q91k0Zqc7Q_uh4Gmcqf65O6jkIunQyTfi64&oh=00_AQXzOHUOyu6BMxkMU0f_7etW_R3lXME-cqIovCSFU_npfw&oe=6B52EE2C"
+    ]
+  },
+  "lamdong_osm_35a29c4fa7af6545": {
+    "poi_id": "lamdong_osm_35a29c4fa7af6545",
+    "name": "Dinh Bao Dai 1",
+    "category": "landmark",
+    "lat": 11.944455,
+    "lon": 108.469868,
+    "urls": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Bao_Dai%27s_Palace_1.jpg/1280px-Bao_Dai%27s_Palace_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Bao_Dai%27s_Summer_Palace_-_Garden.jpg/1280px-Bao_Dai%27s_Summer_Palace_-_Garden.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Bao_Dai%27s_Summer_Palace_08.jpg/1280px-Bao_Dai%27s_Summer_Palace_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/6/64/B%E1%BA%A3o_%C4%90%E1%BA%A1i_%26_Nam_Ph%C6%B0%C6%A1ng.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Dinh_B%E1%BA%A3o_%C4%90%E1%BA%A1i%2C_%C4%90%C3%A0_L%E1%BA%A1t.JPG/1280px-Dinh_B%E1%BA%A3o_%C4%90%E1%BA%A1i%2C_%C4%90%C3%A0_L%E1%BA%A1t.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Dinh_B%E1%BA%A3o_%C4%90%E1%BA%A1i%2C_%C4%90%C3%A0_L%E1%BA%A1t_%282%29.JPG/1280px-Dinh_B%E1%BA%A3o_%C4%90%E1%BA%A1i%2C_%C4%90%C3%A0_L%E1%BA%A1t_%282%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Dinh_B%E1%BA%A3o_%C4%90%E1%BA%A1i%2C_%C4%90%C3%A0_L%E1%BA%A1t_%283%29.JPG/1280px-Dinh_B%E1%BA%A3o_%C4%90%E1%BA%A1i%2C_%C4%90%C3%A0_L%E1%BA%A1t_%283%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Dinh_B%E1%BA%A3o_%C4%90%E1%BA%A1i%2C_%C4%90%C3%A0_L%E1%BA%A1t_%284%29.JPG/1280px-Dinh_B%E1%BA%A3o_%C4%90%E1%BA%A1i%2C_%C4%90%C3%A0_L%E1%BA%A1t_%284%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "lamdong_osm_27d6850aa053c212": {
+    "poi_id": "lamdong_osm_27d6850aa053c212",
+    "name": "Dinh Toàn Quyền",
+    "category": "landmark",
+    "lat": 11.935623,
+    "lon": 108.447958,
+    "urls": [
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQPzpJWSprplNqNT5LWwsgt_P9_GQs3pyultd3210qCbWJ_sjiaXYrD18G_2ZoJNjl6UqzstJPWx4rUnVN4coY-nQrwS1p_3K-Q4ba75d-HlLHCG8fkj24zFArADppdITJu57C9eU1YqNF9CoSLHkisewjxzjoZ4pcC8N-s3Ko5ODgs?_nc_oc=Adp_nguC4fFMjAb9nAfTQCwEGlC3XigizenHZCZk95QQw1C78ypXsSMHTrl-e_QXrx9RzXnvm_o23MMZC5CHXCOh&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=eDPuXEzDpddRWwJIvq4acw&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=UwnldyB9NAZBkRV_gcbiL-vwzCmuD1QEIKrviydXKuLVFhNzUQel_ROpNxlgHVYcs0m_a0-r97i9zJWnn3zvlw0T7tA01QUV9A8&oh=00_AQW1A6Af-Ven8CfUhaUQfDWANxt2vTZn1-wFNI4SE9j7Dw&oe=6B52DABB",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQPekaUronpMN-ovaja_W8u8hs-FIlfkIMe8VZvSFbnN9u2z42D1DBRJxNSMaXJKrkY74VG2B4rDidneVcncWM1_8ymxqf6l1MpRO-Yla8fl0OMmaOVRO53wTO5ZXbb1fuKkwCamHV7bkEZI6mTb_QhZuE3qTmSoFLp2vftjAAkPfA?_nc_oc=Adqaj5zKSMTFSm8u_L755HuBnS16IhqCtB5NC4Myd6IfaepW0nDDYtbUOfh3xSHy-fMQRg3qUai0wqjJ30HRPr1w&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=eDPuXEzDpddRWwJIvq4acw&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U7IKND-HmGog9Py2qXtmG6R9RmG8UYuhYxfTJ8ProT9lZZFCkvwqSH0Ys14Toh5HlzaO9hSgVFkodjqc_7TLG-mN5BlMOuDJdBA&oh=00_AQV3peUGYd7-2ZnjGCO4O2shmyW9KmWiENVawL9VWlA2BQ&oe=6B52E57A",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQOS3kwNul-ignha7poFok1-B-IflctdEodctOxp_WRWu0GG3GgtqX3-oyRkb8FHzvpwztp94MXDouTxiyRtGR6liGi2vM7PI6vrigPp8wsCUNMn3j9KslCtsp_P_Yqg13Ym9K57ELms3NGqQ3jcjTR9S_GjLwy0ghFS1Fq81XedKA?_nc_oc=Adrni8BoAXFMaLDBONTaMfaV8TZo8Y8ZZ_hftLkMshmxh7xkyGkRpW6ylMIzfozxfGmTn00EnRHAbwAYdP6rhTxq&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=eDPuXEzDpddRWwJIvq4acw&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U70epLP3DR_dSYBGualyLrL7CyoHb1HWqamkHyHShthbYNbZvmsy48uiIVk3rsv2jJrip7n0NSP6lBiyKf8sEl2OQ_uKWeHYWdo&oh=00_AQWgSgMwAYnmixKseFG1Nh7zotzyenC8PviJFKDyU3gyYg&oe=6B52C3FB",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQMh0oRobJe2_ZfU30Y-r-HdHUMDAHAfHPnJzfYVkAOT5XNPLG8qbWCKWJ3EBdfjZU7pAndkqoGAhFVOvMaM5cApDjFa-ShjVMH7CQe52-9JVWNACY2Q_6HP7uJ8C8KnKEhjJtpvSAmr6kHg0eG_TuBlKZk4RSK-ppPy8-CXutTzsw?_nc_oc=AdrvWxYKOjyM1k6ftkSLGp1bBXPo-uw0lYoMeBUtO3IHpr-pKRYeeY3UsdDteQPc0bBHltIBV_GN2Z2UCRujdtuq&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=eDPuXEzDpddRWwJIvq4acw&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=UzLGd_1C5UGkmlBDOTELN5S9cC0mXcaY1ClUUoelESy1WH1qyNLDd423ZdeKGMIgNF38wGlneFDd3Mf40apjd3PAz5iGCGnsSXo&oh=00_AQV_TTe49Pa7yu6mcPHVOtOsQgsncPxzCXCEyNKufM590A&oe=6B52F43A"
+    ]
+  },
+  "lamdong_osm_d92605a8b697c52b": {
+    "poi_id": "lamdong_osm_d92605a8b697c52b",
+    "name": "Đồi chè Cầu Đất",
+    "category": "landmark",
+    "lat": 11.877753,
+    "lon": 108.560337,
+    "urls": [
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQMid6Dnhy6L8JYG_k92_YDursIMHUrc_eP21gx3BLKEjugEOwMJlPc9-FB0DBFsXPZ-3nDqtJBats23dTJ0kBK2Zj-l9miWQV8svMUtaK4gmel7dLJWUVAZUCmyHB1MA7D71-WGt5BuP74rz_bcZHNBKMgL585xV9hLYASJmEG6Hto?_nc_oc=AdrS1wFjfrZeyMdezeD_YAOyyZjLje0vVn3wlxfMg_rY3thszE6FwIRL5uXibCB3DNw8aQoWKRPGVo7mwre5zP0P&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=5A4QFwPPuOoBGT9LPqh4kg&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U1lBTlBQ5-mrvYS0iBY4FQaQj5NwWCxUi5jmpNh2C0Jh_76LNh4IKBVl2a-zA3uJ85qn_vYMDJKlIvnaBEatM-5ec8p0XtbvHuM&oh=00_AQVRcqZUbnd5wWF1y1loq6tVo1EQUekroHilUb1ofSLtqg&oe=6B52E152",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQOcmyY_QIDDvCvGOREsns8EWPFfuQyPiqRwBWaKdMxUWvvble8fFcSQwfQDSdTDJHgbx5gE5pfkbKYPjEPRWYIf7m3xxHJ16V71FySaip6Zs3jai2cypDIl6daOauTRldmPd5lSmW3_0UwFWgLJyDnRVFmU1psD-S2ICGhkW0Bzn9I?_nc_oc=Ado84AVlR17GF2R7VtFMRlj0BvonEvnKjVvxSpXUAfU-6o3TGO0ktFGeuowhBGiRWIybwulzKS8TU4M--7dDezEH&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=5A4QFwPPuOoBGT9LPqh4kg&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U2xJGb2lJJhW1iMZgqxth30SpPrX1aqO6pG_UbnjMGU9M2FaBbJbRxO05bgUe-vCnS-r5lhin5acmmOXKWssXknj0aofpTT-aQs&oh=00_AQXA5wlnDsc81Acx0u70Te-P64_yuu_v8I8jOvrqvBmavQ&oe=6B52CE23",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQNLBb8MJTmzUXiiKMaS_UVICnvD7ho97UAyeL2yrfUJ1MiM_ZiaZ4AgP6ghf2yz6Bi4HorVy7gHnO8ZXAxvcdI0evilApG8bvJXgWtibm1zeT_KCzsFxTjpy6tyDQbZFXzUKgA_-wh_DO2pn4FTgdOiFvYF1R08G9ByUPVjb-19UcU?_nc_oc=Adpcgi9egzYwLKFmu9xMVRR_mrIG5ZYqc6loXHJqy3eLmZU0vQ7ZbDcu8plLr0Iai76dQ3izeg2nCSPB8IUCEQdm&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=5A4QFwPPuOoBGT9LPqh4kg&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U_Qir7oiAqSh4kEvoRWkzfbSRRqLzR39oc_jseXj_xT3wPRaC7T5XQdIyK2xeeuDcfh3A8ezQ8fjc4_ulMh8sKdo6jvNlA8RArw&oh=00_AQUjXRVhbjYmyRrHQ-NqU9JnISXByr31KWwMV1sd_ZfArg&oe=6B52C398",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQMjrJx_qLpmrCzbov3nWqDeV6F44jnJT-pARn3RMGhqTxI-4rLxnrVN3rgdx7GLcil7TDp42luT6_DBr2Kpq7novMa1OipvrTl5Z7ALFaS9lZM-CBNJ5NNKwjBKCIBKwDw4sNzcLgmZgUHF3fbVJKSIAkh4hrYfQLDEqj_A7rWrgw?_nc_oc=AdqYM3SkCcqGmExs3Qh631L6V4RUF4-v0CaYqkjIt0HmnxNmQw0SyCw56-dJTeYyPRzc_Hx1sBGFyo9Lyzl9YvFz&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=5A4QFwPPuOoBGT9LPqh4kg&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U_y5yQP40Wqv9sOYZvoIZILAdYWeFUkDbWc3PDY0ezDQVzYZt5yCe0J_TwNxZzrA29aG6FaGUAJ5pF1CMzzJWEx0GuGZH1S9tF0&oh=00_AQV34IDqBd-Ab89EZUDXGlQWRlYpq9OcoFzpPBPrdm5iyA&oe=6B52CA38"
+    ]
+  },
+  "lamdong_osm_115b0f4d9e9b1eb4": {
+    "poi_id": "lamdong_osm_115b0f4d9e9b1eb4",
+    "name": "Vườn hoa thành phố Đà Lạt",
+    "category": "park",
+    "lat": 11.950281,
+    "lon": 108.449945,
+    "urls": [
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQNKeJNHnnMg9tQBSInMVHMMtmhkyzuKIYf4hhQcTb4tCFpisMicHoTZbMwhXgIX5Aasbfwv7kxLIDRvv7WxNJe1KqHHr4PY__CZqF6bGfn06lHpGAAsERZRnQQ7IE9sD7o_q1KpkmxNq9Z3i-yUReCdS7YVmOjomvRJHgCSsG80FAYk?_nc_oc=Adou5Daz4UND7WCPH-k26EbVWBMoFbIOuizQwJ15MjnpoDh70j3NDEEoBFNelvNE0AQ0lFI8owhexEos7CHGR0pJ&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=DC2ADfMwT2pd8FQr78SsZQ&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U59P8BiYVvhthqTlzeclyS8XE272tFHOqIALmnL9sfAULvVYMUwAX8GkucD8JhGXChC8mqy3DI2iz8CUNGLbzU_tOSDntXe72dM&oh=00_AQU7V04XDdPZPnM1EoF_ArCI4hL3IICEAcRDJiCZord3fw&oe=6B52D73A",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQOBTYGfw44MxuycJlaeWG7xk_ylq20ckE_K_NNzLpWcdT4iA5P7RI9Ac0_CgJg7KA4-9j3oFqvrw8FsjN9BtrCa-I_0rP_ja7-egCH40TUClhKwwb_ww1fdCMXgzhQqAz8hu8DtD1Pr0cAcbl9NOTueeR_sTYW9-Jco1QEVzZznow?_nc_oc=AdovNeiHJemBDUjQTyBY2KiPf1eW7dEPnX_pkhOGHYFfrX5s2140lrkvVHl7Xn-uJv_1B_s4WhKVhK9zlNEhr46w&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=DC2ADfMwT2pd8FQr78SsZQ&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U8GOXflW2DCFcgA6BHwgzHuEovCwiG0KANohqiJBFK0oORVLZOCMleSU19-t6xnAW9hTtSFAWc9wrXunzURZp-bQwuAXZS22v6o&oh=00_AQWQNPdgad5Slc4PY90TmtWTX0mEa1MtWfygIL1ZoYhykQ&oe=6B52C89D",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQN8g4Ao_ohJ7dv69CoNeCKq8s03aK6plkRP9CIdHK8ogDB_gllA6xhA5sRNQmKoPUII_KPGUpZ5sghlV8upxcEDq45qENAwJ94qEXlWA4uv11DNeuvoHd_u0KaeuZxOc5RoTY1OWuAsJT-sa0aLJZKmRxY8y_uk5Elrx6ehFjJNkTs?_nc_oc=Adp4ksqFi5J1pcWvs91fzyS2RnD1pRw-AF7ODxFsqyZrsfbKJ4MV8CCjJ1iKiOx2QOPPA9yFK-7x6Ovl10sg86wE&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=DC2ADfMwT2pd8FQr78SsZQ&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U1BMSQzh835Gv700-hPj8MDK-1xba8HqOed5Qz3rLckx2c8jUvsInpfPnQ_qHW398xEnMgIwVwHUMkz8GaI8RgMfDrBrZQro8IM&oh=00_AQVuIPiFjquuvvAXmhbqOrt8tR6P8kUOXHuNo1wcuRwMqQ&oe=6B52C9A9",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQOOfpcsX5Tc2PBusWDeKRLaMpjkTJXVen6pD7JUl6DG9T6Sy0eDlmoETPLb7_li876YujvpvR1xDZPB1GDWH1KIfgaN6t7ccsM4J4QUIsPudU5_C4btNGUSt2RtvZgpP8252sjLLNurnX_mLepOko32fkw6Iwv_pOkP7ORfURrPrQ?_nc_oc=AdqrkqvYA54yBxzFOgDjA4OtYU_I5PjMAMKn6XN3_mqSjAQXZvBqIrD31CafB18rvkyma31xzD4L3aASleZhEP-x&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=DC2ADfMwT2pd8FQr78SsZQ&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U_P4zjmjkqeBFOPS2IxPbTN4XrJptygBUQQmWtSuqg99W1WMxLv1Cp4dSbgF5gxtIR-BF5WQRmk2CkBkT-jJkTuClNrZbMAE_Dc&oh=00_AQUAdysg8gigbY1jLzMLSlgxaNnjZaAJNwEr1jcr-sqlbw&oe=6B52E5C8"
+    ]
+  },
+  "lamdong_osm_0620783ffe1a4912": {
+    "poi_id": "lamdong_osm_0620783ffe1a4912",
+    "name": "Hồ Than Thở",
+    "category": "viewpoint",
+    "lat": 11.957021,
+    "lon": 108.478325,
+    "urls": [
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQOcsmf30Xhl857xP8Q0DovxpU5WgKg6Zm9csaD9HRxhMb6mbrF6GSRcam1d20m4pb5sOp-h5ceDCfPLsAb2IC6KbuMAij99lqFSdsJCESILlsj3uLXw0F78GDIl3HM8f7kCTW7rZb5knDMSFZxKFnbg04XbWKQKJtUhLJDV1GfgGg?_nc_oc=AdrrK0j4-plBqBNE8ENkgqj5LZRpINoYz_aDtpsSJlN4QJPrmunzHd9n-cMVP-3iTMkz2doHxOp1nxxD7_Xru1sn&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x576_tt6&ccb=19-1&_nc_gid=ExjtW_ysk8qMZOmjorZESQ&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U2FyJCsKiPgc_f1C5c4nBjwLotqk7bDYQEBGE-ujw76bfrPqycUrnRKGysAwwj3W0eLCiQDHqtN5jLxLuBfGHLZv4fIQHLhsgw4&oh=00_AQUvJSEfc1uKStAQ1bjK6Cd7--nxtQ8eYTnEhyxuFUdBeQ&oe=6B52E75A",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQP6U7reMYeYQEBsSy_sxlK88pIx7bZNYEpLN6kVVN1D3QBXPz1JHU_V_-F-n8ehKDPdEYwtWfUEma6UbdjN2JXxh7n8esPa_bKGwEIYC8uZ25_WshLLG9rWCULkdbD3VzbatDtfIaHJeTGa54hndZx3dM8nfQTP1xBU_X_7KQ9m7g?_nc_oc=Adrg2QBJrb9c_9SonQEdRCEWNNTU1pbwl5Kiio1tH7JxMWOLnARhT7ERo4ADFcm-PB-DfXmgmpKSbLfkLI3UlE8P&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x576_tt6&ccb=19-1&_nc_gid=ExjtW_ysk8qMZOmjorZESQ&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U6E3M-aKBOcqCen6YBCtUEjhVjSEEjphrsgxDcLKsv66W7pHUd2m05tNS8UlVWqm1Gvh6j0is_eVV2lKoxhiI__kLaO_RBhC-EA&oh=00_AQU3N_9iT3K-JpQQTwXGQoXr7ZTonGhrRNfqSHUZ9EV1-w&oe=6B52CB88",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQOnMad_jKLD3hUYLItCNAvrJRPTJgOuu-0AxrkKpSjPzPJjK5zdR6_Tw2KpCz3WZ22fxTFq9RqxXfyyjt0_7G-eeJvpDRdQ-cYC23LHj4_sPkaQnjtimRNDp1TeiUd2dXiWfbT-nGmeEjCIA6l09Iju9wLzzR2nkSZTKARmM5BhpCU?_nc_oc=Adqti0KkzdjSP5qc_knEc0hmJayov2oMFQ6aQEfV0ga36Ewc3pxQIMFRrYgGyaSc7ixES5at6Ectx9qjJTKOEn72&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x576_tt6&ccb=19-1&_nc_gid=ExjtW_ysk8qMZOmjorZESQ&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U_7XWBv5-ExhN_-_I3hvi_amsAsIUws2dtty3B91WM6D_jJWStVW6MuKYag7lrs5gz-tSUGcvLkLvOEPvhnxokYEnPayGvVyh8w&oh=00_AQVHIbUaqKcSOsGSl2IY-reUx2pVf21WoClmAcrTfa5New&oe=6B52C74F",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQOzev6QXEqsKk1wuQWeqPtpEk-yawsgZ4vlcrPUBpCcjLKf6Xgv5Qi_14Ni5w94qtkyu1PAfwymqTTR5aweFwEjdlPLTF8VUqJUrA6-fOg7zc8-ivBbZUP26M228LCE3sWRzAigufIEIL6XWF339Guo-ouAGHWBGp2wsy9JrGzqIg?_nc_oc=Adr3ug2MhOV86oGeKkRXU2FP92DijF7w8Ckf4LBk9XAvIbV_3b6P1iK-Qd43btZjCk3hPsxROStwKA3gQhZIpX0B&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x576_tt6&ccb=19-1&_nc_gid=ExjtW_ysk8qMZOmjorZESQ&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U1BEcbX6BvZA4GhfAevr0bBAtwL176s-xzbaDKSQo08lLoi5EPPus8bgB9YkUWZDK7db9joa9S19Hi8Vq9wQp9xs8C1Z5iBi1G0&oh=00_AQW3OftX-A3PbyjjvR3ts40K4dQK6E532P17Z7BCyQLY9g&oe=6B52CB8C"
+    ]
+  },
+  "lamdong_osm_777cdd2af2c7fbe3": {
+    "poi_id": "lamdong_osm_777cdd2af2c7fbe3",
+    "name": "Đường hầm điêu khắc",
+    "category": "landmark",
+    "lat": 11.882871,
+    "lon": 108.411222,
+    "urls": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Vietnam_-_panoramio_%2881%29.jpg/1280px-Vietnam_-_panoramio_%2881%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "lamdong_osm_837c831392787076": {
+    "poi_id": "lamdong_osm_837c831392787076",
+    "name": "Hồ Suối Vàng",
+    "category": "viewpoint",
+    "lat": 11.999708,
+    "lon": 108.370415,
+    "urls": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Lang_Biang_mountain_in_Da_Lat_Vietnam_-_panoramio.jpg/1280px-Lang_Biang_mountain_in_Da_Lat_Vietnam_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Lang_Biang_mountain_in_Da_Lat_Vietnam_-_panoramio_%281%29.jpg/1280px-Lang_Biang_mountain_in_Da_Lat_Vietnam_-_panoramio_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Lang_Biang_mountain_in_Da_Lat_Vietnam_-_panoramio_%282%29.jpg/1280px-Lang_Biang_mountain_in_Da_Lat_Vietnam_-_panoramio_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Scenery_from_Liang_Biang_Mountain%2C_Da_Lat_-_panoramio.jpg/1280px-Scenery_from_Liang_Biang_Mountain%2C_Da_Lat_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/1/12/Su%E1%BB%91i_v%C3%A0ng_%C4%90%C3%A0_L%E1%BA%A1t_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    ]
+  },
+  "lamdong_osm_08fff07157401c04": {
+    "poi_id": "lamdong_osm_08fff07157401c04",
+    "name": "Ga Trại Mát",
+    "category": "landmark",
+    "lat": 11.946268,
+    "lon": 108.501005,
+    "urls": [
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQNsbSimc1ZSlxGsyUUG5c1m9LI_bWJdeuCQrBcKqBmwNXCmABWhpgMHbxLJu52bRL6-QDdzI8cmievYvPcmtpkFMU_ELCpHHBq7AwZPUcjJ2YTNJtES3Vt6pxMTXPzrExMypjLzM_LkeqR6fhXUn1ClWfVJzFpGxQN_K_RBZurwvw?_nc_oc=AdoTLemS5JmbbUBU25nqGuvm6t-75WTV5o3gubtwAkKoOYUAmMszmKmLF3QdHjbF1UpsPZ0xsh9c4fur5tvh3dNy&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=S8nA91RD8IjjNGXCkRHEZg&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U-2vU-uU4CGHfd_EK6SQ2pqgMPUETsjeE1VvNMpaYoavvSLYz5qNlkWnkUOncNJeR8b3EY8TgCgtl-5Xs0D4LOuRoN9F5zgsQns&oh=00_AQUxbtyWg3zyo62P3BlQGnfhwtVQMlB9189mCSfbnOfl1g&oe=6B52F5AB",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQM5y43G16vzwR06572A7HGHH-0k0qklnWJSAV_8qBtE_JbXrPaf2301yD9qaAIEsSd33-vBAPXvUE_11PIvI19IF60CedS_c_wj0GZUYi9JWhkay9G1_c4dkK39dyjnPF86GnXOfDcu1u-Io2EclwHzDlRXXHLlrr9TXTCS5T-sp78?_nc_oc=AdoAI3ngmTC1GflhL7MROkKKIrkSUhHFvyVrrThb6xI1nf7YbU-kdZ6UtAYj5LUKGbM28WrRBSq5XapomcNz6xG-&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=S8nA91RD8IjjNGXCkRHEZg&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U3SBYb7HbZdlN_t1DwhVsojhEUt8Ye9Jm2pU2YajGjFA8IZoPBj7OJY5yfAQtHMXjKXsfEu8IojfPUnt5vx5NfrSBXlln-HXAFU&oh=00_AQXXnKagDcrGEM4Pr1kQbB2b5R_fboIU8epcSRDuY38WpQ&oe=6B52DFFB",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQMruuxakfZ64RWg-PgIpIl9Xt40NgTaDa4UQtVq0bRxlS1Wuz3p5mPz6furNJ64gw-ynRwK0dMol8dWmKie81Y-Y-Ci03XJwuCBX2_lNmhZDrWcVF85Jz19BbWCLryyqZURDDzBhWO-bHkG6SagcWvytmHvcxzUSeex4yieEaCTqUI?_nc_oc=AdrJj3bLWBm33J0GsqkZLdZJs-b44vH53hZDbKVNvMTyJtiTJGrdnXB5W_F2QLR9GcKU6BSk_2MnewVWcl78-jwp&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=S8nA91RD8IjjNGXCkRHEZg&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U5msHCDNFwYYcAcd5emfDXYqNosPTVqkJROSzo6FAvldbSAFx4Eg3OmbqREn7HVcOeDGm3yzrathLDT55WuEV8R0n-sIrZivkyc&oh=00_AQU4TT72s8Nzpi-x8PFhtBNGPGaN96HcTB2HQ8dGpE0w4A&oe=6B52EFEC",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQPNleiQngXbju625XJ__8uD-1U_517NHw6F3PALGfNxqDoAP1DsvOjFh_5zKEkLbICf5OE_ehT1BqwWuHtZpnJJT2Jjsv7b8e8-7z3V7FKF-0D1-Rsa8iCpXvjDkxDQF7R9zAPKjoS7Hg22QCRZ0RZ1Ff9f7P8mFbLy3tfJIPSvXW4?_nc_oc=AdqyZicZSX7VCq-RFh-sIlpmSBGOgwzOM0PpGu61u3xftxSH4iWfz4k2ECSuTt5iSNXUZ47Ls1wjtLEXAXKSwvJ-&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=S8nA91RD8IjjNGXCkRHEZg&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U1nG7xS5Jcc3eJtRpIIFdVCC5QDRLIKw5E6qHHzNaGsLQlgucgr-Mhssy3gZc7m8rNwdhJQdgjsodsidqDaHISfNHWgt7MWQBhM&oh=00_AQWb99DPguGtaQTLXTb7UY0NtgAhg3LwR843hsIOhK8dYA&oe=6B52D298"
+    ]
+  },
+  "lamdong_osm_0da31cc87895c5d8": {
+    "poi_id": "lamdong_osm_0da31cc87895c5d8",
+    "name": "Đường Hầm Hỏa Xa Đà Lạt",
+    "category": "landmark",
+    "lat": 11.900491,
+    "lon": 108.531767,
+    "urls": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/DA_LAT_PLATEAU_RAILWAYS_JOUNEY_FROM_DA_LAT_TO_TRAIMAT_TRAIN_JOURNEY_VIETNAM_JAN_2012_%287053718823%29.jpg/1280px-DA_LAT_PLATEAU_RAILWAYS_JOUNEY_FROM_DA_LAT_TO_TRAIMAT_TRAIN_JOURNEY_VIETNAM_JAN_2012_%287053718823%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/DA_LAT_PLATEAU_RAILWAYS_JOURNEY_FROM_DA_LAT_TO_TRAIMAT_RAIL_JOURNEY_VIETNAM_JAN_2012_%287053706579%29.jpg/1280px-DA_LAT_PLATEAU_RAILWAYS_JOURNEY_FROM_DA_LAT_TO_TRAIMAT_RAIL_JOURNEY_VIETNAM_JAN_2012_%287053706579%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/DA_LAT_PLATEAU_RAILWAYS_TRAIN_FROM_TRAIMAT_TO_DA_LAT_VIETNAM_JAN_2012_%287048502613%29.jpg/1280px-DA_LAT_PLATEAU_RAILWAYS_TRAIN_FROM_TRAIMAT_TO_DA_LAT_VIETNAM_JAN_2012_%287048502613%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Da_Lat-Trai_Mat_Railway_-_Tran_Quy_Cap_Street_1.JPG/1280px-Da_Lat-Trai_Mat_Railway_-_Tran_Quy_Cap_Street_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Da_Lat-Trai_Mat_Railway_-_Tran_Quy_Cap_Street_2.JPG/1280px-Da_Lat-Trai_Mat_Railway_-_Tran_Quy_Cap_Street_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Da_Lat-Trai_Mat_Railway_-_Tran_Quy_Cap_Street_3.JPG/1280px-Da_Lat-Trai_Mat_Railway_-_Tran_Quy_Cap_Street_3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Da_Lat_Locomotive.JPG/1280px-Da_Lat_Locomotive.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/DalatTraimatRailline1.jpg/1280px-DalatTraimatRailline1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "lamdong_osm_1760caac8e2f5c28": {
+    "poi_id": "lamdong_osm_1760caac8e2f5c28",
+    "name": "Vườn hoa Trần Hưng Đạo",
+    "category": "park",
+    "lat": 11.936714,
+    "lon": 108.443835,
+    "urls": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Tran_Hung_Dao%2C_Da_Lat.JPG/1280px-Tran_Hung_Dao%2C_Da_Lat.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Tran_Hung_Dao_Street%2C_Da_Lat_01.jpg/1280px-Tran_Hung_Dao_Street%2C_Da_Lat_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Tran_Hung_Dao_Street%2C_Da_Lat_02.jpg/1280px-Tran_Hung_Dao_Street%2C_Da_Lat_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Tran_Hung_Dao_Street%2C_Da_Lat_03.jpg/1280px-Tran_Hung_Dao_Street%2C_Da_Lat_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Villa%2C_Tran_Hung_Dao_street%2C_Da_Lat_02.JPG/1280px-Villa%2C_Tran_Hung_Dao_street%2C_Da_Lat_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Villa%2C_Tran_Hung_Dao_street%2C_Da_Lat_04.JPG/1280px-Villa%2C_Tran_Hung_Dao_street%2C_Da_Lat_04.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Villa%2C_Tran_Hung_Dao_street%2C_Da_Lat_05.jpg/1280px-Villa%2C_Tran_Hung_Dao_street%2C_Da_Lat_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Villa%2C_Tran_Hung_Dao_street%2C_Da_Lat_09.jpg/1280px-Villa%2C_Tran_Hung_Dao_street%2C_Da_Lat_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "lamdong_osm_180d39445ddb36aa": {
+    "poi_id": "lamdong_osm_180d39445ddb36aa",
+    "name": "Hồ Đa Thiện",
+    "category": "viewpoint",
+    "lat": 11.984175,
+    "lon": 108.451525,
+    "urls": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/R%E1%BB%ABng_l%C3%A1_phong_%C4%90%C3%A0_L%E1%BA%A1t%2C_Vi%E1%BB%87t_Nam.jpg/1280px-R%E1%BB%ABng_l%C3%A1_phong_%C4%90%C3%A0_L%E1%BA%A1t%2C_Vi%E1%BB%87t_Nam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/ThienVienTrucLamDaLat_view_to_the_lake.JPG/1280px-ThienVienTrucLamDaLat_view_to_the_lake.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "lamdong_osm_9c0c30c91d8b9824": {
+    "poi_id": "lamdong_osm_9c0c30c91d8b9824",
+    "name": "Chùa Linh Sơn",
+    "category": "religious",
+    "lat": 11.950259,
+    "lon": 108.437023,
+    "urls": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Ch%C3%B9a_Linh_S%C6%A1n_2.jpg/1280px-Ch%C3%B9a_Linh_S%C6%A1n_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Linh_Son_Pagoda_01.JPG/1280px-Linh_Son_Pagoda_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Linh_Son_Pagoda_02.JPG/1280px-Linh_Son_Pagoda_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Linh_Son_Pagoda_03.JPG/1280px-Linh_Son_Pagoda_03.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Linh_Son_Pagoda_04.JPG/1280px-Linh_Son_Pagoda_04.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Linh_Son_Pagoda_05.JPG/1280px-Linh_Son_Pagoda_05.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Linh_Son_Pagoda_07.JPG/1280px-Linh_Son_Pagoda_07.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Linh_Son_Pagoda_08.JPG/1280px-Linh_Son_Pagoda_08.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "lamdong_osm_50144c79335b724a": {
+    "poi_id": "lamdong_osm_50144c79335b724a",
+    "name": "Bảo Tàng Lâm Đồng",
+    "category": "museum",
+    "lat": 11.940576,
+    "lon": 108.459904,
+    "urls": [
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQPh6zA46VmjtsarG4d2yli_kPB_gHNIAx1gMoPyqk1zEK6fImxv5gga21ZXhUA0bMqmJM1kvNIkcdnObdVGd-jTj8GwbjMvq4vkc5shg4ZoZnnJ0FC6u555DBWaL3nfBVaLSj7FObhm1YS9V0D7fbTRhsxYybYsXyZZXpD3Hhanmw?_nc_oc=AdoF46xOKpl7O78eniuWo8bcjPHAiKuAGkp5SkQM6aOYlzHFX4H6JT4NYaWCMBimeSSqJtwAexwyVHQc_HOqiQQB&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=Nau6t-7y3VyK3AapErnpcA&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U0gnkQLMId8Co6xF5VLomxMWtokAIz7j54OmHoJZ5EgSdijHeMVXd5q6EnfmjmNO9voAEmbgniZ2ElG-kKr83ohBX5j5TkszKGo&oh=00_AQWo989_KsyijCV8LplwBSBa08qjuHvZdfQCn_Q3HIIWnw&oe=6B52E1FE",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQOdfxPofCyIHCfo1fQjmbWH09gJv8_M1zGuOhSf5UHagXgcsDUFyN_6FBfsRQodCBHcVux_SzJjgqA6mLmkT_tnL27nhJ436i-5xFpOqAPdbW5-rhLWd_4ieM8fC2SaZzq1vH7UyW1y4Xyn2dNT1UKNnTu2mSPjQF7H2z1tg_5ctSQ?_nc_oc=AdrXftdHpuxT0ViTjMju02N7OEfvb7ac58YqIPtz7EkW4cAEKTuruV_ByI_RxdsRA8E5ZVsWngzJPw_7VZONiJVe&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=Nau6t-7y3VyK3AapErnpcA&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=UxNGZa3NyzXpHYzEnCBjeE2gjH502nexd3rI8nnqVRbJF5rTf45yQqCbz6AAe8WzXViL6qXIB52QvE5i2yDV0t0ttOYMDdAeeV4&oh=00_AQVw0uUiEbnm7rP591OqhPSjKE8jb44449Oam50GJZqkIA&oe=6B52C44F",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQNwJLzYnpji6QBtaKLIh6E-m8_I5MKYQTguLOrob4CFhiFuoMfF0DTxt71oqCrOi-o0QuQhzFl2qdotlGA7FtJwo-4znBJDnz-TrcEWgRVWXbUrAoeLiBi1-ht96r1bOLx0MePxfEdbLwsWmckcSXvv3vn0pm8Y8j6nYUj3wybTGQ4?_nc_oc=AdrmsdEis_AfcqAVpKs-Qr5f-v91FYC5G7Uc0jKJTom5T9Bt_3WMCy5bBE6JLvVO1TSDPecfn3I_w-WniN38z3v3&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=Nau6t-7y3VyK3AapErnpcA&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U8nUiMVWyaB_6B-fNekXz5kSIVxt4W7o3oynWaW_xDu9Kp8BZxiAVHCNz7rgctgW5Mvf2HWU2My1rJW4VfwBp1TN8zq_F1DCDLU&oh=00_AQWVRkuV-Scq6s4Cdbb9kOJBsQoPq3giSGT7N50rPjCXww&oe=6B52DC0B",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQNzTz4SOpqL00TjR4XCjf3ZHkAfYgyOE8RlY8oSxphKdtJ-u7qWlPRZAwQy2OWWf3p80gsvWpsBjHPZRwh7o-WGR2TxWOoUPwh9rcXn6igePSWz7S-bPnDkzyoFlfYxf4pjv3Y5V65WZb9ZT0lEcDGjNzBX9KEHFBax00CZ0s_KQQg?_nc_oc=AdogWBopGH0XkewkS7jVg1gl4FCqytMqAPcjBzWTfKD2qnhFMgm4rtUr67tER6yBxDiTMbf78d61HZ2LpMHjzjYH&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=Nau6t-7y3VyK3AapErnpcA&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=UxMvi7VE8aMZT0Tu970RtOjqZCbfRKyfRyJ7w9km219lD7BA8MukA6Pyvmv1SpmdL-EL6DqgeZdyspCzeJEXV8sGqPSEbWWOEyk&oh=00_AQVydN0oWOFNs25-I0npgWA5iI3U8UJUPVYFVU_Cpt4dYQ&oe=6B52E75B"
+    ]
+  },
+  "lamdong_osm_465bbdbfdb775171": {
+    "poi_id": "lamdong_osm_465bbdbfdb775171",
+    "name": "Đèo Mimosa",
+    "category": "viewpoint",
+    "lat": 11.88982,
+    "lon": 108.466299,
+    "urls": [
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQMiJ-tU9bqVlBCK4lH_8LZyCaEIGAQPMu-uIUdposUc9amJr-LhH_JF8e9R6nplFVglpTp1cuyOvUbGdVffqRaMQTngv6RQWnzNPxK5WjvcaqkPHROLgX9WyiDQc9o4tiMYPXGl71riD1yMoZDOvJRQ5uxxVUu9ApbBeUNkseC9Zg?_nc_oc=AdqTlOxxTES5CSZIFYK3CEXT-a0jZH1si3akHIfzPYb7fXmsBvjZZkpWbfkTlCAdGspYeyI8fAib-XRQ5TdC6hL_&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=Q7Q6t0skFlFbC3fHrF9oRg&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U2GCEPvoqjw711NgtOgcoKZlsEPUhKxiAhpzaIxOFuIYLJllYOTqiIOx7VZCzt6hzO5tlnCagmnOGvbt94NbLgVt0QlrMp7F34g&oh=00_AQWn7jTJK9lZSl4ZghJSYHWPdjDqCSL-kO0ssLpeK_Wq4A&oe=6B52DA77",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQNhOYZPUOZ_yX40weB3zK3Xdc0LVNMJfvMjQUAXQHaJAHZnBb_RU3IxWxR6YJYN02hoMOb6E3IZKWe1GI1RN3UiM52bUadNPOwEgOrpBalTe28Lee1OVR1r18twB3EyH4qSgW1TX2tGDFMZeK0Cyz1QshUsnRWsePUgeNARXS46RPw?_nc_oc=AdrcCXqcioFE8N657O6YtcEdlh0bgtvdsGG5XNOkLL5HHx5EREiZdG8T6d34rLbbyS9AnLqVQRuKLFdF_lMkVqfp&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=Q7Q6t0skFlFbC3fHrF9oRg&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U2jFN5G-PSSpCDaRIKUxXUh36wKSFCXcwB-tLu-3OMfukN60vRbFOfMa7aQMsNbkHiK8qivlGl_v7qMeU4z3nOT29xew53TRZhw&oh=00_AQWzHv7Uejh3NxayCRHo97SdArpllOx0NN3FYTPX2t9yEQ&oe=6B52D351",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQNxwwofmCQqUYBt9ko-d_QaXTyyO4wRLOwoZ20ec-qaOpf4V5ncFNGRMFh_vCI7ilgE90t35zQ4vDJUNX9G6KU6CiyT-UErzSXuvvqI3sbq46fiVpNl34YzRBhD0O6rZWkV40idbmWCKBW8gahXuPfSbsGqQe1rd7RQa83Kmw0bff8?_nc_oc=AdrWTFdllQbzFyZltRxzPiPQIeKUE6wXoqgSoYSZTEQz9N8yMODxwmH2HIpOlO9WbKgp8xUSORwoMogHrzpC-m2p&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=Q7Q6t0skFlFbC3fHrF9oRg&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U7qm2-pC6TrQBoyi5TiQhOganhLydO7T9DpN21xfgkX7r9QeHnkV8VVzoZ9pTuQxNy0JzKzl7mgsMS16cStLLI7jE6kSzVpcZyo&oh=00_AQUyhdMSEE5Bm5hgu4TO7xkBzJcXCgsUB_lIbtitICaOFg&oe=6B52EF1D",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQMZYlS47A79FMmPCUukxyw207K5WeGJF4z0VorodLRCpwPstLfIabsIwBIEnncNOu74Je2-53ZFnzOwlJWRXfzxTDrIJuyg3NHc9nTInjKfd-ytMso4nMv1mSn7VtKOb2DroDfMjYkWbB0cKnkknZvG0ZUd-CUa7F5AUIjWi1nOaA?_nc_oc=AdpTgdwLEBmKDJwvVgVBITo6RAV-B4-WjUdKlSlqS3-zsigXTeIJEokwypd1eQce4bmVyBB2eFDbPBBErDfMHq2K&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=Q7Q6t0skFlFbC3fHrF9oRg&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U0S1CjPc47dloTCht_njZuPoRyLJ_E1t-0IgOMa33a308dIHkBgMi5FY5waKRIdAQkTS9haEopYCjhu-S5NXIFmQCwOlKe9eNf8&oh=00_AQUmkzAZM6_IX6GKyQon8R0Luc5HptzZZ12beUfm0yrOBA&oe=6B52E9DA"
+    ]
+  },
+  "lamdong_osm_2450b45eeda452ed": {
+    "poi_id": "lamdong_osm_2450b45eeda452ed",
+    "name": "Đồi Tỉnh Trưởng",
+    "category": "park",
+    "lat": 11.946005,
+    "lon": 108.437748,
+    "urls": [
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQMswkysqqRMItUX5xwW8YqNeLneNMf4jmge3ojjorUOUPSDBazhZvT2XD0juj6ObMW49Sn_gRsErXySuVYvYD0WZ1yTcjhekF2zDQpWoCkt8kB3jNKldqk-_Dv_suCI3W84oGgAh-VUnYHZ5B294TvCst9QAE1tpoLikQoxMrYVDe0?_nc_oc=AdoUXajqLJx1u9KvY6JdVMAULgvOE3XoQ9cXJlDsrLKtKtuPTDZAAYD_viK9UjGRHnejS9a3hh2EYeITOzJh_swg&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=ThCaBV5SQ9HfjASa9JI34w&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U3QC97GE-UBXTQaLcStbmnVynDhHF-MJoZ5ZEp5eQL562IxAY43RP-CvSJGnZAN_kgNIxGeRwUz-Wjh4_kBVDriv-DnO-_Spp_I&oh=00_AQWEmRR1Z9obGpsW1HCapRGRvNRho1gN-Isu3USbA51drw&oe=6B52F1DF",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQPjj03iWXpRKAFos74uSo0V1fARwyBG3CbLRm5OKKGmzukWjUN13nfcoTsrbRdEmKdQlrZUFVXV95FyIt7cMk7lIzuk7UArNqunQMZcbNkRBD0_0qAL2ZXlLrUq7BW8EtJl4fh0oRkMoQgAr0VbFgfsjh5C5RSQEsNVXNFR0T7GUQ?_nc_oc=Adp_oXPBDzOC46-f2bCKr7v9WNa7EGIAq1qzHsegSGtNC6RM_pkdLvnAOlftx4Me2vqh8KDajOC3dnf8fLimsZUs&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=ThCaBV5SQ9HfjASa9JI34w&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U6L7YEibyVHeRS8nscbHziKtVQL00IGD1pjBd1PICOMS9-Trm4dJui25kTKix8vOs5To__LSclC9A-RPg6ZEGEeMVcAIy6xSi0o&oh=00_AQU-t4FrkqMhBmAFmUxl6RKLCa3ehDjPaL_csFmsLeNBvg&oe=6B52CA7A",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQNZV0VW92KUF39o3tTaaKA8A5MYVQQOF8e_LYnUazTl2EuzbSLmjLUhjCKVEdyj-Tz22Sy1PvY1GwCj7kwqPEZeqe-_m1k5lpujVauwKghX9m0Siso0HMok8qNJSxPYBQSm6QT4T3NZfcI68sBPY0kezdFk3gyLncxeMfz6-435tQ?_nc_oc=Adrb9Ew3quOdnbIkiPr-DyuUBU8WhrqLsaAh5uvmZiOUXYnl8whFYHngH5CYEwT_1CzZx4MOd4osZ0ztzn_o8NIq&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=ThCaBV5SQ9HfjASa9JI34w&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U0NFKDYRr5H6hK1e9qbOcXPEVqHZL0fYgSXp6HNylKF8wBIiDQKw_2zZgm0mbrfOhgNmyoqzo6kltnPz1_yg9xydOEULdKgHPFA&oh=00_AQWElkxqkv8YWwYwTL1AikKaydNdB9PQcAa2CXtBs8lcUQ&oe=6B52D4AD",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQM2ZC8ielYRIMp55_VFnbTHeFqMeYRZyWaWGQuch6ltQAaLTiukWmh9KThduNYBSPreKPWdaluWTlXWblELiVJTq4zlLuLzuSZUvKrnVr1u3ihWB778FMK6FgQs2698dQ1kKN3iNf5zwQNxBSAZrZMPOpkk6jQHir2oppvOpX-AG2s?_nc_oc=AdpWeYc_3tM0RvVgoG1VnycLv0n59wMJ3Fx-QqR1lZF_g1f_3Ofb-zltzJ6rMTOarqp5IPugdXZp0JN3xZkpHJsC&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=ThCaBV5SQ9HfjASa9JI34w&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U5QhAO2tT6TxyS0XnxFOLz_7OWyYO_GCMHIhkrhNKzwhJ1l2WfYTUU0mJWiAoI5XX3KX4YUycOfui8GO2cxFaILPbkKqSVDt9YA&oh=00_AQWWeDg_0IaQ7rBFyq25qArCcyQl3Heth694QBerXvGZBQ&oe=6B52D529"
+    ]
+  },
+  "lamdong_osm_2bd0986d9f8409cc": {
+    "poi_id": "lamdong_osm_2bd0986d9f8409cc",
+    "name": "Hồ Dambri",
+    "category": "viewpoint",
+    "lat": 11.639591,
+    "lon": 107.743213,
+    "urls": [
+      "https://upload.wikimedia.org/wikipedia/commons/6/61/Dam_Bri_waterfall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Damb_Ri_Fall_%28196475387%29.jpeg/1280px-Damb_Ri_Fall_%28196475387%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Dambri_Waterfall_1.jpg/1280px-Dambri_Waterfall_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Erythrus_vietnamicus_%2852737444255%29.jpg/1280px-Erythrus_vietnamicus_%2852737444255%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Thac_DamBri.jpg/1280px-Thac_DamBri.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "lamdong_osm_5dd8a4de798ff7ca": {
+    "poi_id": "lamdong_osm_5dd8a4de798ff7ca",
+    "name": "Linh Quy Pháp Ấn",
+    "category": "religious",
+    "lat": 11.434973,
+    "lon": 107.815925,
+    "urls": [
+      "https://upload.wikimedia.org/wikipedia/commons/0/03/B%E1%BA%A3n_t%C3%BAc_tr%C3%ACnh_c%E1%BB%A7a_Nha_H%E1%BB%99_th%C3%A0nh_kh%C3%A1m_nghi%E1%BB%87m_t%E1%BB%AD_thi_b%E1%BB%8B_gi%E1%BA%BFt_ch%E1%BA%BFt_n%C4%83m_B%E1%BA%A3o_%C4%90%E1%BA%A1i_th%E1%BB%A9_5_%281930%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/e/ec/L%C3%A1_%E1%BA%A5n_%C4%91%E1%BB%81n_Tr%E1%BA%A7n_-_Nam_%C4%90%E1%BB%8Bnh_-_B%C3%A1o_%C4%91i%E1%BB%87n_t%E1%BB%AD_Ph%C3%A1p_lu%E1%BA%ADt_Vi%E1%BB%87t_Nam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Province-3344509.jpg/1280px-Province-3344509.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Province-3344511.jpg/1280px-Province-3344511.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "lamdong_osm_0c82c2755212b840": {
+    "poi_id": "lamdong_osm_0c82c2755212b840",
+    "name": "Chợ Bảo Lộc",
+    "category": "market",
+    "lat": 11.546699,
+    "lon": 107.810534,
+    "urls": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Khu_cho_Lao_B%E1%BA%A3o.JPG/1280px-Khu_cho_Lao_B%E1%BA%A3o.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Sieu_thi_Mukdahan.JPG/1280px-Sieu_thi_Mukdahan.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "lamdong_osm_65db3113a4819536": {
+    "poi_id": "lamdong_osm_65db3113a4819536",
+    "name": "Bia chiến thắng Đèo Bảo Lộc",
+    "category": "landmark",
+    "lat": 11.463325,
+    "lon": 107.730349,
+    "urls": [
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQPpU2JjLqMrFndx5s7z0Sikz1gHdmROYal8rPOF1ULWxTRvZ228YORNvORy7q-vGDe0WUppnnlojtrvDWT1Oc4I8PwD0hyr55_FEyHXzMP2B12BzjPolf-DcHkAlr-gBRRNdxF1MqVgZVwdKrh2Y6gd0o51hmJ9ekBpCYNzC8HVVw?_nc_oc=AdoK4V5vHnbaNSGa56JBjMXV-xiTA_8G_sNBXcrVG3LWZ4S1FlrKFns1Ax002ozEshZZAIppCdfxJclrGR2-mIn6&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=007MGnaEx_wAZUmno3Lo6g&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U7-RLtz6OfnBVJ4OsGE24BvrRy88Jeg46g_lSmV54ak03MlWqriedkul9m9KgMHaAY20JzqCg5JiqK3g91BEP7fy1L9JAIt0DBw&oh=00_AQXXbR-_NQvUYctqPUV0C-JIXzicmQh0UYk2Aq6WN9LMPA&oe=6B52D027",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQNSswUEaoepDQqRSOf6xs1t8No-KTZzO0uVcwNqBQSRkp6tb_7Qc0cnTWzZ-SkmexeEAaeEnHvqxm8OlRGOdcv9SVC3CP0EHZ_lBzfwyp9MuE-oVxjdsqmGCyej0940izpZ6N9v_7n7iUfWS-3D_MWRaaHC_gEv_GLg6R-lWQTx3w?_nc_oc=AdpbSinLL7VX10VfL8WjhiLbKYK0_RqTIMJWkGVwn_d4S56tcPK0l6Zsw7smyNX7QRu29_adPTPPu_ExiWOGpbPr&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=007MGnaEx_wAZUmno3Lo6g&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U7WYw8pjotrYBxQTONyApp4dP0E1aIcFCaWnIVaiNA1Z82lCw8hzMd3nUXPDwwXZJigQrVFfI-1Ybb4XNbtnNeBZ8q3BnSAVJbA&oh=00_AQXTK8nBEgdPhw9480ITNOdscS1_jXKoYM9E4gul76w8Qg&oe=6B52CE4B",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQOUatXjdmvPlzgTuVK5Yjh6KdcR0uDiAqEaYo7ATlhcizcZMF9Y9FpZN7jZETSP1HW1vlC5l8gkkRr1pUbmPBqu1ftGL6DPBuxdzYm_4B3sdft58vfGNNorUI_aVW7m0Pnh5Qh7_xUUhDwhtN-CLLQNX5NVCw5eTXF1nGxDdQc57A?_nc_oc=Adrkd0RVdDGQo34xzCyan0mVRE-nfHfYhQpUDPCavGeWR7Os5Kj3wxLS-VhfJwhKGeAoFaZVaO_Lu7RZcmEwREOG&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=007MGnaEx_wAZUmno3Lo6g&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U_k0zhoqVgwVxQINSi9JRFPdQTsfjo9PKOvALkMms_3fglqh1tLLdVR1qEQH0n5jmiNAZwSItrZCkt-pRaFZobxkSUA5peLJT-k&oh=00_AQXDmLXTGLrn_vwsEU_gM8_5rhAG2dLnbt97GCHcsL6GEA&oe=6B52C3A6",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQNi2iFxudpCLQVhVYjwtOBLONHm5HVpeKwn5rQihFSaQMJPfu2Vc_BlqnzUiM-qrPJfVnKVJIgq0ZoE8U82Gdu68xa9PUew9NEEB_h7CoAyuk7Af7LOZ2hh7V0elkLYNaaJ-EFHOd4JYMRsa7Gr1FcNkeLQbty8aRtwqMh2g22ZxFk?_nc_oc=AdrGYnVnbXLr7WPFmHeJ7tenYZIt6kN-48L2R0dZDkoEOEhYFYSp0TImRtL47fQ8popLk6P989OXeiBtrTrnk5yH&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=007MGnaEx_wAZUmno3Lo6g&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U4p96TjJVHTF_zIcgPLYtDZGaMYyRvrxyh5TNrQsk9EaiqAlZy1H1blb16XmNzeLAJEZAkAAnL8CYqIC6CAi9IXLLUT6TCn6M-8&oh=00_AQVrcsO7P-5Z_iJTt8Cx3LeSGCfI1RS3rCoEUzViJEgFkw&oe=6B52C5C0"
+    ]
+  },
+  "lamdong_osm_1f86512d97883933": {
+    "poi_id": "lamdong_osm_1f86512d97883933",
+    "name": "Cầu Đại Nga",
+    "category": "landmark",
+    "lat": 11.534377,
+    "lon": 107.878001,
+    "urls": [
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQOMH08l-hVgY1S-P3TqsBfGeOBZaAP0uFPAHZswBJi93o6IFjQvJSyc1629Ako49RFg0lt8tB1dVeiAk_NKWwnNMmihE8H2YzOXk2eXs2ODy1GaWXQNE1m9WHEZEHzKaGWfP_cVhAaTiDAKnRVZLu0QmUXWiAvoCdlun_T5gEhZ1Q?_nc_oc=AdrwG-1F9X0uNcKwBgC-Bfo7Y0Kwa3wg8rqqttNgnGL01mJgRejmV4EQrx59EZe3gJGfx3V0-J4fEkRN1Gw-eCP1&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=-dZpW3YDY4UWd4_8Y6-Bfw&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=UyBErB5Xhbkoj_CwlLyzZFTyriSd_BeQdYv5ACpFDlt5AymjT2N3WFlu1ahdDcpI8APiCiY_JK6PxnszCe-X6Fj4hJaSf2nKRc4&oh=00_AQWcR9p3D0RwQxlCDDWafOLuNEn__4g_0C0hYDSPOodG3Q&oe=6B52CCC6",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQNVoeE5_URq8mLC2TiVYxUZQdcs_DqjDYqH-bwtdCgeTaeM3xkjcWtD0QYUOUmM-hJUAvIba6XhfTpkOcgGbeLD_uD-wS_iuuG8lsHCm6rIUx4Tl7UtqNJSyeYaRIm2fNj3UZ3B9tw2ctK2YgShU2PCr2Lm0T7C6KvdP3Amzsi9v5M?_nc_oc=Adrf9RqHSH34cttYpiYhHyJxeXgTl-F1DxLwrhVABtnh7OQYbd5dhECBWSkm43ZsVRTjCJ8JA0Ka2q_YmCZ41DaH&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=-dZpW3YDY4UWd4_8Y6-Bfw&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U_-9noioqy7GwGyPhU-nS_jz8gBbTqcI846Aba9_POZ3l2x6ITVpYeLuDDy9thR2QiWdIKzbGQAIkIR-NQ58FZgnpZ2oVlEY5Sg&oh=00_AQUz4BqnHUtvXDdFuIUU0qK6BmEEPhfV2I0CzWd8Y-su6w&oe=6B52C178",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQPA6s-cpK6DwL7qroeTj3SksxYLdKwAGTrLJg5WYMDJUEnK73Hyso8ECnWbfpuPzovqBiyc7iTMjLFuIp3bI56_HgOXWSPf1668cSIPReyM6sCFWla-eRYmVmCMJiGPYVo0f2DEV5AOmcefeDwK8RBmRpF0SwjZEta9fCHpAQ4Xsw?_nc_oc=AdqYYdskEf5gaDMrAt5l8Xl4shZb6O7VE3fRBBJAnEj7iW2Y3Q8U1tnOQtbtYWmtm89yJVxkb0UKeu5parkFDTUT&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=-dZpW3YDY4UWd4_8Y6-Bfw&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U_lniOc6kXLs4xWAMvskSvF9lOJ1Dpj05P109hsfk_P9e2LG3chr08QXR-elX1IR77-2DK4nbCSsJdy_EJGLNOwX75gkeVCn1Bo&oh=00_AQUZ_0XXXjUj_BHby6DdhlPbgKHPTIlztSqXmX8LOCbBGg&oe=6B52E94A",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQPtKdjs5NDeJP30shoA_3vyYzBQmfW6QmzXcCEd3F1Tc4MYvgGybpARmcbiILb0yun9qbdOtZAq1Oe_KgCuJ7uft9uQaZrqHBC6ITzCcMJ5iPnJhOZcvwvZQbo45LTx9pJbVxbFgLgyaK-Io0IJKpmGoOnkkMyvWLehu97Einnm1IY?_nc_oc=Adr2s0RzM_b_bZ5GBPEuxouoxBwnefKRpZj19STEWA9RbxGl5HXEJdA6E9mJc7zvBativJk1dP5DdG2SZLcSpkHK&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=-dZpW3YDY4UWd4_8Y6-Bfw&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U_B4ENMsT5y-CaT2hTw7xW4JH7de9s8UjMhRtrnmZOcUKGidgxfd9FXbh9ROpSPT9CR5-qsDiWYk84jkG_WB09HgKhQdrPNQQQU&oh=00_AQVxFbuASBvyQOLZFnCNDTRwpsUqPcBdj8myfqnwqd_2PA&oe=6B52E8C2"
+    ]
+  },
+  "lamdong_osm_8cacb665d8e8f8ba": {
+    "poi_id": "lamdong_osm_8cacb665d8e8f8ba",
+    "name": "Thác Voi",
+    "category": "landmark",
+    "lat": 11.823509,
+    "lon": 108.334904,
+    "urls": [
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQMAblUHG3u6SH7YP2_tf12C7FZfEJW3cYOlAoCKnDWRQRSHBnZmvzF109FAxOElXqcSWNfB_Oxcl3Tuw0mFeYAR6ZBE1Vpl5ADsiJ87owHq2cS8N_pONPtmWd8OhKO9nIYpah5fPM9x3d3f573XjipZcB4pWQBD_tKBbgrhznsWnkk?_nc_oc=AdrnYPGQZ_t5qNrDeRyRnWRDcgFBoEcx0hGaEZGDFfSxWT0aa0OhJ-NN-LWN9pXyx4HWzQZXaFAulFY5u7vApqfa&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x575_tt6&ccb=19-1&_nc_gid=6QuBIFjv-Sqoj-Z6OzlCbA&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=UzZm_IZdP0zIm5xF5MQiqP-Np5DeUkN1p_hw2f3JtY1LEPLnc0e1-1oHTsiysGLrjWAJmuIkcECkHpQYUkVTpuZuRlay5qwzif0&oh=00_AQUw9EtKHgn9_ntweb_DVv2zm5X8PEwcRk2Rcj9onDd7ZQ&oe=6B52D7EF",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQNvBVzte0dqrM8yR4py3h-Ci-cCwqOD7w3DMEVBCoSvTsR9KpVnI4aLOCT9S5opXRv1cnHtMnngj-qDJjmvHjj9iDYsieHAhfcqQGSFzTbLXUt4WOHfM5YzfO3dcW7AmGdj0g0by1gFbGehTGCj8avEi8wH5pbL-3zrOyjwK8JhQA?_nc_oc=Adq1hA1n_f62RV44977sRet62-oQv5XlB1n6cbAwNU7zpuu4vZdBi5Pq9FNoWrnjPIVisL-jRPM8uIBpRr35ijY6&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x575_tt6&ccb=19-1&_nc_gid=6QuBIFjv-Sqoj-Z6OzlCbA&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U-nc3Pc7TB4a_c9EypRXkTzB4WkhVUY0_tRKgv0mZJoRLHPRP5BibxMofN_riv5cbWyZew9fi1NAfvbybrqsFZyQTb5reWN39Ok&oh=00_AQV5x-12RX4iVEhg01mjq9h12FHrIdKyuFh-k1MRbw6x9A&oe=6B52F11F",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQP2AeQDLSThOvqOSoNwIr6EAL4cPH5zhpq-0a9PPCvU8I_0dcUr743_mMDnIhnSOntGGFBBVg9KK4-xk17i8IZnaVADmxfD88hSeT-ti5wM-yd2aDCHyH3VyWXPjX8NOdrpqeqA10iQFuE_GIG4g26wfMNI61TxScPjB0KofIWfFg?_nc_oc=AdrfUB3woOUktF6Yj_dBkk_pY_wcMYMUHGyX9Agfr6PAH_OoYeyw5a-lBjBHLceSnZAdnglVjJZJlCaXetAhciLV&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x575_tt6&ccb=19-1&_nc_gid=6QuBIFjv-Sqoj-Z6OzlCbA&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U7tg_zOkaR0UQhY-KxOVQ9EXkQhZUVtOZmBTennQRPHWJ_FwvU6X07G_lZP5qXHdeeZuyzFPelPcxB3EeeT3zmu-8b3cHSZwS00&oh=00_AQUBna2lj45eK28x433fPQOvvLKmVeKlf6KgBIVfJurAtA&oe=6B52EA4D",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQMCQtv2r1u0aqRW-PBHjJ-7LECDh6dB7PO8NOk_LIyUY4TdDhN5KbYQWWwirxOoz0DI23wh5MUSo2ckqu2OO5RyPJyNxthnwPPP74etWgtom6lDt0UR9uGVfN3hsf-v75ytWmduI9m6V0nvUneLlsVHVnCz5FUgDSP8QIXteWdcqTY?_nc_oc=AdrzO--9V9yQFNKqfoguV7LVGZOGqOAbKR1nrE4zdfV0S9N7I3sHquilyNVJtl2r9cyw8KBkRpEl8pBSQp7Gfpnr&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x575_tt6&ccb=19-1&_nc_gid=6QuBIFjv-Sqoj-Z6OzlCbA&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U9LjmqPuQxfonPyJ3Ji5ziS0faGbBO2QUcM3IL20xtaGg4vINyDrUfg9R3vUMbNxacloZbUHAU7nF87w_s8yPkG1l7MVG9BWQw8&oh=00_AQWdd65okotyzRYMUtdfSt2Z631TVXyK0JyHQmmqeVzSwA&oe=6B52ED87"
+    ]
+  },
+  "lamdong_osm_1c49201ff5e72af7": {
+    "poi_id": "lamdong_osm_1c49201ff5e72af7",
+    "name": "Thác Bobla",
+    "category": "viewpoint",
+    "lat": 11.574127,
+    "lon": 108.02047,
+    "urls": [
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQM6rSQ7dLdPVVdlrJPKZqEnXaEgTdmfluTNXMSHABWaI4NPQ1Xh2bPcd-iJtybpXMKfUugyXndGbECkpUwle52mCgddsqlY9XlQ7Qujos4GeKpa2smaYyC3M-yPMd9pSG4M-xQ1Y2xEAVkAWtV3FwgfCs_T86sjucM9i9J4zPHpQb4?_nc_oc=AdoEa-4gWoLxr_k0q9ubXjBBhCP3kRIovpmjE7cRMec8g6s1jzfrg07lflpqjVSO7ANsc96sOb0vmLPznOvRjSj7&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=6A9IVmk4yMGrquPprAQbTg&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U3dre2DGR83PNB8ADleRAHzsDuhcNhC17SNaX_UZAAmZaa1r3_kq_H9rQm1m1CgJaXojqoYp431y94z_btO2BBY-z7QZAthyX1c&oh=00_AQWrywL1xzk41sRCq1a0NSLZf35fW3ZJq4mcRaXy8QnrRA&oe=6B52CC99",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQMCOQRjB20syoRcLZ91iOTXoQrm4_PekH7hZol19hH7TFjfTEZmoY8L44rqGxMP652AReAjUEsLEl-8uo9XqVJdI-1BdIEg9-mtf6YxvJimxz9SygVj-AUHxH6fxZFlBbumzycBLHwRHvpr8_dZyIkrs1WT9eP-YJ8gLeCdalMTnw?_nc_oc=AdqLX8O7Ymlt2B5cnUVsB8hMZqBjfUFnTn0HQynzC_4LyLkLD1SY1wFjwIu7ECHVwCPjB3Kbx151w2DKxOLWZ1x9&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=6A9IVmk4yMGrquPprAQbTg&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U8IDg4VgfMUm-_N3HkvVR5RZaQi4_n4X7Lp7cRnb6VjNj54CK5_vHFNQyh1ujvCEaFDH9z6v5oTHkBrMddbraWx5ktsAiw-pvSo&oh=00_AQUjgTM4FetL46LhFzu9ZuF4H2r4edqqUBtj5NZqgIm4Zw&oe=6B52DB56",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQOHDFKpGBT0zm-BSr48SI-6Gm82D-SLUI6HCx0mkrGjvvc2GOCLbvebk8cpNP2oV-8hgiGI1OsJ0kJzTvUzO_oLcXtBjzo5vXSrlZP-oNLHZTZXBf4yXa-uT1A1w20nEe-WVRqO9dpjegn0jiJcY0q7HEpbUBKxl80ehdpOvYCFzg?_nc_oc=Adok5BpPnlAGZVGUFbWXfhy0Ga8marcF5Dslbs-R9q_SuqLvTVFXMTGLtNuyMXlKuqHSHoquitCu7pKiWujJ7sat&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=6A9IVmk4yMGrquPprAQbTg&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U2zKCJxqey_00uFMdYfAoh5aVbM7gcTuwNqhwU-ht2nKz6g-sVqnG5sxi7aUoLHNvDq6TU-gfnfHhmp6umhQe41pgSQHFPHTDCQ&oh=00_AQUa9TnGh8eq8aEPdMKprQliNz_q2OCjKiic4JiM3u-v3A&oe=6B52C5E4",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQOKVmaa_47fUjGueiO8pl4peRpelsKW6zyjSTjUGtCZfXEiETXl-QF6JW1ZycSx-qeBWK2dPiKSRFVKiTWMrsn0aeANLfiRh9DZ2Gum3m0_M7rUrOqhP_bFGhNeEjAoJf6qY8MMc0535a_K4CQfKIpapnbhuA_ZiQhxUcKl0PiE0Q?_nc_oc=AdqgIMX9dU_AO5mRqXs6ijGsB1ZrvUHv0hWr8p-60ONk9_CQL5cY8IpFvet55Q6cnuVdyaACy7XC5szTmW5xTsqV&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=6A9IVmk4yMGrquPprAQbTg&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=UyfnO1bwnOpWV3S4SoAIP2iUgVEvuYPrDCJL2DuKIPvkBO9YqJ4oX5jINr4sv1YrUGBjHTNfolk-j3PyMftOIxwk1AVxBK7BzF8&oh=00_AQWOc9p0j9rMQLnIqwVkllWqghLlmhCrfyXTGiS73FxAbg&oe=6B52D346"
+    ]
+  },
+  "lamdong_osm_04f293a97f2e3fd5": {
+    "poi_id": "lamdong_osm_04f293a97f2e3fd5",
+    "name": "Đèo D'Ran",
+    "category": "viewpoint",
+    "lat": 11.845652,
+    "lon": 108.58705,
+    "urls": [
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQOOg1nRzVqiXdtB41dO2wQm8TxkRBYgo7yjwTHJYtEmajGEQfMPnm5zCiPltxDE83iWwJyUAvNczkprCxhN3-OfYGfNL5F1Zx2rkobxedOg_VFD6yNQ2GBsJaAnPEB-LdUEMopHFL7ruvlC-wRaWeJ6RVUCfyhzFZ0_ZPUKpk_wvoI?_nc_oc=Ado23o2O50-Y87GLOryYbWDYgkGAGP28rkS8fiyPLvKKCU4ETxZXl6qubrR7GuyEckQ5N9Gl9Q0JOuA75AvyTUsw&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x771_tt6&ccb=19-1&_nc_gid=Qz8uJ891kDoaMFyQDs5aEA&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U8QzaGCmEuIArspPsmcnUdNu2hOAH3GBBrIJRUanA-ul_tvagGj-7fEZcslE7i7RCVJC9DZHxigG-8_8PKYMydVJ3yMjSTiJabo&oh=00_AQWDua-Cyf1TexY5vOtlvqAus5j2OK3SCYjV3Ex58LYAgw&oe=6B52E91A",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQPVi9KpU7r-v_NHN99UCM4CWEDq51ZoB1wYUU8N-4N0ukfok5RcsmTycJlG0bEP0L1k1qoQHjhWzaBFwn_ciRiMvIRawoBgr0LvljtPPDsDg0EbYUr8EsVenaHtLezQ8uWW8Q-xegIn3WeKJe9gohjU0IXvKwRLeSNQZ5ciCJvKpAk?_nc_oc=AdqKlqovCWIZ--yZvW2eXcp0XSjwxpRoXqhQ4MEPjtWMIGtCWF7lhghcrkUGpMCk0734oZbrZ2bc618A8qJGDaXA&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x771_tt6&ccb=19-1&_nc_gid=Qz8uJ891kDoaMFyQDs5aEA&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=Uw4jQIavuU4BEBla6RtTxQ2DKq56EgLRAJ4UNTGfPSlH2dnPlTVm6JnQI1UJfgfcVaIl3c3ktkV_WT8wwPuXk1FTd7DSmrPcOtY&oh=00_AQV039BDWVVNHJ-J5LYxrAIahHUjPAoJMqeWLCsxcsPWQw&oe=6B52ED93",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQPNZZc0ebXUPW9ZgvT_JYTWZVOwXSX6AlY_P6gSx67VmB3xugRgLMbbZFJ5oYFhfXSWCzVuFzfiajwI4TMCtAg4zhk6AdRajeSAbiEsdyUkTkMegQnpYabRLlBNrGwXFuF3bl_ILWaud44YDzqaFryBuTaSoBwS6T5OV_MtYA8jwA?_nc_oc=AdrF_f2Srg48xwzB9gJiK0HZmqB5ntJu0u1_olM9yMBraKyIkn5SvYrH06kd7MOHOgfkkQuZoF0SYjM3Pcb84AP1&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x771_tt6&ccb=19-1&_nc_gid=Qz8uJ891kDoaMFyQDs5aEA&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=Uzm9DgDxdf8HWOaS7eK_BLJd1NaXh6LOaTakgDYILDN8HJVm50ojs8U5lGdJfVgvIbCi_cTdPSuFJoeMUSkDufDW7CqCz5wLFDM&oh=00_AQWI1XC9VFGTHtTFKr1Irn3rO9Ba8yHZUyLN_085fWVgiA&oe=6B52CE3C",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQODgSWT4Uh8sgNi5Z72g1F5_A9xbCBMRMlztSAPZJse1RwT66SAIDiqyMOXm9fBm_UN5YNwwbyWSDZiTLfN3xtJ4Git3-w_St14w7see_RI5o3geRKeqNGKZiBh8TBG0b4WHKVYTyos2ab0DuogCpmMCzqgYj6SvWQuTdVyUkGQ9d8?_nc_oc=Ado-Q47SIOizmlkLaWihGbS36j-seKUsduufytvZi45sAHTHxEMMEH-xDP1mnl1d_mKvK8HqpYKm5swAkjafC8n-&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x771_tt6&ccb=19-1&_nc_gid=Qz8uJ891kDoaMFyQDs5aEA&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U_Z1HCrgoU87sY--QxQYED6HzYetC-L__THnE6Kj_YqTCKwKQNEx88awEgk_c6uVA_wvGBHztrHGnVSJ918A8yHYXXE0y0_eDqI&oh=00_AQWanirCMNFU6tjXudMcfZI2vHq4U_NOU-1pd27Ln0PsSg&oe=6B52CBD4"
+    ]
+  },
+  "lamdong_osm_b1d9f3a3243f3d38": {
+    "poi_id": "lamdong_osm_b1d9f3a3243f3d38",
+    "name": "Chợ Liên Nghĩa",
+    "category": "market",
+    "lat": 11.729265,
+    "lon": 108.373992,
+    "urls": [
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQM1DlLHmKhbDAt-KClc_o5yc1QGqnK3g3pYnE7Qz6dDvQg-j7ZRhETnMQ3edU_Jwti0iaJhE7cYJBT7Hlh4VO1UN7iLb-iZYgY90fxRMd-g_m1ffik2oMrWLaeuXAoA02jSV0MikvPT5N1NJkSmM2xKkpWJiyCt7_PGRdqrdvQuBo4?_nc_oc=AdoDuKE368Y6_fxAERSXZ2bCsTiw9oPICrJf26FHo4Mj0qTPw8axFtdS8KgHiGGWyK5yBL1UxFTXy0lHe94xxWuR&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=iNG2z83PDImTvTjDI9VapQ&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U2Bm6FNHgF7JkPMrIg24P9We-2YCgiHbYHE0bZz5cZ3eYxxwtj2XhXzXhQSKkK59imgTYxuiVKeUvLfuU_n9re7VMs7gS5iHJ24&oh=00_AQXnWeQ0aePX8_bQa6hE06ruiMG-k4irI21upHICsUNPUg&oe=6B52E914",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQP-OkOVd3iA949_erL5ecA2PvDFXHTA-noXzMR2K-PgLGcftfy6SI9-melb8WCGIhSux0JmGu5RjY_fKEd-xaoOXR0DPyWoQ2AmIA71a2yjcA68WOs2C5s-Cu4sOXH2Nq1JiT2KZH-n9TEmdnDBTt82ZDnb1F88G853TKbcWcz5qso?_nc_oc=AdrmikgO--9ph5rQcTB-SDRKG5MhpjujGCjyk9l5Asati6yn9_O6zeqcbR74t0ONlprQ8vcLyRYUtT8jPGUzj9S5&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=iNG2z83PDImTvTjDI9VapQ&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U414sbpEA7zUnFuWC7RjaoAGrdfi36rkDRw57TmP8ynqqfbS1HiDB-iDFzI64VM3Zcd9CvXZ_z-yyDk88CqsPoIb7J31675XhDo&oh=00_AQUHThGQ7m08BecEQAbQpUNP__l4ZC28qYLcck7f_NQUSw&oe=6B52D853",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQONu23VLP2wbR3IyHPSJ26bg67CThnNtA9ec6EbJyFzI4InvelxkjprLDTcF_PbeI0KuOxjRjuXetz9gMEOj8SEl6dr0ZNw_eA2CUOPtMBkJ1x0Pma_FFDyBIXpcKLOLtymjO0zFs0EWSIwTire9F3GE7LhUAGsi4nT44fvfh4TeA?_nc_oc=Adr_qqX0UFLoOPXAI2XLLNLUF3Fj4VORPDvA3yupZv6Ezqsuy_-AMPGOETFt1PQYk-Lc8CNC2hsgdNl4TNgHK6-a&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=iNG2z83PDImTvTjDI9VapQ&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U4vqQEIyxlrVQZ9y-Khb_QNKCuL5TaoeUnzrXcz4Aoi2_EKdEseJxRVkr-0szGU4ubUAzqnUHHSCZkCrPfI83NQD-EaeOFgF31U&oh=00_AQXsi9MCN6i_7ZjICA9P8ZxHDhDFs-znTgiM7QFqm686DA&oe=6B52F169",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQMQ4jYr94v8TZSAst5dHZwPRJ537Vreq85bDooVAWNUgllzWCFrKPAUAv_GadDVTSvbhfOkt7mBprp7s3OV_erinn2Q_3va0boZ36dgzr5IRKZulI5GOBf5a1zuDhLsdod4QtS2lUAjrSMHla9Tbh68FLlRsu8nn83D05H3rgeISw?_nc_oc=Adrm4aVs3HwooI8xXPDgPmK8HruWhEL51T27SeJAwGXXzxCxY6tjW36wzCHyCjjwQsf5fxeWdKX9AaPVI9HpYiJ8&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=iNG2z83PDImTvTjDI9VapQ&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=UxIL3GdUe6Ml5L_0x64jruxxVi6ko_ZgKj6xb0bVQh8dWSympqGp-u04yk-Z9gNme51LVoGDQVNOP0oLHoRdqestEP1-7osuAMU&oh=00_AQXVFt_reSVQTg9akM7A8EAtKziyOltmCokLjUdxTk1oEA&oe=6B52E7D5"
+    ]
+  },
+  "lamdong_osm_e1db05b0cfa3a635": {
+    "poi_id": "lamdong_osm_e1db05b0cfa3a635",
+    "name": "3D World",
+    "category": "museum",
+    "lat": 11.942975,
+    "lon": 108.438012,
+    "urls": [
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQOTffiMpap3kw__bNVAfv_V5gMhaQe4tTbjEs3F4ZAI9el04IxaIAPcX4WlN181ezIDEKsq7p5EOGA6c3QiFYfA5J1BtRwpR3RrPeuvlfQqa1pT9FUJ4269QJROUlfb1JpMmKvSkZDVvtDs0IkHzjrfc7wtvoDWzaNJcpn0fqCqyA?_nc_oc=Adog7_jnWpg9lzqIIL_wFdGHrGIkp45weuum_eXg7Ox3tiGsdDQ7oI-wWpoTNGdZPojGaLZCEGLpjce7pGgweFv6&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=aR8QjqD-nAJEPr_EZdYJRg&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U8sv93SMBouMPruaT5uJm4Mfmn7EVZ3FLM7wIUHctxLvzenX5ECgfb9CWm-bWZZsj1O-oVXFLzRdJ_F9BLx_0n_K6GeHctou7FY&oh=00_AQUQ0zbYkxO37IK1ri8qBbcB7oNz8SUp4xP-eULWZFj3QQ&oe=6B52EF71",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQOvV_lBuAiM28VjUjBqxIOS9930SRtedofMXuNFMExk-ugPM9Br16Ew98GLDGXgeM93oD4YCvz9cTqxMNabsHo0CCNBNpQ9PrPWBDl_rGMzDFotJDWcCuKktIuMkPa8OFXUxYYx_xB9IvhlENwl4mDHwt4fLjagIu-kSsp501IFeg?_nc_oc=AdpZZsVRvJe2ogaBKs6HGJdsgdXxCqW5Q0DVWfrJBdrRbQfEbp3DC28tN1oNzE04mZFl5DNDdz1hq9iajdxUfC4M&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=aR8QjqD-nAJEPr_EZdYJRg&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U__ykbBLck66G3v1mW9-Jb1NiOEmq4SW8HpZj_3Q8oX5ZMRm0Y0nQawuLChjRRDFStcdB9zSPt5ZLL3CCdWkM-g-FWEvj7iUyyQ&oh=00_AQXGfwE-RcjuAyYjTpqo7OEHKs9InXCgrHi6YFs8HDAsHg&oe=6B52DD4E",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQOS5HoS6qTNP0lJSbh-nyF9S7GJOswB51jl0d2XieABDrD3CrT9_ydrlRi8suHHVXz9yOYjvrkXR1ofiGqzyKnGcZMq5RIheo7SU2SypolPW6tyOzj0M00S0D_xxKel9OdnBV6jdSp-AsberUui1hizDmlcPyUs0nJM3l9RbJ4zv-g?_nc_oc=AdrhYD283v90EufX-pLIWl0MIz45FZamkDP6HEcOMzvR-9QkYbWbpjo90gHX5feC9ygjPMhEGTwX9lrNKjdec3v6&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=aR8QjqD-nAJEPr_EZdYJRg&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=UwO_HS6HIfgNFWFQ5wTsfm2GT1Y6gfJhqDJKPMWqSRW5NLB5gnNjlbKKZeLP_fu4UHglJX_n5wCPMNkvZ68PsEa7L1fVw7N1A1s&oh=00_AQW_yPwszYGe_uPZQrK1hjrZiWazRUQlk9gk3hKMZBOGRg&oe=6B52CDBF",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQMDpq7jdA3pHxeWiTaNTuR_k5BZAL6vsO8AEio5mfYTaIGrjc_bIXEzD6ry_2EybO9YuV8LXq5rXvg0-X0FJ4jMUWjUgzkMVxdgKOx6NDf9uB-lRlUlK_FAcMfLsTh-_SeeDxD_XT4-msJhOPoBftqbr1si4yHczr-udn3dr3Ulvg?_nc_oc=AdrCKGQ0BiTronWVpIuQ6zhADKljgwIxiP-muHRBWvAi44nno5NfXUtGG2p_KRtDHV62IX3CU323j4CCIVUasy1K&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=aR8QjqD-nAJEPr_EZdYJRg&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U2Mcr2JOQGLXlKYFuqCySItkwXGDrOt9L6IgtOgH2wfmAphx6aQl95vCJ4InSgteallxdJnkbpWUQE0Ne9sdYCgbDwVoQWNPgNc&oh=00_AQWx3J5xLoxgvKABm3VXzo0VDr1F3b_DHJB8PYmfmK4Qyw&oe=6B52F019"
+    ]
+  },
+  "lamdong_osm_1fb6e541ad510b85": {
+    "poi_id": "lamdong_osm_1fb6e541ad510b85",
+    "name": "Bờ hồ Đinh Văn",
+    "category": "viewpoint",
+    "lat": 11.787594,
+    "lon": 108.243323,
+    "urls": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Col_Rodella_Val_di_Fassa.jpg/1280px-Col_Rodella_Val_di_Fassa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Everest%2C_Himalayas.jpg/1280px-Everest%2C_Himalayas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Glacier_Point_at_Sunset%2C_Yosemite_NP%2C_CA%2C_US_-_Diliff.jpg/1280px-Glacier_Point_at_Sunset%2C_Yosemite_NP%2C_CA%2C_US_-_Diliff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Kalbhairav_pinnacle_Scj_Edit.jpg/1280px-Kalbhairav_pinnacle_Scj_Edit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Kranj_19.jpg/1280px-Kranj_19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Matanuska-Susitna_Borough%2C_Alaska.jpg/1280px-Matanuska-Susitna_Borough%2C_Alaska.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Mountain_lake%2C_Mylgval_mountain_cirque%2C_Western_Caucasus.jpg/1280px-Mountain_lake%2C_Mylgval_mountain_cirque%2C_Western_Caucasus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Munku-Sardyk.jpg/1280px-Munku-Sardyk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "lamdong_osm_88bae43fc37fc3d7": {
+    "poi_id": "lamdong_osm_88bae43fc37fc3d7",
+    "name": "Cho Dinh Vanh",
+    "category": "market",
+    "lat": 11.790612,
+    "lon": 108.244617,
+    "urls": [
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQPm2QyEEFfoMqwN5kSmXCo_zWK-WLByGktQTADMXT7tzDcXhaJPsr24yT-zBh5J_JiENoR2nxYkK2RJs2zdaGsGjpTZ6HxQCmYtAG6HzN5k99B7zE5idI4WCSnwZ_-Fc3A0tzW5e6912RaC217HR-All8oq2my0m7dU6CXBldVBZA?_nc_oc=Adq1OQpinWBVtcNxcjHOUazT9yKjaQPEZPyda_1Pmg_My5fqaOkeggX9pWWnP-SF2pK8md6rEG0_y1PhweZZ0M4N&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x771_tt6&ccb=19-1&_nc_gid=Re69SHN49PnktiUah5C38w&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U42y7SjwMtFO7xjvlo0PqUDFg10Ds70XTycVxn3qIvS_wU2V6ZyGz8Px8eXrQsvPzwfK_vFN-uuLlUxySSJAfuHO06k31Q9ddmo&oh=00_AQVD5G0Gj3J4BXqMcdXKq7_jHzyIA0Kt3L-9OTuqgI-tNg&oe=6B52C36F"
+    ]
+  },
+  "lamdong_osm_860911bec06188dd": {
+    "poi_id": "lamdong_osm_860911bec06188dd",
+    "name": "Cho trai mat",
+    "category": "market",
+    "lat": 11.946099,
+    "lon": 108.499269,
+    "urls": [
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQNAulAcZlmJpSLER_C5PU6jRcbqr1Y8NTFc7M4-CgvNphM6L_kL4Ycc6y5h2-YDikcskrcldOlghhGOl0CWOAdi6BYxXhMTvNDPMzwZMnJRAuPk4OTeqWtRiM40evPr9XIn5p8Vwm0oz1001S0pKNt4N7sb1UDQf4zfDQ1_vLRD0w?_nc_oc=Adp7Z6Cs6i7uUY2v5yw1NoTSLD5dDmPnS6r09na9w4jwEbIvNpN7Sra8y76IfHnGqXiGY0Qr748VA08cxzqdpHON&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=S-v75SXe1RhunCLjuy0XvA&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=UyBcGvSzIbbSmDCe-E_g5p2AzKTjLZNotNWQm5b1IGnfV0X2TYGfJu4-NIzOxPmSeEL31Ha3JdjwLLsFWyqdonty4e0VNd7UpOk&oh=00_AQUDAxCFcP2fpiHK1pjW8yiXubgG_T8Mx4aJhLBw7zX4SQ&oe=6B52EDEB",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQPEJthukrJC2RaC6YJh-ytFZLeyNGVbD65pB0xpXTNHXtAYEXnMj58hOu1XZ6WwvgC8nwxXnjIbYp_WLX6BbV2Qhw2QOIvn1iQ6ShZhOa7GoVfif5U8zJZZ4bOXkW0jsQ5L-2IsF3YRTlvlD0lbrmd1e4IxM_RYW5cstGixhma4hGA?_nc_oc=AdrJvGp9_7c5B6kPP3gFBlz7jb8i5jR8oJB9_ijVlJaNK5fAz7VDZyY1IkicweXl7UhULO0tOj7vD7o6XwxD_f9V&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=S-v75SXe1RhunCLjuy0XvA&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U7uocIhc5vYl6qnVdClfd5F2ZGfH0yi4mGEAKANEvQ7vH25iYStLQRV4UMqRhVQ7rStC6ULbrKyUX4UrIbxNQ9R12CEHvoftUmo&oh=00_AQVq9_9XskeuRwDFz5OkTo8C9hLxMVRlcy5mFpRh4A3jLQ&oe=6B52C413",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQM0QZPOpYzEtnFsA_C432OsE3I5sOwKm68EliG9QChkh1kUw9NB3wf_3OmRT9JUcUHyyE5jXXyWyexuDOK39WI9H2F84qHIdWTymyCTYzqKYy5iQZA7NKyBrAQX2MWZinN3bKXyD5nHF6gNshEM5VstuBZ73wOanKtAvt6egy_dks4?_nc_oc=AdqHqv3juJGTSBHCqy8TUiB5MFc_4xILW6y9o62mXA5Qen29wHdh2Gz8VXm8NGwbJ3vyIao5uBuAEin2ZCK089t4&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=S-v75SXe1RhunCLjuy0XvA&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U2mkJsTHkAWUNZ57or032N1gJXahuTJO2M8srsymLPJb03R8iOTIzuw7x4pKl0yNGB2Rgy0WTiNhR-3Y1BC9fmU9eoJXBx6NbSI&oh=00_AQX9i9thtOt0cd6jEiILV-VoH6oFG0TdwA-jp4L9r7SOlw&oe=6B52F213",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQNZoczfgoVv0D4FRxoos0yepX3Ejrxul0d6I0smbSTnG_ReMLJtvBt2yU0xca8WNhRnz8eQGwzGo2b6qb5-WnFBDzWo_RyDW7zseUvh2SVJ2hzoMGAd2EXD3M1Kh96xllgTtRRQwNtKJEpCZVW4oUI_PWVeSpoKJO7p6gamDuTYE04?_nc_oc=AdpWhmO39PdYfMdi3_cDnvU9cJd3LSD1VeZuCbGpTRfxq-n67hbXKGYmi-XLW0EWfNPlQi0PRGPJmkMG0ZoVIGY5&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=S-v75SXe1RhunCLjuy0XvA&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U9hwrdDc74Szh2vuqJ3_7rQrUvlnnfBtg3CvnFMxSlBPElI3H4LlKogDn153pf7cxES2S69V59dYvolEhqWrYRwR11dYQ-jGAEc&oh=00_AQV-LWocJVHr0TYw1S-QOBO9WwoXcrni9fblJTVtEhm3Sw&oe=6B52C563"
+    ]
+  },
+  "lamdong_osm_2a6488f9a855c39b": {
+    "poi_id": "lamdong_osm_2a6488f9a855c39b",
+    "name": "Chợ Chi Lăng",
+    "category": "market",
+    "lat": 11.955126,
+    "lon": 108.468937,
+    "urls": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/B%C3%AAn_trong_ch%E1%BB%A3_Kho_%C4%90%E1%BB%8F%2C_ph%E1%BB%91_Chi_L%C4%83ng%2C_th%C3%A0nh_ph%E1%BB%91_H%E1%BA%A3i_D%C6%B0%C6%A1ng%2C_t%E1%BB%89nh_H%E1%BA%A3i_D%C6%B0%C6%A1ng.jpg/1280px-B%C3%AAn_trong_ch%E1%BB%A3_Kho_%C4%90%E1%BB%8F%2C_ph%E1%BB%91_Chi_L%C4%83ng%2C_th%C3%A0nh_ph%E1%BB%91_H%E1%BA%A3i_D%C6%B0%C6%A1ng%2C_t%E1%BB%89nh_H%E1%BA%A3i_D%C6%B0%C6%A1ng.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/4/41/B%E1%BA%A3n_ch%E1%BB%89_ban_cho_Nguy%E1%BB%85n_H%E1%BB%AFu_Th%E1%BA%ADn%2C_Nguy%E1%BB%85n_V%C4%83n_Th%E1%BB%A5c_v%E1%BB%81_vi%E1%BB%87c_gi%E1%BA%A3m_thu%E1%BA%BF_ru%E1%BB%99ng_ph%E1%BA%A3i_n%E1%BB%99p_c%E1%BB%A7a_tr%E1%BA%A1i_Qu%E1%BA%A3ng_L%C4%83ng%2C_huy%E1%BB%87n_Di%C3%AAn_Ph%C3%BAc%2C_doanh_Qu%E1%BA%A3ng_Nam_do_b%E1%BB%8B_thi%C3%AAn_tai%2C_m%E1%BA%A5t_m%C3%B9a.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Ch%E1%BB%A3_Chi_L%C4%83ng.jpg/1280px-Ch%E1%BB%A3_Chi_L%C4%83ng.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Ch%E1%BB%A3_Chi_L%C4%83ng_2.jpg/1280px-Ch%E1%BB%A3_Chi_L%C4%83ng_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Ch%E1%BB%A3_Chi_l%C4%83ng%2C_%E1%BA%A5p_voi_2%2C_tt_Chi_L%C4%83ng%2C_Tinh_bien%2C_angiang_-_panoramio.jpg/1280px-Ch%E1%BB%A3_Chi_l%C4%83ng%2C_%E1%BA%A5p_voi_2%2C_tt_Chi_L%C4%83ng%2C_Tinh_bien%2C_angiang_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/8/87/H%C3%ACnh_%E1%BA%A3nh_l%C4%83ng_m%E1%BB%99_%C4%91%C3%A1_tr%C3%B2n_do_%C4%90%C3%A1_Ph%C3%A1t_T%C3%A2m_th%E1%BB%B1c_hi%E1%BB%87n.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/M%E1%BB%99t_ph%E1%BA%A7n_ch%E1%BB%A3_Kho_%C4%90%E1%BB%8F%2C_ph%E1%BB%91_Chi_L%C4%83ng%2C_th%C3%A0nh_ph%E1%BB%91_H%E1%BA%A3i_D%C6%B0%C6%A1ng%2C_t%E1%BB%89nh_H%E1%BA%A3i_D%C6%B0%C6%A1ng.jpg/1280px-M%E1%BB%99t_ph%E1%BA%A7n_ch%E1%BB%A3_Kho_%C4%90%E1%BB%8F%2C_ph%E1%BB%91_Chi_L%C4%83ng%2C_th%C3%A0nh_ph%E1%BB%91_H%E1%BA%A3i_D%C6%B0%C6%A1ng%2C_t%E1%BB%89nh_H%E1%BA%A3i_D%C6%B0%C6%A1ng.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/M%E1%BB%99t_ph%E1%BA%A7n_ch%E1%BB%A3_g%E1%BA%A7n_ng%C3%A3_ba_ph%E1%BB%91_Nguy%E1%BB%85n_C%C3%B4ng_Tr%E1%BB%A9_giao_v%E1%BB%9Bi_ph%E1%BB%91_Chi_L%C4%83ng%2C_th%C3%A0nh_ph%E1%BB%91_H%E1%BA%A3i_D%C6%B0%C6%A1ng%2C_t%E1%BB%89nh_H%E1%BA%A3i_D%C6%B0%C6%A1ng.jpg/1280px-M%E1%BB%99t_ph%E1%BA%A7n_ch%E1%BB%A3_g%E1%BA%A7n_ng%C3%A3_ba_ph%E1%BB%91_Nguy%E1%BB%85n_C%C3%B4ng_Tr%E1%BB%A9_giao_v%E1%BB%9Bi_ph%E1%BB%91_Chi_L%C4%83ng%2C_th%C3%A0nh_ph%E1%BB%91_H%E1%BA%A3i_D%C6%B0%C6%A1ng%2C_t%E1%BB%89nh_H%E1%BA%A3i_D%C6%B0%C6%A1ng.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "lamdong_osm_14a53daf1c566063": {
+    "poi_id": "lamdong_osm_14a53daf1c566063",
+    "name": "Chợ Châu Sơn",
+    "category": "market",
+    "lat": 11.82052,
+    "lon": 108.568586,
+    "urls": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Boy_feeling_Barack_Obama%27s_hair.jpg/1280px-Boy_feeling_Barack_Obama%27s_hair.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/9/9b/B%E1%BA%A3n_ph%E1%BB%A5ng_th%C6%B0%E1%BB%A3ng_d%E1%BB%A5_c%E1%BB%A7a_N%E1%BB%99i_c%C3%A1c_v%E1%BB%81_vi%E1%BB%87c_th%C6%B0%E1%BB%9Fng_ti%E1%BB%81n_cho_c%C3%A1c_%E1%BA%A5m_sinh_n%C4%83m_Minh_M%E1%BB%87nh_th%E1%BB%A9_21_%281840%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/d/d0/B%E1%BA%A3n_ph%E1%BB%A5ng_th%C6%B0%E1%BB%A3ng_d%E1%BB%A5_c%E1%BB%A7a_N%E1%BB%99i_c%C3%A1c_v%E1%BB%81_vi%E1%BB%87c_th%C6%B0%E1%BB%9Fng_ti%E1%BB%81n_cho_c%C3%A1c_%E1%BA%A5m_sinh_n%C4%83m_Minh_M%E1%BB%87nh_th%E1%BB%A9_21_%281840%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/1/12/B%E1%BA%A3n_t%E1%BA%A5u_c%E1%BB%A7a_B%E1%BB%99_C%C3%B4ng_v%E1%BB%81_vi%E1%BB%87c_th%C6%B0%E1%BB%9Fng_ph%E1%BA%A1t_cho_c%C3%A1c_ph%C3%A1i_vi%C3%AAn%2C_binh_%C4%91%E1%BB%8Bnh_%C4%91i_Ho%C3%A0ng_Sa_n%C4%83m_Minh_M%E1%BB%87nh_th%E1%BB%A9_18_%281837%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/b/ba/B%E1%BA%A3n_t%E1%BA%A5u_c%E1%BB%A7a_B%E1%BB%99_C%C3%B4ng_v%E1%BB%81_vi%E1%BB%87c_th%C6%B0%E1%BB%9Fng_ph%E1%BA%A1t_cho_c%C3%A1c_ph%C3%A1i_vi%C3%AAn%2C_binh_%C4%91%E1%BB%8Bnh_%C4%91i_Ho%C3%A0ng_Sa_n%C4%83m_Minh_M%E1%BB%87nh_th%E1%BB%A9_18_%281837%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/B%E1%BA%A3n_v%E1%BA%BD_th%C3%A0nh_Ch%C3%A2u_%C4%90%E1%BB%91c_n%C4%83m_1912.jpg/1280px-B%E1%BA%A3n_v%E1%BA%BD_th%C3%A0nh_Ch%C3%A2u_%C4%90%E1%BB%91c_n%C4%83m_1912.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/B%E1%BA%A3n_v%E1%BA%BD_th%C3%A0nh_Di%E1%BB%85n_Ch%C3%A2u_Ph%E1%BB%A7%2C_Ngh%E1%BB%87_An._B%E1%BA%A3n_v%E1%BA%BD_%C4%91%C6%B0%E1%BB%A3c_th%E1%BB%B1c_hi%E1%BB%87n_v%C3%A0o_n%C4%83m_th%E1%BB%A9_6_%281826%29_tri%E1%BB%81u_%C4%91%E1%BA%A1i_Minh_M%E1%BA%A1ng.jpg/1280px-B%E1%BA%A3n_v%E1%BA%BD_th%C3%A0nh_Di%E1%BB%85n_Ch%C3%A2u_Ph%E1%BB%A7%2C_Ngh%E1%BB%87_An._B%E1%BA%A3n_v%E1%BA%BD_%C4%91%C6%B0%E1%BB%A3c_th%E1%BB%B1c_hi%E1%BB%87n_v%C3%A0o_n%C4%83m_th%E1%BB%A9_6_%281826%29_tri%E1%BB%81u_%C4%91%E1%BA%A1i_Minh_M%E1%BA%A1ng.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/7/7d/B%E1%BA%A3n_v%E1%BA%BD_th%C3%A0nh_S%C6%A1n_T%C3%A2y.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    ]
+  },
+  "lamdong_osm_6708e609593e83d5": {
+    "poi_id": "lamdong_osm_6708e609593e83d5",
+    "name": "Chợ Di Linh",
+    "category": "market",
+    "lat": 11.593253,
+    "lon": 108.0793,
+    "urls": [
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQO1TPml-ZLJfZY7mhSLU9CwKy-gkVIKsIiU8B0jabwxBCXmgdEWFGeVRDzZGJDeLhEBYvIoOcqb_7jfZprQ0-FOsbsljTf8gQpOFl7sm4F7_G6nrWF2tf7vrKETbZbKIcpPGLucyiSxM2XA1CZx07zfR_gnplGjNmQFBuNA49Mr2w?_nc_oc=Ado5FRyDPuQaRJ3Vj29cM6Y5LgPIFbdC55dehZmZF3Gr2LXOxBUGIWyFmI0u-fxcCsmFWPvNvfZ0MMoPjRtDicnF&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=3YConYCaDS5olayL36_JPA&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=UyMuRuLYZ6cJZPZQSbrfGF7r4w2bk9YhBDmV1u4y0O29jbE2KYS7m_M9rn2TGTva9UdToOisyU9jlR8yKWv6E_oc8607HIkoWnI&oh=00_AQU8DBXLGZx2jzkKhHJyaz-5O7oEjtCHSYMFPZ68A-rd-Q&oe=6B52F370",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQO0is2bnyWbCOTq6G_A3GsPjWDO8svpvQczsV7esPzLtHfLqWJTkV-5UUBh0TMc-c--l9jUidGn38wlCukcW2rxCGjHDyq2u8v15J5-OGHTEiNNzCXw2hUi8X9LgInG2Gse8OJI-liTu1dumGbnJQcZ0Sq4UPaWeqv1o66naAUwH98?_nc_oc=AdoKpvjpqCOD2_ZIboHP9jpSSF1vIBzIyzxD-9KCa6U9LBW-sRFbf0h1HC49NZIpf1oLEyvw4eiLlaiFQuddDNvk&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=3YConYCaDS5olayL36_JPA&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=Uzqa-RJOS8Gmi6EmyQR9pSdBUI4A7OUJFCqPYmBD7C_iMw9ZaIcsg_x4bGZ_VAyTuvXc0K_KHZqfTKW4iX3q5p3n7nFLeIWHkFg&oh=00_AQUAj6ngG6keH6LUlm2JhyMszTtVgC-zcg78s8-rteg9Zg&oe=6B52C781",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQOGdpWAX6n26YvDMuFgbecSFcB1CPANOZ0-vZSyUF4fzw0FeAcf609vKrHYv-Ba4_YgD-w2CK-UuFKAB05Sy8w-MHBTDCw_p8vULNeQoiARz-StDvLuutIDFLFRyKJ4iGF9kRf46uegZJnznBfhDiTBL2CxWc0dDb2HrZRfzBnMfYw?_nc_oc=Adqcx6Eg6L8FpAxdCceEHW4LL3b_WmfONuVX5n9jz2bZCZfurE29tTWJvIZfXLCskrg17EUsg5KACHcYKNwcA2MX&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=3YConYCaDS5olayL36_JPA&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U0sgBcpTSJ4vyu2LCmP2x5EJHwnzb24y1SxFvJpZvUWoiEzjTsoqtrpMy8ztxQQC1VYlDtYHxFK3vdOlT74n5jiCOAx6wi9UbRU&oh=00_AQVppaix5SHJJ-jFnvQVXWHlNeHGS1LhyInsOnL6a1VZ3A&oe=6B52C82F",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQMrFrJm3E5c93lZ6-tA_Pb89mZIrvqIjsgrLu-Ysy8EExoC2FdHIMD6bXJSVJC3ZfXhAU8NeAfzgMcBYrjMm9Qr31ba9uQ3LFbvqBvarW4TuqrJS35sXFFJDwsA-wDCDxXHCZxgXjMxWTckLeLXYYeVcuX_InUJMerQvqNTDKmbZD0?_nc_oc=AdqJvNfK6TZrybTkyv_Vw8mp5PM5-ffBQDUrT_q76_B2H6NkdgY5p1KOIcnWNK_UIWkWce6p-tTCly0p2dybLVkV&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=3YConYCaDS5olayL36_JPA&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U0BxW3wfOCU_V8eUgLWuHSDPlJYxonXbB0SYdv5o_DSRjZKolCXN6-pAOmBDhTdukpaajt-VugWtxpry5fwPwkCc1DXPd1eX-jQ&oh=00_AQWbBXr3disY7VJ8XWBt7GTuaVrAkPqlF5keeL_GG7zZng&oe=6B52CBB5"
+    ]
+  },
+  "lamdong_osm_53dfbaea35f47294": {
+    "poi_id": "lamdong_osm_53dfbaea35f47294",
+    "name": "Chợ Hòa Ninh",
+    "category": "market",
+    "lat": 11.539468,
+    "lon": 107.944723,
+    "urls": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/BLB3283_%2826219182252%29.jpg/1280px-BLB3283_%2826219182252%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/B%E1%BA%A3n_v%E1%BA%BD_th%C3%A0nh_Bi%C3%AAn_H%C3%B2a.jpg/1280px-B%E1%BA%A3n_v%E1%BA%BD_th%C3%A0nh_Bi%C3%AAn_H%C3%B2a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/9/9b/B%E1%BA%A3n_v%E1%BA%BD_th%C3%A0nh_B%E1%BA%AFc_Ninh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Ch%E1%BB%A3_B%E1%BA%AFc_Ninh.jpg/1280px-Ch%E1%BB%A3_B%E1%BA%AFc_Ninh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Ch%E1%BB%A3_C%E1%BA%A7u_%C4%90%C3%B4ng_Hoa_L%C6%B0_1.JPG/1280px-Ch%E1%BB%A3_C%E1%BA%A7u_%C4%90%C3%B4ng_Hoa_L%C6%B0_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Ch%E1%BB%A3_C%E1%BA%A7u_%C4%90%C3%B4ng_Hoa_L%C6%B0_2.JPG/1280px-Ch%E1%BB%A3_C%E1%BA%A7u_%C4%90%C3%B4ng_Hoa_L%C6%B0_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Ch%E1%BB%A3_C%E1%BA%A7u_%C4%90%C3%B4ng_Hoa_L%C6%B0_3.JPG/1280px-Ch%E1%BB%A3_C%E1%BA%A7u_%C4%90%C3%B4ng_Hoa_L%C6%B0_3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Ch%E1%BB%A3_C%E1%BA%A7u_%C4%90%C3%B4ng_Hoa_L%C6%B0_4.JPG/1280px-Ch%E1%BB%A3_C%E1%BA%A7u_%C4%90%C3%B4ng_Hoa_L%C6%B0_4.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "lamdong_osm_e4129961ac508bcd": {
+    "poi_id": "lamdong_osm_e4129961ac508bcd",
+    "name": "Chợ Lạc Nghiệp",
+    "category": "market",
+    "lat": 11.845398,
+    "lon": 108.599519,
+    "urls": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/1_max_dowman_arsenal_2025_%28cropped%29.jpg/1280px-1_max_dowman_arsenal_2025_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Arsenal_Football_Club_%2C_Emirates_stadium_12.jpg/1280px-Arsenal_Football_Club_%2C_Emirates_stadium_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Giggs%2C_Rooney_e_Berbatov_atacando_contra_o_Sunderland_em_2010_no_Boxing_Day.jpg/1280px-Giggs%2C_Rooney_e_Berbatov_atacando_contra_o_Sunderland_em_2010_no_Boxing_Day.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/GoldInvinciblesTrophy.jpg/1280px-GoldInvinciblesTrophy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Martynas_Isajevas.png/1280px-Martynas_Isajevas.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Premier_League_Trophy_at_Manchester%27s_National_Football_Museum_%28Ank_Kumar%29_01.jpg/1280px-Premier_League_Trophy_at_Manchester%27s_National_Football_Museum_%28Ank_Kumar%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Premier_League_Trophy_at_Manchester%27s_National_Football_Museum_%28Ank_Kumar%29_02.jpg/1280px-Premier_League_Trophy_at_Manchester%27s_National_Football_Museum_%28Ank_Kumar%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Premier_League_Trophy_at_Manchester%27s_National_Football_Museum_%28Ank_Kumar%29_03.jpg/1280px-Premier_League_Trophy_at_Manchester%27s_National_Football_Museum_%28Ank_Kumar%29_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "lamdong_osm_b17875e4c53c2f90": {
+    "poi_id": "lamdong_osm_b17875e4c53c2f90",
+    "name": "Chợ Mỹ Thành",
+    "category": "market",
+    "lat": 11.942622,
+    "lon": 108.428071,
+    "urls": [
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQPXxIupxR_KwNOsD_XzLWFTA6W6CbX6zNiG7LBy0-nbCZW5ldViH9XE6RcyoVNxQmkyNp4mc0WcEoiN10MIq98wtKHmchQD7lk2CYgzlFXEXqY3A9FR8KFvGvHQ1Xt8FSVBZcBdceificF0PA0FqoPSAFlSXO7LEBVsxAvQrIZpD5E?_nc_oc=AdqDL5KIl7ZhNim-5crX_nDUVdW33XOCmsOpBhrMgyTiYoEpZ9GV7RKb0YlXrsJ_gNReep72OMBCVkliMNwx2D8y&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=gp-7u1XXoZbw3UWZM9SD8g&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U9J9fitiYbc7NdfLTQsUL2DJwW4QgthLIXnRTWI2ttzLOXgHLKO-JJdVqoQwFSJEcsZA9XLLX_eeSPNkgLuRriGj2sXjIgyVgXo&oh=00_AQWkycZltOQ_DIW2uwcM2Zl-AyOha2t_YLoIRtPigO5sug&oe=6B52D6AB",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQPWiphjY_eiTs17xPpaQze6pjS_d0zhgfYdjPwy5W2ogzLURj-tsEWX69-ZyscnDsn2LY0C6Q_Xxo0DD88Pxiq1ftTsGT1v93nFhrDnEm7J7F_ctpBcjIucS8X7QGVdP14FeBvywNYR9E7fTuqWXW5qmL-yjVe9QzrK8YiZedNp0YQ?_nc_oc=AdrKmlJOam3_T3euH0To9dgFJCziLEyivOa2J4jGP_8udppmnzK6QpZ1MySd-jsy0iFcNeCqKrKK9VY5b93R5edG&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=gp-7u1XXoZbw3UWZM9SD8g&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=UxWjaAkQQo-bZzQs8cqkJDYBPF6S89G2TODKnZkdIBliAiquxbugi9VqjtZNCWN2A-VBQu6U8zQLOxHZj1IhpMOBNmoqdzAGRUc&oh=00_AQUYO8DR_1JqKhptOpBabogp9dcTewKSAf4SWgSsrchIcw&oe=6B52CAA6",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQNMrDe-KCxhA_p7w5xE2mNMCYkMwc3IYM2Mr0OSINh3VVqZ2ltwKzlA5pIaMmQspGSDnLYO_W7NqVJpRy79vWqMAkHJXzVhIqVFAoQ7wGmtHYsvny_eYX6HwgvbiLgfadF6BHYO79aNNkmAw8cGIGaJEMqb-pMvNtD8_aklnrkt4cA?_nc_oc=AdoYPkwOahkZADR2LQhe-Me6RrcvZb53nOrMS9SElrc0TzD15JW6aYuO7JEWq0c_7lx6YGHxOjtmu2aR1Ja9EFqe&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=gp-7u1XXoZbw3UWZM9SD8g&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U8BNJ1bp8N3_ieYbNUaWGOrosQeFq1s3uhTexTnlOiOzPirsF9fkvPCXxBt9huAwK_sQ7a8qH0lmJZ1LXfQBuKnHdZnMclb4OJA&oh=00_AQVZxu9ZXVhrZLOIm3HcMSZazXaxvd8Bvph8dLNMIc8dYg&oe=6B52D083",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQMI7xyQ2wsGULBSAMLFAgWAZjZor-VH9sibVU6nRPuQZ0pBpImbEN9dB8TN5gWHj4-MjQt7xBABx8BqXf1EvSzh_MKll3Qnrar-ZRuHMa9FAXY6uTbyu_SoZEaAMunGO-cKcyVU_PyLcG2jCRsd89VpHpvQBgQ6UKlLdhK6laWUyQ?_nc_oc=Adofl5Z5d-wxospLk7qfUHCH0SAR2tgmmHq64B00ayHlZlEMLdZVB-fQunsF5_Ryjz0qTLVWavibxpxV9Uulurrp&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=gp-7u1XXoZbw3UWZM9SD8g&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U36zw36AHHqDv2bUca-gU0-TxMdbGuOnkWoiUyWG1EENuND3b3x6E_oi0XGWWtpNKZcUQiX8hWze90TaXuOyoKQ-aiPQ_pLyXPQ&oh=00_AQXAboMt-1Sw0GO34mGtqU-EBRGH2x3czeIJiZb1huMtkg&oe=6B52EFEF"
+    ]
+  },
+  "lamdong_osm_ba396fb3dea01134": {
+    "poi_id": "lamdong_osm_ba396fb3dea01134",
+    "name": "Chợ Phan Chu Trinh",
+    "category": "market",
+    "lat": 11.947127,
+    "lon": 108.462943,
+    "urls": [
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQOX34R7gS30YKFUTcPyAPi9fzLcgviH1TeFWSUjafkUTWr_hU8h7qP_VCeyPtkS7Jw-7Le0nAcX6nv-1Mhts4gJMKXKzjiL6Gz9OM0_ApdhTkfrft2ikZdJ_BYnkeW6ciYOZc3_vxND-MWGSygPiLrhlXZx_knP1s_A54BlEw4p5cY?_nc_oc=AdpQmQ68QaE1SDszw5EDkyD9hBIUXMUDL0uZqniFhKOVRn0_KPIQwHoy12i8w-WMU_m0ShkZDr4ArQMr-M44VykU&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=PVL2kRm4lPNMqRtP0gjHvg&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U4k5445Uunlkp2DLaAC5-aUUjb7Ef1vjqPH3qnj0XHA-RHRPnqDzcIpccZQmYTcNNVj8OmcW3PkRywEjlBVz58170zP3ZcVepRE&oh=00_AQWmxqabtsGG8Cpa1B2z-7RR6cSVwRN7s9hPCl-m4Jg7Bw&oe=6B52E009",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQNu9EpRF6WThyjA4xXz0-SZJsHP5gz8JwvQKrlTslvFWr2z9xV2sWbxMvsVG0pkmWT_zcCU2grEfRbAiCJBqdzxuYzpk3dj8R4nnYw3rwLgWOOZ5GBiuyYKlY5BZrMDQtx8oHAuDAnroUzdKzFeQaHAm5PEr2YVDCTf_Jb6ypUCCGI?_nc_oc=Adph2wwoBc4saaa2-oCvr12ZcgUPhohQoST8c8ZGRp9G1xcICBvRHZSlzW5PQNWDxm7lllI0AmeM9Yd81G4PRtkM&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=PVL2kRm4lPNMqRtP0gjHvg&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U_vJGyHGlhLkKH4Z5PVikhAdxuSNVRwlfO2OfkMwnidOjvYoNcwUMpj-ScEYP2MLR3DW-81j815WSOitqYPLkJEARVw1RL6WMkY&oh=00_AQXNS5viK_G7Sbir0e7bb6BRkiZW_PSExZN6PRwYzX0yUA&oe=6B52F7A5",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQPfG85p53MeQqMqLi7BevRMbp0vUSFiqpEy7iWLpu9z23haHBL0-3oM_kfGrmGqyefD83eQKEiFrYRXBUzskoYGinA2rGi5PcgofLTOVgUuZ8K9IT9c6k52vmP6nrBsg-zvUTNjrg6qFFU-p769RA9OCT8U-z0vXuw8ovisDaUC4A?_nc_oc=AdpL_5H_Zeca694zPpIYMc4xOgugFSOOg10Ryyw-x_DSfFG6lPCO5Tgv5791hRSJf5TcXIQx0e3SpkNI3qSJBzuu&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=PVL2kRm4lPNMqRtP0gjHvg&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U5ttEELnLncQjuJHLBx-AhPFZEqsh0Wjikjkj8V4DNIDA2l_-ay32pJbqEpyJx4wr0cD2Bu_ccYI7v1U2GUm_rK1SlpGytymOXg&oh=00_AQVXFdyIiumcxcYfowpHKthEyew6NYIg4vgs_c3T-lEZDg&oe=6B52F485",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQPFn_b5mKCdMIeqE3fqoUlNc64qddE2Oy-9Yom9olsiozX9ZIlwT61BYKinGvkHwOR0G7SASII1houIKHvMBioNaPnFw-89WmQEiX3TkAbPbMMlbk7DrUEJ-2saOCOd7_xm13ka-E-T_ZwaF8J2yQVrsGoIJaPKreTFajiHwC9NmH4?_nc_oc=AdrcIqNOf3LfszRBsOHkT9eYSZEyH52JSpnc69_iZMdvvyhtYH2rVOVoHz7XtHBBgFOWrrQueQSQkDNyzK4hu5eI&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=PVL2kRm4lPNMqRtP0gjHvg&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U-AMzQQNbZ2UgVOiYlcuP4X0QFpCY0k2d9sqpzV74R1jAu_sMDiKvpB1hx_hdE3RJeV6k1bwdL-TUeX4oh8BPAK247Y7IKjtQ7g&oh=00_AQUMvGgzBGKhsebUHjLccapCgvloG6oovmEH-sfBbz3vJA&oe=6B52D1E5"
+    ]
+  },
+  "lamdong_osm_cc0713f41cffb0c5": {
+    "poi_id": "lamdong_osm_cc0713f41cffb0c5",
+    "name": "Chợ Thái Phiên",
+    "category": "market",
+    "lat": 11.968531,
+    "lon": 108.477044,
+    "urls": [
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQNEwns-oas6IHhWcJwyBtWUFMrEt-J6WxLPLtCrs0Os9n4yPdD2jHG-RgkJj7y_oXHbTPulxIXjT3nL54I3YMNcB-VyFad034pQ_aqKFhwsYQyAA503_eOuVJ31lE3iXEj2K23uyQ_Pb1aHSptp5erTeZyns90jRjt38isbGnsDaxw?_nc_oc=AdpBG5MMSW6roX_bBroxsSKBMpsBcgViEu8ZC9NCnyL4s5uYMBRTy21wL5T7CwQG9wIRaiX3y-BwKozxXDJofW3b&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=Q0XjPG2shoEB7BbuXcgYZA&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=UzvE7h11gw6Ml6sMijQ13AnxHOSwEWle1pcUtnSSFZJ9B9TMD5nELME3YlcY6S470t_iFcee6_Nej8u9aNQlZxGb25jhmDfr7_Q&oh=00_AQWUfTuauKpsrnGBhbZcgcRoZR6Ju-x5lvpk4BCQQSBo6A&oe=6B52D30C",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQNBKFSQrm-walbWG_RIxraydguL30bwnuf5JZLwmPk0s3KFIVR5gcYyQE5zlkB_xsD8hhR1F2uLpN6fi-Qv8Q9hzCOzES4nzAcJdDGBg7G0tX1JV0wNDswyJ2aoUMCh21mYeX2PjjE73xKtuAycWJKEFJ0MGB_n4Po2RBN9IuK7sQ?_nc_oc=AdqrwVq7MQKeW_vwDa0-wH4LTj7W3W4kM3zGec4U8A1UGFzmKLUItbQdyoj8KxKsgWpNJhuU9PIya16RVwt31CRI&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=Q0XjPG2shoEB7BbuXcgYZA&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=UxmupXxxCBjzeKCOL6c8gM2AW6S3dXOCS234ib61Sh9T0FzfeIIdARl7EqpGxCXgiRxHnLxsT89wsOOXKAu8czu0PC5W8ThHS6g&oh=00_AQUIsoWx5B9wrlEMdepeDduPNLtXNr5OLl8q8Y2ijyvVpw&oe=6B52E039",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQPjQPxbDtal1mZaoG-oeLFX7eq5Yl-R7favhqg6V9seNKwgn1sJ0LUMxnxscfbv0w71AOKhq9qAiIot8IBJ76wtP-_7gWkZRILUhdatg9Fs9c1NodK0unEt9TTMwcitcGwngjHynMmyV1AF1GudQqVeEndNLdtzKKcMz_ZwnIPPDb8?_nc_oc=Adp2vepYJMzG7T_wIMpUbJDEbbhaJ5XrrA1Ub86pR959rG4vBcSCPe-WCbJtRgU6zHKQIzBuQcE-xL4ebZa9JfUV&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=Q0XjPG2shoEB7BbuXcgYZA&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=UwqpXlCru_-N5MjGJ88n8ulNiySrJbTZMZeOm42KrNht4ZLCczrRVcyEpawmLCy1E8AyHBviiC4tEpvtt66Bl_R_8JFD1a4LOp8&oh=00_AQUnb_-iV0l7We7VnV62EWMFZisWpTmXqPuDek0HEonUMA&oe=6B52C70E",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQMAjh5DWbHlOM8w02jZtE1owX0JqY5rp26g4x9tZ33-izgBNdVaNNsvL8bYI2WoDecDBUsdhN1WFu17K9T6hwR3KEzozOAWujtn2LBTtA3A7zXzXUNQxrpuG1t1zIsguHre-_jCnZFH8_vGUwKyi0yggrqUS9RBNUANkb0LcmBjSg?_nc_oc=AdrULEGJt6EmuLRIm5AsNM1_ZP9_pG3cyej1sWk5Asg7kndP6N1fDKtUUL0gDgXpnWfXYK0sjF2Ru2DpFIZoWCUe&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=Q0XjPG2shoEB7BbuXcgYZA&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U6t_O0Xq779VUW99ZjnPwsnKU9SXJ7A2rZmzBo43BT4D-h_jhnTgnBnDJPAYxQWZ753SEvzsPmF7DNC-iiZZzugZ2mTxk2r9SzA&oh=00_AQWlLoo8Q_Pm2Bg5gc9SaDgS6uyMV0lwCqxRF06kXQ3fRg&oe=6B52CF53"
+    ]
+  },
+  "lamdong_osm_419c4990dadedf90": {
+    "poi_id": "lamdong_osm_419c4990dadedf90",
+    "name": "Chợ đêm Da Lat",
+    "category": "market",
+    "lat": 11.941808,
+    "lon": 108.437097,
+    "urls": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/20230318_132402_XIN_CHAO_1.jpg/1280px-20230318_132402_XIN_CHAO_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/20230318_132441_XIN_CHAO_2.jpg/1280px-20230318_132441_XIN_CHAO_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Female_ICE.jpg/1280px-Female_ICE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/IHNCA.jpg/1280px-IHNCA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Radio_universidad_managua.jpg/1280px-Radio_universidad_managua.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Tadeusza_Ko%C5%9Bciuszki_street_in_Katowice%2C_tram_no._46%2C_KTW_skyscraper_in_the_background%2C_AWF_Katowice_tram_stop%2C_February_2023.jpg/1280px-Tadeusza_Ko%C5%9Bciuszki_street_in_Katowice%2C_tram_no._46%2C_KTW_skyscraper_in_the_background%2C_AWF_Katowice_tram_stop%2C_February_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/c/c3/UCAE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/UCA_Biblioteca.jpg/1280px-UCA_Biblioteca.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "lamdong_osm_841d6449f6f4a9ea": {
+    "poi_id": "lamdong_osm_841d6449f6f4a9ea",
+    "name": "Công Viên Bùng Binh Đồng Nai",
+    "category": "park",
+    "lat": 11.542397,
+    "lon": 107.811074,
+    "urls": [
+      "https://upload.wikimedia.org/wikipedia/commons/6/6a/Tui_b%E1%BB%B1c_-%28.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    ]
+  },
+  "lamdong_osm_5ae1cb525af4436a": {
+    "poi_id": "lamdong_osm_5ae1cb525af4436a",
+    "name": "Công Viên Văn Hóa Di Linh",
+    "category": "park",
+    "lat": 11.579379,
+    "lon": 108.075418,
+    "urls": [
+      "https://upload.wikimedia.org/wikipedia/commons/9/9a/B%E1%BA%A3n_C%C3%B4ng_%C4%91%E1%BB%93ng_truy%E1%BB%81n_Kh%C3%A2m_sai_T%E1%BB%95ng_tr%E1%BA%A5n_B%E1%BA%AFc_th%C3%A0nh_k%C3%AA_khai_l%C3%AD_l%E1%BB%8Bch_quan_vi%C3%AAn_c%C3%B3_c%C3%B4ng_b%E1%BA%AFt_gi%E1%BA%B7c%2C_ng%C3%A0y_12_th%C3%A1ng_7_n%C4%83m_Gia_Long_5_%281806%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/B%E1%BA%A3n_d%E1%BB%A5_s%E1%BB%91_2_chu%E1%BA%A9n_l%E1%BA%ADp_6_ph%C6%B0%E1%BB%9Dng_trong_th%E1%BB%8B_x%C3%A3_%C4%90%C3%A0_L%E1%BA%A1t%2C_ng%C3%A0y_8_th%C3%A1ng_1_n%C4%83m_B%E1%BA%A3o_%C4%90%E1%BA%A1i_16_%281941%29.png/1280px-B%E1%BA%A3n_d%E1%BB%A5_s%E1%BB%91_2_chu%E1%BA%A9n_l%E1%BA%ADp_6_ph%C6%B0%E1%BB%9Dng_trong_th%E1%BB%8B_x%C3%A3_%C4%90%C3%A0_L%E1%BA%A1t%2C_ng%C3%A0y_8_th%C3%A1ng_1_n%C4%83m_B%E1%BA%A3o_%C4%90%E1%BA%A1i_16_%281941%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/f/ff/B%E1%BA%A3n_d%E1%BB%A5_s%E1%BB%91_2_chu%E1%BA%A9n_l%E1%BA%ADp_6_ph%C6%B0%E1%BB%9Dng_trong_th%E1%BB%8B_x%C3%A3_%C4%90%C3%A0_L%E1%BA%A1t%2C_ng%C3%A0y_8_th%C3%A1ng_1_n%C4%83m_B%E1%BA%A3o_%C4%90%E1%BA%A1i_16_%281941%29_-_Ti%E1%BA%BFng_Ph%C3%A1p_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/f/f7/B%E1%BA%A3n_d%E1%BB%A5_s%E1%BB%91_2_chu%E1%BA%A9n_l%E1%BA%ADp_6_ph%C6%B0%E1%BB%9Dng_trong_th%E1%BB%8B_x%C3%A3_%C4%90%C3%A0_L%E1%BA%A1t%2C_ng%C3%A0y_8_th%C3%A1ng_1_n%C4%83m_B%E1%BA%A3o_%C4%90%E1%BA%A1i_16_%281941%29_-_Ti%E1%BA%BFng_Ph%C3%A1p_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/2/23/B%E1%BA%A3n_d%E1%BB%A5_s%E1%BB%91_2_chu%E1%BA%A9n_l%E1%BA%ADp_6_ph%C6%B0%E1%BB%9Dng_trong_th%E1%BB%8B_x%C3%A3_%C4%90%C3%A0_L%E1%BA%A1t%2C_ng%C3%A0y_8_th%C3%A1ng_1_n%C4%83m_B%E1%BA%A3o_%C4%90%E1%BA%A1i_16_%281941%29_-_Ti%E1%BA%BFng_Vi%E1%BB%87t_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/4/4d/B%E1%BA%A3n_d%E1%BB%A5_s%E1%BB%91_2_chu%E1%BA%A9n_l%E1%BA%ADp_6_ph%C6%B0%E1%BB%9Dng_trong_th%E1%BB%8B_x%C3%A3_%C4%90%C3%A0_L%E1%BA%A1t%2C_ng%C3%A0y_8_th%C3%A1ng_1_n%C4%83m_B%E1%BA%A3o_%C4%90%E1%BA%A1i_16_%281941%29_-_Ti%E1%BA%BFng_Vi%E1%BB%87t_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/6/65/B%E1%BA%A3n_t%C6%B0_di_c%E1%BB%A7a_B%E1%BB%99_L%E1%BA%A1i_g%E1%BB%ADi_Quan_Vi%E1%BB%87n_C%C6%A1_m%E1%BA%ADt_k%C3%AA_khai_quan_ch%E1%BB%A9c_%C4%91%E1%BB%83_th%C6%B0%E1%BB%9Fng_ti%E1%BB%81n_m%E1%BB%ABng_t%E1%BA%BFt_Nguy%C3%AAn_%C4%91%C3%A1n%2C_ng%C3%A0y_10_th%C3%A1ng_12_n%C4%83m_%C4%90%E1%BB%93ng_Kh%C3%A1nh_3_%281888%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/2/2a/Ch%E1%BA%A7u_v%C4%83n_Th%C3%A1nh_b%C3%A0_C%E1%BA%A9m_Tr%C6%B0%E1%BB%9Bng.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    ]
+  },
+  "lamdong_osm_34b0f97e2cebbf0d": {
+    "poi_id": "lamdong_osm_34b0f97e2cebbf0d",
+    "name": "Công trường Cộng Hòa",
+    "category": "park",
+    "lat": 11.936769,
+    "lon": 108.43764,
+    "urls": [
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQMg2Kr2GYszcsv4fNApKPhv6fKndXGHgb7yAETS89TLKCt6LHjIywvvCXya9jkvqeA1kcBXxN_bYQTHfyV4F12UHjjegqtlYJbwBfxj_4V7Wn3VxkobWDtONqxz7deD5nr4ToER4O6Y9NwmgC9dwwp3iJS9heu_Avu0PSPtNZt_9w?_nc_oc=AdqBaza3QATHYrMpx3KGPPjt3euykDzK0CDyHrTfBYv_F5NBCR7viwKoS0nbWQ8xJImMbmpIGOWgeq97pPhZC80T&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=ycJoFhU2if432wfPWSN2bw&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=UxqzKDLQbkTKIih3BAiZLg6zQaO0sM0GH0JSVge3gl-HtM20XscaXYuLEPmctRS3LGu700fuizcUO4xLqafvL8Dv9xx3Q_p4J_0&oh=00_AQXdv6LXm8IglqUqe5nb4Q-9zLZWeavoLJRvsZ0SkKVvGw&oe=6B52D78C",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQP0REwpbmNyU2d5HKEi-86LTqjrbd5GHB3U5LUvNY3e0U2aDnFRac6QA0ui2RIXDsPLs6kOhSRYkEKRjLft4LPiFwsRZyLOCO7BjV98Hy0D_4yh66pJh7Jqnhxm_DS1Z9SEJGmc_Sh4f9-wJOjoMXATaFwahAB4xylqZM3CNtue9A?_nc_oc=Adri888VfIryYAE32O9X9umof9ttOMh2vTBumpBtWTvkppGnzkUL26Xnxvy-6AibyTtWgd_SaTy9h6x3CdU7UI0L&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=ycJoFhU2if432wfPWSN2bw&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U55RofZNsiB2-QKAD9wmKUj9i2DVbMXBJ7oIAonVDA0UV85_WUmpz8SrCc1FQYBP7JDTftaulo_oODuTaHgGdP13sL1NQJjemkQ&oh=00_AQU6giO-KF1pF4P0-PgxSmERH_k9RALD5uWcR5Tz71l5bA&oe=6B52C72A",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQO14Leazvi5R63YsSHj86H7bPk4eHgg3B-4kzq1vP92jgAAHPdLjFz8CAfNJL1vAQmIWMSFVRv-jSlNXUFObkiDzkCO1WgDhvTzsBxu4p-auDrp5IOq_YKO2B5xKC_fCLimpnsJnYFgcp1HoD_7WVb-IwLsrDAb0s0j4ByXGK63Ew?_nc_oc=Adp0shifktPiNO-Q35lsC18xLPz1yisq3f9eX4MnHfZRLGKbiwl2snrQvV4rAE7FSHpnMhqYofklr1vlra3SYaYr&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=ycJoFhU2if432wfPWSN2bw&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U0ubzYOHCOUoInhmRPeE61qsv1tEj85KLx6nbl9C63NrRd5pysCc2fVO3b0jVbBufaGBO1v0V3R-NPRXbJa2ehPPlf5GM91qHi8&oh=00_AQUMdhlYs8G13ctoxQlzrOKzc6cXxOsN1IBcMwuvJX8xVQ&oe=6B52EB68",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQPgiFQdYxGHzKmwk9YIfHKt_VcJAqKpRokncHZY0H-EmegN38TZ1GdQzRnHGhMZDBx3E53X-JeWkN7AMqexX3EkI1MHYMZXPNDhgNMF4nnKtJEpByxFPhT2FZqGQ5un8ueaNowqV3L7hGscmmRAaPRhm61aN0VEOEiDRKRX62ZXNFw?_nc_oc=Adr79o6RH90BgzIvZ-rEH5vgSLwfIbrcGSoiwypumQ7X6NQkDqVlBi1mVwecJBTXPUkW4_PZTRvCrl-Pa_CMyaIZ&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=ycJoFhU2if432wfPWSN2bw&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U3MsP00Ut7yO_8b15byXwvLEKJUMesFwVd1AlqKCJ8sLIecbSWJ2uuE8aG-Dpp_Xjr1eu6qWXnB9V9i4_JMLCM6jR8Ah86i0A5Q&oh=00_AQXpVOynx0nWJ2Y1yT4szH4WgbjDAB3wc3S_MBOD-A_tKQ&oe=6B52F38E"
+    ]
+  },
+  "lamdong_osm_673277c43b73314b": {
+    "poi_id": "lamdong_osm_673277c43b73314b",
+    "name": "Công viên Bảo Lâm",
+    "category": "park",
+    "lat": 11.628471,
+    "lon": 107.83735,
+    "urls": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/B%E1%BA%A3o_t%C3%A0ng_%C4%90%E1%BB%93ng_Th%C3%A1p.jpg/1280px-B%E1%BA%A3o_t%C3%A0ng_%C4%90%E1%BB%93ng_Th%C3%A1p.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/8/85/Chi%E1%BA%BFu_tho%C3%A1i_v%E1%BB%8B_c%E1%BB%A7a_B%E1%BA%A3o_%C4%90%E1%BA%A1i%2C_th%C3%A1ng_08-1945.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/C%C3%B4ng_Ty_TNHH_C%C3%A0n_Thanh.jpg/1280px-C%C3%B4ng_Ty_TNHH_C%C3%A0n_Thanh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/C%C3%B4ng_vi%C3%AAn_B%E1%BA%A3o_L%E1%BB%99c.jpg/1280px-C%C3%B4ng_vi%C3%AAn_B%E1%BA%A3o_L%E1%BB%99c.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/d/d5/Di%E1%BB%85n_v%C4%83n_c%E1%BB%A7a_%E1%BB%A6y_ban_nh%C3%A2n_d%C3%A2n_C%C3%A1ch_m%E1%BA%A1ng_Th%E1%BB%ABa_Thi%C3%AAn_v%E1%BB%81_vi%E1%BB%87c_thay_m%E1%BA%B7t_Ch%C3%ADnh_ph%E1%BB%A7_ch%E1%BA%A5p_nh%E1%BA%ADn_s%E1%BB%B1_tho%C3%A1i_v%E1%BB%8B_c%E1%BB%A7a_Vua_B%E1%BA%A3o_%C4%90%E1%BA%A1i_ng%C3%A0y_30-08-1945_do_%C4%91%E1%BB%93ng_ch%C3%AD_Tr%E1%BA%A7n_Huy_Li%E1%BB%87u_%C4%91%E1%BB%8Dc.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/5/5d/Nam-Tri%E1%BB%81u_Qu%E1%BB%91c-Ng%E1%BB%AF_C%C3%B4ng-B%C3%A1o_%28%E5%8D%97%E6%9C%9D%E5%9C%8B%E8%AA%9E%E5%85%AC%E5%A0%B1%29_s%E1%BB%91_8_%281938%29_-_D%C3%A2n_L%C3%A0m_B%C3%A1o.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/3/34/Order_of_Kim-B%E1%BB%99i_certificate_%28B%E1%BA%A3o_%C4%90%E1%BA%A1i_2%29_-_B%C3%B9i_Quang_Tu%E1%BA%A5n_%2818_April_2024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Th%C6%B0%E1%BB%A3ng_th%C6%B0_B%E1%BB%99_L%E1%BA%A1i_Nguy%E1%BB%85n_H%E1%BB%AFu_Th%E1%BA%ADn_ph%E1%BB%A5ng_th%C6%B0%E1%BB%A3ng_d%E1%BB%A5_v%E1%BB%81_vi%E1%BB%87c_ph%C3%A1i_quan_vi%C3%AAn_%C4%91%E1%BA%BFn_B%E1%BA%AFc_th%C3%A0nh_l%C3%A0m_c%C3%B4ng_v%E1%BB%A5_n%C4%83m_Minh_M%E1%BB%87nh_nguy%C3%AAn_ni%C3%AAn_%281820%29_01.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "lamdong_osm_43bc102e7e88137e": {
+    "poi_id": "lamdong_osm_43bc102e7e88137e",
+    "name": "Công viên Golf Valley",
+    "category": "park",
+    "lat": 11.946264,
+    "lon": 108.441688,
+    "urls": [
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQOMAiLWElYYNo8iq5XFvkHBCEwqfnDSw9zuzE3B0BtFowS1TlgR067HaIOakhpiBPNt7R7XIQw1bAOWh19Mwi3f0omYNVMrIKeevJNsZtLwKPtNEZseUQ6lvJL0d41avCsrgOVrn_rix6zMoXYhKJNPgXGpzwFi6X_9WoafFch85OI?_nc_oc=Adp7pSXAzRZan32GmMGIHSXflNSWPD73WDhp4MtO1aDWMWUCijwHlSbgxd4-3EToGD70GtNkfoOdVH_4hdkxZZ3v&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=MjsKU89OYsTMwMeUi-vtwQ&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U43xKAApojkqBADxtA0mQYZCdwiSWNBhYRUeYl49z59F8lCwy0HmhMKJMb0bTfaqrSZDsBVW2YD7i1wv_u2WR43lzJNvrf-zc7w&oh=00_AQVvfgJfRIHSXSO5OeMYVB75-X_9bIA6pzEKfLyx3HmIjg&oe=6B52D75A",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQPBqApzX5G0h3oKlC2FgpvtUamGHSG8wMt8L7rag9Qt6x3eujo8ZozXKEk7gcS0ki9mxW1DxlBC5ZUa-KyPeiCTB8cEOBkmHH869whPe-a9NXGKQH3gHlPAyD38Ddy0RNE_CkEPWcIsnYd8u9eHvWuZF0pPy9xxpCmDUaAw08lsqA?_nc_oc=AdpNDUHrFS19MU0qMlm6Ae6N_g0bRdYavnZMNiw9bIxJljOaNfchM71qv_w_SPRq1F7oY2bIzCB2b4YFS5iSP0Lj&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=MjsKU89OYsTMwMeUi-vtwQ&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U9thIjMNPCiAm6bYzI2448IFI9PGafwXBqIIEmRQJmgzaGo-nh9UHfxa4ICg8ISnUAusW69D4GlAovUZplFWVK2eM94JGvMd45E&oh=00_AQX33tKCvxCnaMCzNHFkywZzUDsN-76m3DRTYyRzFTuNlQ&oe=6B52CE00",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQPlBefmcxFrFwlQuhANqodRhuD3GFwkc26x9buaKztilHfkkyeHWSnxKkMYX7vrFAFbY-ToLKsS3M4TwEP-Q0Jwu4cGsSZ6NsuIz59DiBW-v0fyLoSJusU3RhIT4QewToTD6Ik_he_NFSjWBlQ-G7xrXu75vRnCNobiClIf5cxfwKo?_nc_oc=Adr0855uShcfNOxuB_ULbxzMSkVegJKRY0A1Cz3KZnk4sXGuwysrfqMPK6j2pcKh92PtCeAYSL97NCXcJeqW7mPr&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=MjsKU89OYsTMwMeUi-vtwQ&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=Uzw0CQVmAMVL6gU3MfTAGhcrDJAjJ717dwHfc5U4YYfOlN_ZRPfVE65YKPibXhLh6MM3i9fwXBBFMsKzQLmjUIg4PFHzPjIF7Ns&oh=00_AQX9QVjWy9jnplCkls71EqsozBrDOF58IwXeIcwsri6yiA&oe=6B52CE53",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQN_XRi-5vXyThh7bpXopMHsKgP-e1id39fL-kjChfcrNZhiSxu3wRZZkpTPeTg4MXnwFtA8Mn86oeYDJ3spO2VbleE8Vs22V74gYTPSVCiqDi6UlxHFh7OhMYQ2f0kQPaa-XTPu9J3Ae-GYs2kYqxoCFUwcP4VCq8dzpMdcBRhjMA?_nc_oc=Adpa2tH-dIVECZGWU19blnpIxMDBLX03_vE-QuX3nzDmAn4rrEQS6WJfqSpVZlP0qUy2CTUjwrZVt-r8e6fPSZLC&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=MjsKU89OYsTMwMeUi-vtwQ&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U9jjK2TDI8pvLhJrGJLCshnauyf2HC_k2QyLKtpaY6mMVBYsUttn9NAW_PIZJL1y3tPrF5RhYH-85LfoeKdbHJS99DRSEer83jg&oh=00_AQXh6Er8h1e4rT37JVdZ2PKojQX9W6i17HDNawPIRXt8jA&oe=6B52D3B3"
+    ]
+  },
+  "lamdong_osm_eb66efa0b3958ae3": {
+    "poi_id": "lamdong_osm_eb66efa0b3958ae3",
+    "name": "Công viên Nguyễn Lương Bằng",
+    "category": "park",
+    "lat": 11.95179,
+    "lon": 108.436181,
+    "urls": [
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQMocC2dA5ShQ_yUaMBKOm_doeJVh6grqVHYbgCrg9xcIhsVqvs6ydqnoKPszAiwuzLVfqeXNhbQW6lXkC8qYqxTfFmR31ZdgDoGg4kXA8VGPi58oVmG7TKGS4A4qYHJs-VYdWlF4tGjw-QexD8x8MMSy_Bbso-DPqTwjBL5f1do5Q?_nc_oc=AdoCIs_55-YNl6S_b6NZIPsZ5oK_l8EoX3Qhv7mZlfZJQb1GOOKo5KYGL6_WHK6GLAao7OrSnjbuosKvwkLaL9QN&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=b0RngPB_9MvJz8iOTTN_aw&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U5nqWBBlF_Vy8ZJ7wnEt2U6w7K3unb38_MkjWp-0oknpYmwtpwSG5S1MfOn2keM8ZVLqNWK6M98iWMbBcaffDBhkaMaYWPeiAVM&oh=00_AQXVGbMqhJ2w3-CUOjQuIWnNZFibT0p7Uth8yOEiOs6ghg&oe=6B52CFBE",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQMfvHE-LvgXRhYLriqLLsAxpzUIO63knOAPtsPbB_nkFOkTMqeieQ_y2hpGFYUJWGlZRFJ8rU8rfvYFjgAU9FgpAy5CT8XbOLV6KwcY6tguy-8puoAM07p6mnAw1VM3aRfxK7l0HwN_8M4PeonJ3CR8jcDMBlCpu3zJ7cOcNFkYDg?_nc_oc=AdostyznJfB_wYt6svfIU2sLI3PxfjyjpU35fwYiUZNRskG4qoR-JLC99BEdnTQnw3Mom5OqcKSS5USX-z_dv0mb&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=b0RngPB_9MvJz8iOTTN_aw&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U_qMOBuw7jKpQaw9vlyV5Bs9z3LgrYIsCTrbeki1VmyEyh0_T8Z6mgom7kerd5b2NxpuE0AAHMHk7E0V_P8EtzW2q4wyWrgveBg&oh=00_AQXE-CLqpanr9Qf5a5SHztfcv_h8TzoyTXb2Vuok2jQbfA&oe=6B52F197",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQN7ZXBw6_-dlIhNriEEvaKhxOeM4Q-bmExJWpVAD79M4d2DXKYfPK85G1GqeFSZ8Ocj37maufMv-8i2nHvISHfrxlnPbju0TikXH5sEbW6z4zSgTltIvhVrSmAJi744X31aFlTgqwVIecPnQ_QNEU7PFvBGGK0A1wG0eOSHsW-iGhM?_nc_oc=Adqq7A3qpKLgnO1CxE6W210heNLwTTLJp2FBxmOdT-6G5okHYRSPDg7Rgcgl1gKaZ4m49tMYXhVQR6WeUvfakcDA&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=b0RngPB_9MvJz8iOTTN_aw&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U6KReP3W1akH4OxmQ_f-L-FfcXGyBH5CbQGvE1CzAMVdVnfSlV-UMZrAxhYGJ0ZRviHA8QdArQlH_xamjtlGQdoItoRVUfjxbh0&oh=00_AQX3sdzr0qksVtRqf1wtZcpxe02WlBj4XbRzAVFJp5z_0w&oe=6B52CC27",
+      "https://scontent.fsgn5-1.fna.fbcdn.net/m1/v/t6/AQOYjhHJrxFh0dqcP0ZqrCF5piLoGTRBfHEdLuXFml4yRdfkvRNIcWMewZnkRi__tPuihFQDvID_nitfLJgoaV6C0txqfP7yCE8O94ZHkbK3ldsKvzUgeE9BP8BpJBZeiC7xzul3OWqc3eBB0R7mnmlGREw7LD6JdP7uLnfFge9RvQ?_nc_oc=Adov6_34yDqq3qzOXqzA7p9o4ynDZVkqr7waMzSWyAS2vPS0whVQL7F5djVxF6TnkUxkniTeePtOLsp1bjmnQ1u3&_nc_sid=49dc0d&_nc_ht=scontent.fsgn5-1.fna.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=b0RngPB_9MvJz8iOTTN_aw&edm=AOnQwmMEAAAA&_nc_zt=14&_nc_enc=U22Kz0AOFFpisSPs8PA1PObK_gu7rrPADqaHe30-w7NWWZSg23Jt6gwWj5BCkHQCgKERc5BhnhL-8HlRRiJ5FqhKTg19bBhqzys&oh=00_AQXqlcHCVICvpLJpGp2lQYrQSVRciVti-jyFl_EBWAy2OQ&oe=6B52C1CC"
+    ]
+  }
+}

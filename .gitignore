@@ -10,6 +10,8 @@ __pycache__/
 # PyTorch & HuggingFace Models / Cache
 .cache/
 *.pth
+weights/places365/*.pt
+data/poi_v2/*/*.npy
 *.safetensors
 *.bin
 
@@ -23,3 +25,20 @@ Thumbs.db
 demo_map.html
 temp_*
 *.log
+
+# Environment secrets & local HCMC training caches
+.env
+.env.*
+!.env.example
+data/hcmc_v1/*.npy
+weights/geoclip_hcmc/*.pth
+weights/geoclip_hcmc/*.npy
+weights/geoclip_hcmc/*.zip
+training/**/*.jpg
+training/**/*.png
+training/**/*.npy
+training/*.zip
+data/hcmc_v1/clip_cache/
+
+# Raw crawl metadata too large for GitHub (>100 MB), regenerable by training/collect_*
+training/data_meta/hcmc_mapillary_v3_raw.csv

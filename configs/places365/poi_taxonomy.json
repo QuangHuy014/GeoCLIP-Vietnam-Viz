@@ -1,0 +1,350 @@
+{
+  "taxonomy_version": "poi_taxonomy_v2.0",
+  "description": "Explicit 48-to-normalized category mapping for data/vietnam_landmarks.csv",
+  "parent_groups": {
+    "food_drink": ["cafe", "restaurant", "fast_food"],
+    "lodging": ["hotel_or_resort", "hotel", "resort", "hostel", "homestay"],
+    "culture": ["religious", "museum", "cultural_center", "architecture", "landmark", "public_space"],
+    "nature_recreation": ["attraction", "viewpoint", "nature", "park", "entertainment"],
+    "commerce": ["market"],
+    "other": ["other", "unknown"]
+  },
+  "mappings": {
+    "Nhà hàng ẩm thực": {
+      "category": "restaurant",
+      "category_group": "food_drink",
+      "category_label_en": "restaurant",
+      "category_label_vi": "Nhà hàng ẩm thực",
+      "ambiguity_note": "Direct food_drink mapping"
+    },
+    "Quán Cà phê / Check-in": {
+      "category": "cafe",
+      "category_group": "food_drink",
+      "category_label_en": "coffee shop or cafe",
+      "category_label_vi": "Quán cà phê",
+      "ambiguity_note": "Includes check-in cafes; keep raw label for nuance"
+    },
+    "Khách sạn / Nghỉ dưỡng": {
+      "category": "hotel_or_resort",
+      "category_group": "lodging",
+      "category_label_en": "hotel or resort accommodation",
+      "category_label_vi": "Khách sạn / Nghỉ dưỡng",
+      "ambiguity_note": "Ambiguous lodging; do NOT infer verified resort"
+    },
+    "Di tích tôn giáo / Chùa / Đền": {
+      "category": "religious",
+      "category_group": "culture",
+      "category_label_en": "temple, pagoda, or religious site",
+      "category_label_vi": "Di tích tôn giáo",
+      "ambiguity_note": "Direct religious site mapping"
+    },
+    "Homestay du lịch": {
+      "category": "homestay",
+      "category_group": "lodging",
+      "category_label_en": "homestay or guesthouse",
+      "category_label_vi": "Homestay",
+      "ambiguity_note": "Direct homestay mapping"
+    },
+    "Điểm tham quan du lịch": {
+      "category": "attraction",
+      "category_group": "nature_recreation",
+      "category_label_en": "tourist attraction",
+      "category_label_vi": "Điểm tham quan du lịch",
+      "ambiguity_note": "Broad tourist attraction"
+    },
+    "Điểm ngắm cảnh thiên nhiên": {
+      "category": "viewpoint",
+      "category_group": "nature_recreation",
+      "category_label_en": "scenic viewpoint",
+      "category_label_vi": "Điểm ngắm cảnh thiên nhiên",
+      "ambiguity_note": "Scenic viewpoint / nature"
+    },
+    "Chợ truyền thống": {
+      "category": "market",
+      "category_group": "commerce",
+      "category_label_en": "traditional market",
+      "category_label_vi": "Chợ truyền thống",
+      "ambiguity_note": "Direct market mapping"
+    },
+    "Trung tâm văn hóa": {
+      "category": "cultural_center",
+      "category_group": "culture",
+      "category_label_en": "cultural center",
+      "category_label_vi": "Trung tâm văn hóa",
+      "ambiguity_note": "Direct cultural center mapping"
+    },
+    "Bảo tàng văn hóa": {
+      "category": "museum",
+      "category_group": "culture",
+      "category_label_en": "cultural museum",
+      "category_label_vi": "Bảo tàng",
+      "ambiguity_note": "Direct museum mapping"
+    },
+    "Rạp chiếu phim": {
+      "category": "entertainment",
+      "category_group": "nature_recreation",
+      "category_label_en": "cinema or movie theater",
+      "category_label_vi": "Rạp chiếu phim",
+      "ambiguity_note": "Entertainment venue"
+    },
+    "Nhà hát nghệ thuật": {
+      "category": "cultural_center",
+      "category_group": "culture",
+      "category_label_en": "performing arts theater",
+      "category_label_vi": "Nhà hát nghệ thuật",
+      "ambiguity_note": "Mapped to cultural_center"
+    },
+    "Danh lam thắng cảnh": {
+      "category": "landmark",
+      "category_group": "culture",
+      "category_label_en": "famous landmark and scenic spot",
+      "category_label_vi": "Danh lam thắng cảnh",
+      "ambiguity_note": "Iconic landmark"
+    },
+    "Công viên giải trí": {
+      "category": "entertainment",
+      "category_group": "nature_recreation",
+      "category_label_en": "amusement park",
+      "category_label_vi": "Công viên giải trí",
+      "ambiguity_note": "Amusement/theme park (not urban nature park)"
+    },
+    "Di tích lịch sử": {
+      "category": "landmark",
+      "category_group": "culture",
+      "category_label_en": "historical monument",
+      "category_label_vi": "Di tích lịch sử",
+      "ambiguity_note": "Historical landmark"
+    },
+    "Di tích tôn giáo": {
+      "category": "religious",
+      "category_group": "culture",
+      "category_label_en": "religious heritage site",
+      "category_label_vi": "Di tích tôn giáo",
+      "ambiguity_note": "Direct religious site mapping"
+    },
+    "Du lịch tâm linh": {
+      "category": "religious",
+      "category_group": "culture",
+      "category_label_en": "spiritual temple or pilgrimage site",
+      "category_label_vi": "Du lịch tâm linh",
+      "ambiguity_note": "Mapped to religious"
+    },
+    "Thủy cung": {
+      "category": "entertainment",
+      "category_group": "nature_recreation",
+      "category_label_en": "aquarium",
+      "category_label_vi": "Thủy cung",
+      "ambiguity_note": "Mapped to entertainment"
+    },
+    "Tòa nhà chọc trời": {
+      "category": "architecture",
+      "category_group": "culture",
+      "category_label_en": "skyscraper or modern tower",
+      "category_label_vi": "Tòa nhà chọc trời",
+      "ambiguity_note": "Modern architectural landmark"
+    },
+    "Kiến trúc cổ": {
+      "category": "architecture",
+      "category_group": "culture",
+      "category_label_en": "historic architecture building",
+      "category_label_vi": "Kiến trúc cổ",
+      "ambiguity_note": "Historic architecture"
+    },
+    "Cầu biểu tượng": {
+      "category": "landmark",
+      "category_group": "culture",
+      "category_label_en": "iconic bridge landmark",
+      "category_label_vi": "Cầu biểu tượng",
+      "ambiguity_note": "Bridge landmark"
+    },
+    "Điểm du lịch": {
+      "category": "attraction",
+      "category_group": "nature_recreation",
+      "category_label_en": "tourist attraction",
+      "category_label_vi": "Điểm du lịch",
+      "ambiguity_note": "Broad tourist attraction"
+    },
+    "Di sản văn hóa": {
+      "category": "landmark",
+      "category_group": "culture",
+      "category_label_en": "cultural heritage site",
+      "category_label_vi": "Di sản văn hóa",
+      "ambiguity_note": "Cultural heritage landmark"
+    },
+    "Thác nước thiên nhiên": {
+      "category": "nature",
+      "category_group": "nature_recreation",
+      "category_label_en": "natural waterfall",
+      "category_label_vi": "Thác nước thiên nhiên",
+      "ambiguity_note": "Natural waterfall"
+    },
+    "Văn hóa dân tộc": {
+      "category": "cultural_center",
+      "category_group": "culture",
+      "category_label_en": "ethnic cultural village or site",
+      "category_label_vi": "Văn hóa dân tộc",
+      "ambiguity_note": "Cultural heritage / center"
+    },
+    "Di sản thiên nhiên": {
+      "category": "nature",
+      "category_group": "nature_recreation",
+      "category_label_en": "natural heritage site",
+      "category_label_vi": "Di sản thiên nhiên",
+      "ambiguity_note": "Natural heritage"
+    },
+    "Chủ quyền biển đảo": {
+      "category": "landmark",
+      "category_group": "culture",
+      "category_label_en": "island sovereignty landmark",
+      "category_label_vi": "Chủ quyền biển đảo",
+      "ambiguity_note": "Geographic/sovereignty landmark"
+    },
+    "Vườn thú / Sinh thái": {
+      "category": "park",
+      "category_group": "nature_recreation",
+      "category_label_en": "zoo and botanical park",
+      "category_label_vi": "Vườn thú / Sinh thái",
+      "ambiguity_note": "Zoo / botanical park"
+    },
+    "Không gian công cộng": {
+      "category": "public_space",
+      "category_group": "culture",
+      "category_label_en": "public square or walking street",
+      "category_label_vi": "Không gian công cộng",
+      "ambiguity_note": "Public square / pedestrian street"
+    },
+    "Bảo tàng lịch sử": {
+      "category": "museum",
+      "category_group": "culture",
+      "category_label_en": "history museum",
+      "category_label_vi": "Bảo tàng lịch sử",
+      "ambiguity_note": "Direct museum mapping"
+    },
+    "Kiến trúc nghệ thuật": {
+      "category": "architecture",
+      "category_group": "culture",
+      "category_label_en": "artistic architecture building",
+      "category_label_vi": "Kiến trúc nghệ thuật",
+      "ambiguity_note": "Architectural landmark"
+    },
+    "Quần thể di tích": {
+      "category": "landmark",
+      "category_group": "culture",
+      "category_label_en": "historic monument complex",
+      "category_label_vi": "Quần thể di tích",
+      "ambiguity_note": "Monument complex"
+    },
+    "Cảnh quan địa chất": {
+      "category": "nature",
+      "category_group": "nature_recreation",
+      "category_label_en": "geological landscape",
+      "category_label_vi": "Cảnh quan địa chất",
+      "ambiguity_note": "Natural geological site"
+    },
+    "Kiến trúc tôn giáo": {
+      "category": "religious",
+      "category_group": "culture",
+      "category_label_en": "religious architecture",
+      "category_label_vi": "Kiến trúc tôn giáo",
+      "ambiguity_note": "Religious architecture"
+    },
+    "Di sản kép UNESCO": {
+      "category": "landmark",
+      "category_group": "culture",
+      "category_label_en": "UNESCO mixed heritage site",
+      "category_label_vi": "Di sản kép UNESCO",
+      "ambiguity_note": "Heritage landmark"
+    },
+    "Cảnh quan nông nghiệp": {
+      "category": "nature",
+      "category_group": "nature_recreation",
+      "category_label_en": "agricultural terraced landscape",
+      "category_label_vi": "Cảnh quan nông nghiệp",
+      "ambiguity_note": "Rural/agricultural landscape"
+    },
+    "Kỳ quan thiên nhiên": {
+      "category": "nature",
+      "category_group": "nature_recreation",
+      "category_label_en": "natural wonder",
+      "category_label_vi": "Kỳ quan thiên nhiên",
+      "ambiguity_note": "Natural wonder"
+    },
+    "Di tích văn hóa": {
+      "category": "landmark",
+      "category_group": "culture",
+      "category_label_en": "cultural heritage monument",
+      "category_label_vi": "Di tích văn hóa",
+      "ambiguity_note": "Cultural monument"
+    },
+    "Khu vui chơi giải trí": {
+      "category": "entertainment",
+      "category_group": "nature_recreation",
+      "category_label_en": "entertainment and recreation complex",
+      "category_label_vi": "Khu vui chơi giải trí",
+      "ambiguity_note": "Entertainment complex"
+    },
+    "Cảnh quan thiên nhiên": {
+      "category": "nature",
+      "category_group": "nature_recreation",
+      "category_label_en": "natural landscape",
+      "category_label_vi": "Cảnh quan thiên nhiên",
+      "ambiguity_note": "Natural landscape"
+    },
+    "Kiến trúc hàng hải": {
+      "category": "architecture",
+      "category_group": "culture",
+      "category_label_en": "historic lighthouse and maritime architecture",
+      "category_label_vi": "Kiến trúc hàng hải",
+      "ambiguity_note": "Maritime architecture"
+    },
+    "Kỳ quan địa chất": {
+      "category": "nature",
+      "category_group": "nature_recreation",
+      "category_label_en": "geological natural wonder",
+      "category_label_vi": "Kỳ quan địa chất",
+      "ambiguity_note": "Geological wonder"
+    },
+    "Văn hóa sông nước": {
+      "category": "market",
+      "category_group": "commerce",
+      "category_label_en": "floating market and river culture",
+      "category_label_vi": "Văn hóa sông nước",
+      "ambiguity_note": "Floating market / river culture"
+    },
+    "Du lịch sinh thái": {
+      "category": "nature",
+      "category_group": "nature_recreation",
+      "category_label_en": "ecotourism nature area",
+      "category_label_vi": "Du lịch sinh thái",
+      "ambiguity_note": "Ecotourism nature site"
+    },
+    "Địa danh địa lý": {
+      "category": "landmark",
+      "category_group": "culture",
+      "category_label_en": "geographic landmark",
+      "category_label_vi": "Địa danh địa lý",
+      "ambiguity_note": "Geographic landmark"
+    },
+    "Bãi biển nghỉ dưỡng": {
+      "category": "nature",
+      "category_group": "nature_recreation",
+      "category_label_en": "scenic beach",
+      "category_label_vi": "Bãi biển nghỉ dưỡng",
+      "ambiguity_note": "Beach (do not infer resort property)"
+    },
+    "Khu giải trí": {
+      "category": "entertainment",
+      "category_group": "nature_recreation",
+      "category_label_en": "recreation and entertainment park",
+      "category_label_vi": "Khu giải trí",
+      "ambiguity_note": "Entertainment venue"
+    },
+    "Tượng đài tôn giáo": {
+      "category": "religious",
+      "category_group": "culture",
+      "category_label_en": "religious statue monument",
+      "category_label_vi": "Tượng đài tôn giáo",
+      "ambiguity_note": "Religious monument"
+    }
+  }
+}

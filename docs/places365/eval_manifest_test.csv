@@ -1,0 +1,153 @@
+eval_id,file_reference,group_id,catalog_membership,known_poi_id,recognizable,gt_category,gt_region,gt_lat,gt_lon,source_note
+TST_001,images/IMG_0179.jpg,grp_amb_park_02,ambiguous,,false,park,UNRESOLVED,,,wikimedia:CC BY 2.0
+TST_002,images/IMG_0180.jpg,grp_amb_park_02,ambiguous,,false,park,UNRESOLVED,,,wikimedia:CC BY 2.0
+TST_003,images/IMG_0181.jpg,grp_amb_park_02,ambiguous,,false,park,UNRESOLVED,,,wikimedia:CC BY-SA 4.0
+TST_004,images/IMG_0182.jpg,grp_amb_park_02,ambiguous,,false,park,UNRESOLVED,,,wikimedia:CC BY 2.0
+TST_005,images/IMG_0154.jpg,grp_amb_nature_01,ambiguous,,false,nature,Lào Cai,,,wikimedia:CC BY 4.0
+TST_006,images/IMG_0155.jpg,grp_amb_nature_01,ambiguous,,false,nature,Lào Cai,,,wikimedia:CC BY 4.0
+TST_007,images/IMG_0156.jpg,grp_amb_nature_01,ambiguous,,false,nature,Lào Cai,,,wikimedia:CC0
+TST_008,images/IMG_0091.jpg,grp_amb_rest_03,ambiguous,,false,restaurant,UNRESOLVED,,,wikimedia:CC BY-SA 4.0
+TST_009,images/IMG_0092.jpg,grp_amb_rest_03,ambiguous,,false,restaurant,UNRESOLVED,,,wikimedia:CC BY 2.5
+TST_010,images/IMG_0093.jpg,grp_amb_rest_03,ambiguous,,false,restaurant,UNRESOLVED,,,wikimedia:CC BY-SA 4.0
+TST_011,images/IMG_0094.jpg,grp_amb_rest_03,ambiguous,,false,restaurant,UNRESOLVED,,,wikimedia:CC BY-SA 4.0
+TST_012,images/IMG_0143.jpg,grp_amb_phuclong,ambiguous,,false,cafe,UNRESOLVED,,,wikimedia:CC0
+TST_013,images/IMG_0095.jpg,grp_amb_rest_05,ambiguous,,false,restaurant,UNRESOLVED,,,wikimedia:CC BY-SA 4.0
+TST_014,images/IMG_0096.jpg,grp_amb_rest_05,ambiguous,,false,restaurant,UNRESOLVED,,,wikimedia:CC0
+TST_015,images/IMG_0097.jpg,grp_amb_rest_05,ambiguous,,false,restaurant,UNRESOLVED,,,wikimedia:CC0
+TST_016,images/IMG_0103.jpg,grp_amb_hotel_02,ambiguous,,false,hotel_or_resort,UNRESOLVED,,,wikimedia:CC BY-SA 4.0
+TST_017,images/IMG_0104.jpg,grp_amb_hotel_02,ambiguous,,false,hotel_or_resort,UNRESOLVED,,,wikimedia:CC BY-SA 4.0
+TST_018,images/IMG_0105.jpg,grp_amb_hotel_02,ambiguous,,false,hotel_or_resort,UNRESOLVED,,,wikimedia:CC BY-SA 4.0
+TST_019,images/IMG_0106.jpg,grp_amb_hotel_02,ambiguous,,false,hotel_or_resort,UNRESOLVED,,,wikimedia:CC BY-SA 4.0
+TST_020,images/IMG_0207.jpg,grp_amb_cafe_13,ambiguous,,false,cafe,UNRESOLVED,,,wikimedia:CC BY-SA 4.0
+TST_021,images/IMG_0208.jpg,grp_amb_cafe_13,ambiguous,,false,cafe,UNRESOLVED,,,wikimedia:CC BY 2.0
+TST_022,images/IMG_0209.jpg,grp_amb_cafe_13,ambiguous,,false,cafe,UNRESOLVED,,,wikimedia:CC0
+TST_023,images/IMG_0210.jpg,grp_amb_cafe_13,ambiguous,,false,cafe,UNRESOLVED,,,wikimedia:CC0
+TST_024,images/IMG_0211.jpg,grp_amb_cafe_13,ambiguous,,false,cafe,UNRESOLVED,,,wikimedia:CC0
+TST_025,images/IMG_0099.jpg,grp_amb_hotel_01,ambiguous,,false,hotel_or_resort,UNRESOLVED,,,wikimedia:CC BY-SA 4.0
+TST_026,images/IMG_0100.jpg,grp_amb_hotel_01,ambiguous,,false,hotel_or_resort,UNRESOLVED,,,wikimedia:CC BY-SA 4.0
+TST_027,images/IMG_0101.jpg,grp_amb_hotel_01,ambiguous,,false,hotel_or_resort,UNRESOLVED,,,wikimedia:CC BY 2.0
+TST_028,images/IMG_0102.jpg,grp_amb_hotel_01,ambiguous,,false,hotel_or_resort,UNRESOLVED,,,wikimedia:CC BY-SA 4.0
+TST_029,images/IMG_0145.jpg,grp_amb_cafe_04,ambiguous,,false,cafe,UNRESOLVED,,,wikimedia:CC BY-SA 4.0
+TST_030,images/IMG_0146.jpg,grp_amb_cafe_04,ambiguous,,false,cafe,UNRESOLVED,,,wikimedia:CC BY-SA 4.0
+TST_031,images/IMG_0147.jpg,grp_amb_cafe_04,ambiguous,,false,cafe,UNRESOLVED,,,wikimedia:CC BY-SA 4.0
+TST_032,images/IMG_0148.jpg,grp_amb_cafe_04,ambiguous,,false,cafe,UNRESOLVED,,,wikimedia:CC BY-SA 4.0
+TST_033,images/IMG_0202.jpg,grp_amb_cafe_12,ambiguous,,false,cafe,UNRESOLVED,,,wikimedia:CC BY-SA 4.0
+TST_034,images/IMG_0203.jpg,grp_amb_cafe_12,ambiguous,,false,cafe,UNRESOLVED,,,wikimedia:CC BY-SA 2.0
+TST_035,images/IMG_0204.jpg,grp_amb_cafe_12,ambiguous,,false,cafe,UNRESOLVED,,,wikimedia:CC BY-SA 2.0
+TST_036,images/IMG_0205.jpg,grp_amb_cafe_12,ambiguous,,false,cafe,UNRESOLVED,,,wikimedia:CC BY-SA 4.0
+TST_037,images/IMG_0206.jpg,grp_amb_cafe_12,ambiguous,,false,cafe,UNRESOLVED,,,wikimedia:CC BY-SA 4.0
+TST_038,images/IMG_0020.jpg,grp_amb_rest_02,ambiguous,,false,restaurant,UNRESOLVED,,,wikimedia:CC BY-SA 4.0
+TST_039,images/IMG_0021.jpg,grp_amb_rest_02,ambiguous,,false,restaurant,UNRESOLVED,,,wikimedia:CC BY-SA 4.0
+TST_040,images/IMG_0022.jpg,grp_amb_rest_02,ambiguous,,false,restaurant,UNRESOLVED,,,wikimedia:CC BY 4.0
+TST_041,images/IMG_0023.jpg,grp_amb_rest_02,ambiguous,,false,restaurant,UNRESOLVED,,,wikimedia:CC BY 2.0
+TST_042,images/IMG_0071.jpg,grp_hcm_landmark81,in_catalog,vnp2_3ec262e6d7603ef2,true,architecture,TP. Hồ Chí Minh,10.795021,106.721542,wikimedia:CC0
+TST_043,images/IMG_0072.jpg,grp_hcm_landmark81,in_catalog,vnp2_3ec262e6d7603ef2,true,architecture,TP. Hồ Chí Minh,10.795021,106.721542,wikimedia:CC BY 2.0
+TST_044,images/IMG_0060.jpg,grp_danang_dragon,in_catalog,vnp2_f572f5fd20d981e1,true,landmark,Đà Nẵng,16.061073,108.227225,wikimedia:CC0
+TST_045,images/IMG_0061.jpg,grp_danang_dragon,in_catalog,vnp2_f572f5fd20d981e1,true,landmark,Đà Nẵng,16.061073,108.227225,wikimedia:CC BY 2.0
+TST_046,images/IMG_0010.jpg,grp_lamdong_xuanhuong,in_catalog,vnp2_874631824704e155,true,landmark,Lâm Đồng,11.940582,108.445391,wikimedia:CC BY 4.0
+TST_047,images/IMG_0011.jpg,grp_lamdong_xuanhuong,in_catalog,vnp2_874631824704e155,true,landmark,Lâm Đồng,11.940582,108.445391,wikimedia:CC BY-SA 2.0
+TST_048,images/IMG_0068.jpg,grp_phuyen_ganhdadia,in_catalog,vnp2_c90dfd0b6911a945,true,nature,Phú Yên,13.354382,109.294382,wikimedia:CC BY 2.0
+TST_049,images/IMG_0069.jpg,grp_phuyen_ganhdadia,in_catalog,vnp2_c90dfd0b6911a945,true,nature,Phú Yên,13.354382,109.294382,wikimedia:CC BY-SA 2.0
+TST_050,images/IMG_0127.jpg,grp_quangnam_hoian,in_catalog,vnp2_cf28c86ad1badde9,true,landmark,Quảng Nam,15.880058,108.338047,wikimedia:CC BY-SA 4.0
+TST_051,images/IMG_0128.jpg,grp_quangnam_hoian,in_catalog,vnp2_cf28c86ad1badde9,true,landmark,Quảng Nam,15.880058,108.338047,wikimedia:CC BY-SA 4.0
+TST_052,images/IMG_0014.jpg,grp_kiengiang_marriott,in_catalog,vnp2_852ddf5b8d2557d2,true,hotel_or_resort,Kiên Giang,10.033482,104.02817,wikimedia:CC BY-SA 4.0
+TST_053,images/IMG_0015.jpg,grp_kiengiang_marriott,in_catalog,vnp2_852ddf5b8d2557d2,true,hotel_or_resort,Kiên Giang,10.033482,104.02817,wikimedia:CC BY-SA 4.0
+TST_054,images/IMG_0113.jpg,grp_hanoi_dong_xuan,in_catalog,vnp2_60e1dcb8c22b097f,true,attraction,Hà Nội,21.033508,105.850957,wikimedia:CC BY 2.0
+TST_055,images/IMG_0114.jpg,grp_hanoi_dong_xuan,in_catalog,vnp2_60e1dcb8c22b097f,true,attraction,Hà Nội,21.033508,105.850957,wikimedia:Public domain
+TST_056,images/IMG_0073.jpg,grp_hcm_notredame,in_catalog,vnp2_719cbed8db0c2da8,true,religious,TP. Hồ Chí Minh,10.779785,106.699018,wikimedia:CC BY-SA 3.0
+TST_057,images/IMG_0074.jpg,grp_hcm_notredame,in_catalog,vnp2_719cbed8db0c2da8,true,religious,TP. Hồ Chí Minh,10.779785,106.699018,wikimedia:CC BY 4.0
+TST_058,images/IMG_0008.jpg,grp_khanhhoa_honchong,in_catalog,vnp2_f0a91d25af3a3d2d,true,museum,Khánh Hòa,12.271956,109.205982,wikimedia:Public domain
+TST_059,images/IMG_0009.jpg,grp_khanhhoa_honchong,in_catalog,vnp2_f0a91d25af3a3d2d,true,museum,Khánh Hòa,12.271956,109.205982,wikimedia:CC BY-SA 3.0
+TST_060,images/IMG_0117.jpg,grp_dienbien_museum,in_catalog,vnp2_2abffa701a93adf4,true,museum,Điện Biên,21.380741,103.015194,wikimedia:CC BY-SA 4.0
+TST_061,images/IMG_0118.jpg,grp_dienbien_museum,in_catalog,vnp2_2abffa701a93adf4,true,museum,Điện Biên,21.380741,103.015194,wikimedia:CC BY-SA 4.0
+TST_062,images/IMG_0129.jpg,grp_kontum_church,in_catalog,vnp2_869da4ca979f1637,true,religious,Kon Tum,14.346741,108.012382,wikimedia:CC BY-SA 3.0
+TST_063,images/IMG_0130.jpg,grp_kontum_church,in_catalog,vnp2_869da4ca979f1637,true,religious,Kon Tum,14.346741,108.012382,wikimedia:Public domain
+TST_064,images/IMG_0070.jpg,grp_quangnam_phunghung,in_catalog,vnp2_f3c2da602c387812,true,museum,Quảng Nam,15.877219,108.32579,wikimedia:Public domain
+TST_065,images/IMG_0054.jpg,grp_laocai_sapa_church,in_catalog,vnp2_06203ed4fb263be2,true,architecture,Lào Cai,22.335814,103.842382,wikimedia:CC BY-SA 4.0
+TST_066,images/IMG_0055.jpg,grp_laocai_sapa_church,in_catalog,vnp2_06203ed4fb263be2,true,architecture,Lào Cai,22.335814,103.842382,wikimedia:CC BY 3.0
+TST_067,images/IMG_0064.jpg,grp_quangnam_myson,in_catalog,vnp2_c343d102a904d8c9,true,landmark,Quảng Nam,15.795814,108.124382,wikimedia:CC BY 4.0
+TST_068,images/IMG_0065.jpg,grp_quangnam_myson,in_catalog,vnp2_c343d102a904d8c9,true,landmark,Quảng Nam,15.795814,108.124382,wikimedia:CC BY 4.0
+TST_069,images/IMG_0056.jpg,grp_hue_trangtien,in_catalog,vnp2_88f40d7396b1310b,true,landmark,Thừa Thiên Huế,16.468142,107.594382,wikimedia:CC BY-SA 3.0
+TST_070,images/IMG_0057.jpg,grp_hue_trangtien,in_catalog,vnp2_88f40d7396b1310b,true,landmark,Thừa Thiên Huế,16.468142,107.594382,wikimedia:Public domain
+TST_071,images/IMG_0173.jpg,grp_laocai_fansipan,in_catalog,vnp2_49db8cf6684e203c,true,landmark,Lào Cai,22.303387,103.775085,wikimedia:CC BY-SA 4.0
+TST_072,images/IMG_0174.jpg,grp_laocai_fansipan,in_catalog,vnp2_49db8cf6684e203c,true,landmark,Lào Cai,22.303387,103.775085,wikimedia:CC BY-SA 4.0
+TST_073,images/IMG_0177.jpg,grp_hcm_postoffice,in_catalog,vnp2_9a12f5e1014e5a2d,true,architecture,TP. Hồ Chí Minh,10.779836,106.699971,wikimedia:CC BY-SA 4.0
+TST_074,images/IMG_0178.jpg,grp_hcm_postoffice,in_catalog,vnp2_9a12f5e1014e5a2d,true,architecture,TP. Hồ Chí Minh,10.779836,106.699971,wikimedia:CC0
+TST_075,images/IMG_0115.jpg,grp_hagiang_mapileng,in_catalog,vnp2_4dd519f7721727ab,true,landmark,Hà Giang,23.238741,105.418382,wikimedia:CC BY 2.0
+TST_076,images/IMG_0116.jpg,grp_hagiang_mapileng,in_catalog,vnp2_4dd519f7721727ab,true,landmark,Hà Giang,23.238741,105.418382,wikimedia:CC BY-SA 4.0
+TST_077,images/IMG_0083.jpg,grp_angiang_trasu,in_catalog,vnp2_9ed2e9edcd629caf,true,nature,An Giang,10.518741,105.044382,wikimedia:CC BY-SA 4.0
+TST_078,images/IMG_0084.jpg,grp_angiang_trasu,in_catalog,vnp2_9ed2e9edcd629caf,true,nature,An Giang,10.518741,105.044382,wikimedia:CC BY-SA 4.0
+TST_079,images/IMG_0081.jpg,grp_cantho_ninhkieu,in_catalog,vnp2_dfdfff32a25c0158,true,landmark,Cần Thơ,10.033741,105.789382,wikimedia:CC BY-SA 4.0
+TST_080,images/IMG_0082.jpg,grp_cantho_ninhkieu,in_catalog,vnp2_dfdfff32a25c0158,true,landmark,Cần Thơ,10.033741,105.789382,wikimedia:CC BY-SA 4.0
+TST_081,images/IMG_0134.jpg,grp_lamdong_dalatmarket,in_catalog,vnp2_f7a0490f209c468d,true,market,Lâm Đồng,11.94352,108.43721,wikimedia:CC BY-SA 3.0
+TST_082,images/IMG_0135.jpg,grp_lamdong_dalatmarket,in_catalog,vnp2_f7a0490f209c468d,true,market,Lâm Đồng,11.94352,108.43721,wikimedia:Public domain
+TST_083,images/IMG_0195.jpg,grp_hcm_dinhdoclap,in_catalog,vnp2_38f758a5d6d0e66b,true,landmark,TP. Hồ Chí Minh,10.777013,106.695427,wikimedia:CC BY-SA 3.0
+TST_084,images/IMG_0196.jpg,grp_hcm_dinhdoclap,in_catalog,vnp2_38f758a5d6d0e66b,true,landmark,TP. Hồ Chí Minh,10.777013,106.695427,wikimedia:CC BY-SA 3.0
+TST_085,images/IMG_0136.jpg,grp_cantho_cairang,in_catalog,vnp2_8e419efe39be9fd1,true,market,Cần Thơ,10.005214,105.746018,wikimedia:CC BY-SA 2.0
+TST_086,images/IMG_0137.jpg,grp_cantho_cairang,in_catalog,vnp2_8e419efe39be9fd1,true,market,Cần Thơ,10.005214,105.746018,wikimedia:CC BY-SA 2.0
+TST_087,images/IMG_0003.jpg,grp_hanoi_opera,in_catalog,vnp2_560d0796ad938237,true,architecture,Hà Nội,21.024467,105.857476,wikimedia:CC BY 2.0
+TST_088,images/IMG_0004.jpg,grp_hanoi_opera,in_catalog,vnp2_560d0796ad938237,true,architecture,Hà Nội,21.024467,105.857476,wikimedia:CC BY-SA 3.0
+TST_089,images/IMG_0040.jpg,grp_hanoi_mot_cot,in_catalog,vnp2_181f8901a829c2fa,true,religious,Hà Nội,21.035853,105.833596,wikimedia:CC BY 4.0
+TST_090,images/IMG_0041.jpg,grp_hanoi_mot_cot,in_catalog,vnp2_181f8901a829c2fa,true,religious,Hà Nội,21.035853,105.833596,wikimedia:CC BY 4.0
+TST_091,images/IMG_0062.jpg,grp_danang_linhung,in_catalog,vnp2_d91c8146c0493427,true,religious,Đà Nẵng,16.100142,108.277817,wikimedia:CC BY-SA 3.0
+TST_092,images/IMG_0063.jpg,grp_danang_linhung,in_catalog,vnp2_d91c8146c0493427,true,religious,Đà Nẵng,16.100142,108.277817,wikimedia:CC BY-SA 3.0
+TST_093,images/IMG_0175.jpg,grp_khanhhoa_ponagar,in_catalog,vnp2_1d9c87e3ca4e21bd,true,landmark,Khánh Hòa,12.265392,109.195828,wikimedia:CC0
+TST_094,images/IMG_0176.jpg,grp_khanhhoa_ponagar,in_catalog,vnp2_1d9c87e3ca4e21bd,true,landmark,Khánh Hòa,12.265392,109.195828,wikimedia:CC BY-SA 4.0
+TST_095,images/IMG_0046.jpg,grp_quangninh_halong,in_catalog,vnp2_febc15d07b0b2f40,true,nature,Quảng Ninh,20.910052,107.183902,wikimedia:CC BY-SA 4.0
+TST_096,images/IMG_0047.jpg,grp_quangninh_halong,in_catalog,vnp2_febc15d07b0b2f40,true,nature,Quảng Ninh,20.910052,107.183902,wikimedia:CC BY 4.0
+TST_097,images/IMG_0007.jpg,grp_hanoi_ic72,in_catalog,vnp2_42702482574e9ef2,true,hotel_or_resort,Hà Nội,21.01699,105.78369,wikimedia:CC BY-SA 3.0
+TST_098,images/IMG_0193.jpg,grp_hue_imperial,in_catalog,vnp2_2844b5cedeccf2e1,true,landmark,Thừa Thiên Huế,16.469956,107.578644,wikimedia:Public domain
+TST_099,images/IMG_0194.jpg,grp_hue_imperial,in_catalog,vnp2_2844b5cedeccf2e1,true,landmark,Thừa Thiên Huế,16.469956,107.578644,wikimedia:CC BY 4.0
+TST_100,images/IMG_0005.jpg,grp_hanoi_van_mieu,in_catalog,vnp2_c7be5301827f2811,true,landmark,Hà Nội,21.029382,105.835492,wikimedia:CC BY 4.0
+TST_101,images/IMG_0006.jpg,grp_hanoi_van_mieu,in_catalog,vnp2_c7be5301827f2811,true,landmark,Hà Nội,21.029382,105.835492,wikimedia:CC BY 4.0
+TST_102,images/IMG_0012.jpg,grp_binhthuan_kega,in_catalog,vnp2_31bf80df412652c3,true,architecture,Bình Thuận,10.697412,107.994382,wikimedia:CC BY 3.0
+TST_103,images/IMG_0013.jpg,grp_binhthuan_kega,in_catalog,vnp2_31bf80df412652c3,true,architecture,Bình Thuận,10.697412,107.994382,wikimedia:CC BY 2.0
+TST_104,images/IMG_0123.jpg,grp_danang_goldenbridge,in_catalog,vnp2_9b9ff09d994d0401,true,attraction,Đà Nẵng,15.995383,107.996452,wikimedia:CC0
+TST_105,images/IMG_0124.jpg,grp_danang_goldenbridge,in_catalog,vnp2_9b9ff09d994d0401,true,attraction,Đà Nẵng,15.995383,107.996452,wikimedia:CC BY-SA 4.0
+TST_106,images/IMG_0050.jpg,grp_ninhbinh_trangan,in_catalog,vnp2_f4d9852dee437c28,true,landmark,Ninh Bình,20.253684,105.908235,wikimedia:CC BY 4.0
+TST_107,images/IMG_0051.jpg,grp_ninhbinh_trangan,in_catalog,vnp2_f4d9852dee437c28,true,landmark,Ninh Bình,20.253684,105.908235,wikimedia:CC BY 4.0
+TST_108,images/IMG_0042.jpg,grp_hanoi_long_bien,in_catalog,vnp2_0923670af6a02a92,true,landmark,Hà Nội,21.042784,105.856985,wikimedia:CC0
+TST_109,images/IMG_0043.jpg,grp_hanoi_long_bien,in_catalog,vnp2_0923670af6a02a92,true,landmark,Hà Nội,21.042784,105.856985,wikimedia:CC BY-SA 4.0
+TST_110,images/IMG_0131.jpg,grp_khanhhoa_novotel,in_catalog,vnp2_5116c4f95df780cf,true,hotel_or_resort,Khánh Hòa,12.237802,109.196474,wikimedia:CC BY-SA 4.0
+TST_111,images/IMG_0066.jpg,grp_quangbinh_phongnha,in_catalog,vnp2_5ae2145b02952d69,true,nature,Quảng Bình,17.588741,106.284382,wikimedia:CC BY-SA 3.0
+TST_112,images/IMG_0067.jpg,grp_quangbinh_phongnha,in_catalog,vnp2_5ae2145b02952d69,true,nature,Quảng Bình,17.588741,106.284382,wikimedia:CC BY-SA 4.0
+TST_113,images/IMG_0187.jpg,grp_ood_pizza,non_place_ood,,false,ood,UNRESOLVED,,,wikimedia:CC BY-SA 4.0
+TST_114,images/IMG_0188.jpg,grp_ood_pizza,non_place_ood,,false,ood,UNRESOLVED,,,wikimedia:CC BY-SA 3.0
+TST_115,images/IMG_0189.jpg,grp_ood_pizza,non_place_ood,,false,ood,UNRESOLVED,,,wikimedia:CC BY 2.0
+TST_116,images/IMG_0034.jpg,grp_ood_pho,non_place_ood,,false,ood,UNRESOLVED,,,wikimedia:CC0
+TST_117,images/IMG_0035.jpg,grp_ood_pho,non_place_ood,,false,ood,UNRESOLVED,,,wikimedia:CC BY-SA 4.0
+TST_118,images/IMG_0036.jpg,grp_ood_pho,non_place_ood,,false,ood,UNRESOLVED,,,wikimedia:CC BY-SA 4.0
+TST_119,images/IMG_0169.jpg,grp_ood_phone,non_place_ood,,false,ood,UNRESOLVED,,,wikimedia:CC0
+TST_120,images/IMG_0170.jpg,grp_ood_phone,non_place_ood,,false,ood,UNRESOLVED,,,wikimedia:CC BY-SA 4.0
+TST_121,images/IMG_0219.jpg,grp_ood_shoe,non_place_ood,,false,ood,UNRESOLVED,,,wikimedia:CC BY-SA 4.0
+TST_122,images/IMG_0220.jpg,grp_ood_shoe,non_place_ood,,false,ood,UNRESOLVED,,,wikimedia:CC BY-SA 4.0
+TST_123,images/IMG_0221.jpg,grp_ood_shoe,non_place_ood,,false,ood,UNRESOLVED,,,wikimedia:CC BY-SA 4.0
+TST_124,images/IMG_0037.jpg,grp_ood_banhmi,non_place_ood,,false,ood,UNRESOLVED,,,wikimedia:CC BY-SA 4.0
+TST_125,images/IMG_0038.jpg,grp_ood_banhmi,non_place_ood,,false,ood,UNRESOLVED,,,wikimedia:CC0
+TST_126,images/IMG_0213.jpg,grp_ood_dog,non_place_ood,,false,ood,UNRESOLVED,,,wikimedia:CC BY-SA 4.0
+TST_127,images/IMG_0214.jpg,grp_ood_dog,non_place_ood,,false,ood,UNRESOLVED,,,wikimedia:CC BY-SA 4.0
+TST_128,images/IMG_0215.jpg,grp_ood_dog,non_place_ood,,false,ood,UNRESOLVED,,,wikimedia:CC BY-SA 4.0
+TST_129,images/IMG_0216.jpg,grp_ood_cat,non_place_ood,,false,ood,UNRESOLVED,,,wikimedia:CC BY-SA 3.0
+TST_130,images/IMG_0217.jpg,grp_ood_cat,non_place_ood,,false,ood,UNRESOLVED,,,wikimedia:CC BY-SA 3.0
+TST_131,images/IMG_0218.jpg,grp_ood_cat,non_place_ood,,false,ood,UNRESOLVED,,,wikimedia:CC BY-SA 4.0
+TST_132,images/IMG_0039.jpg,grp_ood_coffee_cup,non_place_ood,,false,ood,UNRESOLVED,,,wikimedia:CC BY 2.0
+TST_133,images/IMG_0028.jpg,grp_for_eiffel,out_of_catalog_foreign,,false,ood,UNRESOLVED,,,wikimedia:Public domain
+TST_134,images/IMG_0029.jpg,grp_for_eiffel,out_of_catalog_foreign,,false,ood,UNRESOLVED,,,wikimedia:CC BY-SA 3.0
+TST_135,images/IMG_0157.jpg,grp_for_angkor,out_of_catalog_foreign,,false,ood,UNRESOLVED,,,wikimedia:CC BY-SA 4.0
+TST_136,images/IMG_0158.jpg,grp_for_angkor,out_of_catalog_foreign,,false,ood,UNRESOLVED,,,wikimedia:CC BY-SA 4.0
+TST_137,images/IMG_0111.jpg,grp_for_kinkakuji,out_of_catalog_foreign,,false,ood,UNRESOLVED,,,wikimedia:CC BY-SA 4.0
+TST_138,images/IMG_0112.jpg,grp_for_kinkakuji,out_of_catalog_foreign,,false,ood,UNRESOLVED,,,wikimedia:CC BY-SA 4.0
+TST_139,images/IMG_0030.jpg,grp_for_petronas,out_of_catalog_foreign,,false,ood,UNRESOLVED,,,wikimedia:CC BY-SA 3.0
+TST_140,images/IMG_0031.jpg,grp_for_petronas,out_of_catalog_foreign,,false,ood,UNRESOLVED,,,wikimedia:CC BY-SA 4.0
+TST_141,images/IMG_0109.jpg,grp_for_goldengate,out_of_catalog_foreign,,false,ood,UNRESOLVED,,,wikimedia:CC BY-SA 4.0
+TST_142,images/IMG_0110.jpg,grp_for_goldengate,out_of_catalog_foreign,,false,ood,UNRESOLVED,,,wikimedia:CC BY-SA 4.0
+TST_143,images/IMG_0183.jpg,grp_for_fuji,out_of_catalog_foreign,,false,ood,UNRESOLVED,,,wikimedia:CC BY-SA 3.0
+TST_144,images/IMG_0184.jpg,grp_for_fuji,out_of_catalog_foreign,,false,ood,UNRESOLVED,,,wikimedia:Public domain
+TST_145,images/IMG_0185.jpg,grp_for_tajmahal,out_of_catalog_foreign,,false,ood,UNRESOLVED,,,wikimedia:CC BY-SA 3.0
+TST_146,images/IMG_0186.jpg,grp_for_tajmahal,out_of_catalog_foreign,,false,ood,UNRESOLVED,,,wikimedia:CC BY-SA 4.0
+TST_147,images/IMG_0159.jpg,grp_for_colosseum,out_of_catalog_foreign,,false,ood,UNRESOLVED,,,wikimedia:CC BY-SA 2.5
+TST_148,images/IMG_0160.jpg,grp_for_colosseum,out_of_catalog_foreign,,false,ood,UNRESOLVED,,,wikimedia:CC BY 4.0
+TST_149,images/IMG_0167.jpg,grp_for_liberty,out_of_catalog_foreign,,false,ood,UNRESOLVED,,,wikimedia:Public domain
+TST_150,images/IMG_0168.jpg,grp_for_liberty,out_of_catalog_foreign,,false,ood,UNRESOLVED,,,wikimedia:CC BY 4.0
+TST_151,images/IMG_0107.jpg,grp_for_sydney,out_of_catalog_foreign,,false,ood,UNRESOLVED,,,wikimedia:CC BY-SA 3.0
+TST_152,images/IMG_0108.jpg,grp_for_sydney,out_of_catalog_foreign,,false,ood,UNRESOLVED,,,wikimedia:CC BY-SA 4.0

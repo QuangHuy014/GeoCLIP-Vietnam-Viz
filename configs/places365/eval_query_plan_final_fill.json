@@ -1,0 +1,33 @@
+{
+  "plan_version": "p5_wikimedia_fill_v1.2",
+  "license_whitelist": [
+    "CC0",
+    "Public domain",
+    "CC BY 2.0",
+    "CC BY 2.5",
+    "CC BY 3.0",
+    "CC BY 4.0",
+    "CC BY-SA 2.0",
+    "CC BY-SA 2.5",
+    "CC BY-SA 3.0",
+    "CC BY-SA 4.0"
+  ],
+  "queries": [
+    {"query_id": "Q_VN_N04", "search_query": "Tran Quoc Pagoda Hanoi", "group_id": "grp_hanoi_tran_quoc", "preferred_split": "auto", "catalog_membership": "in_catalog", "known_poi_id": "vnp2_1ac4290e40e7cefe", "recognizable": true, "gt_category": "landmark", "gt_region": "Hà Nội", "gt_lat": 21.047814, "gt_lon": 105.836741, "target_count": 2},
+    {"query_id": "Q_VN_C01", "search_query": "Imperial City Hue", "group_id": "grp_hue_imperial", "preferred_split": "auto", "catalog_membership": "in_catalog", "known_poi_id": "vnp2_2844b5cedeccf2e1", "recognizable": true, "gt_category": "landmark", "gt_region": "Thừa Thiên Huế", "gt_lat": 16.469956, "gt_lon": 107.578644, "target_count": 2},
+    {"query_id": "Q_VN_S01", "search_query": "Reunification Palace Ho Chi Minh", "group_id": "grp_hcm_dinhdoclap", "preferred_split": "auto", "catalog_membership": "in_catalog", "known_poi_id": "vnp2_38f758a5d6d0e66b", "recognizable": true, "gt_category": "landmark", "gt_region": "TP. Hồ Chí Minh", "gt_lat": 10.777013, "gt_lon": 106.695427, "target_count": 2},
+
+    {"query_id": "Q_AMB_CAFE_11", "search_query": "Coffeehouse interior", "group_id": "grp_amb_cafe_11", "preferred_split": "auto", "catalog_membership": "ambiguous", "known_poi_id": "", "recognizable": false, "gt_category": "cafe", "gt_region": "UNRESOLVED", "gt_lat": "", "gt_lon": "", "target_count": 5},
+    {"query_id": "Q_AMB_CAFE_12", "search_query": "Cafe tables chairs", "group_id": "grp_amb_cafe_12", "preferred_split": "auto", "catalog_membership": "ambiguous", "known_poi_id": "", "recognizable": false, "gt_category": "cafe", "gt_region": "UNRESOLVED", "gt_lat": "", "gt_lon": "", "target_count": 5},
+    {"query_id": "Q_AMB_CAFE_13", "search_query": "Specialty coffee shop", "group_id": "grp_amb_cafe_13", "preferred_split": "auto", "catalog_membership": "ambiguous", "known_poi_id": "", "recognizable": false, "gt_category": "cafe", "gt_region": "UNRESOLVED", "gt_lat": "", "gt_lon": "", "target_count": 5},
+    {"query_id": "Q_AMB_REST_06", "search_query": "Vietnamese pho restaurant", "group_id": "grp_amb_rest_06", "preferred_split": "auto", "catalog_membership": "ambiguous", "known_poi_id": "", "recognizable": false, "gt_category": "restaurant", "gt_region": "UNRESOLVED", "gt_lat": "", "gt_lon": "", "target_count": 5},
+    {"query_id": "Q_AMB_HOT_07", "search_query": "Resort bungalow Vietnam", "group_id": "grp_amb_homestay_04", "preferred_split": "auto", "catalog_membership": "ambiguous", "known_poi_id": "", "recognizable": false, "gt_category": "homestay", "gt_region": "UNRESOLVED", "gt_lat": "", "gt_lon": "", "target_count": 4},
+
+    {"query_id": "Q_OOD_04", "search_query": "Golden Retriever portrait", "group_id": "grp_ood_dog", "preferred_split": "auto", "catalog_membership": "non_place_ood", "known_poi_id": "", "recognizable": false, "gt_category": "ood", "gt_region": "UNRESOLVED", "gt_lat": "", "gt_lon": "", "target_count": 3},
+    {"query_id": "Q_OOD_05", "search_query": "Domestic cat portrait", "group_id": "grp_ood_cat", "preferred_split": "auto", "catalog_membership": "non_place_ood", "known_poi_id": "", "recognizable": false, "gt_category": "ood", "gt_region": "UNRESOLVED", "gt_lat": "", "gt_lon": "", "target_count": 3},
+    {"query_id": "Q_OOD_06", "search_query": "Laptop computer keyboard", "group_id": "grp_ood_laptop", "preferred_split": "auto", "catalog_membership": "non_place_ood", "known_poi_id": "", "recognizable": false, "gt_category": "ood", "gt_region": "UNRESOLVED", "gt_lat": "", "gt_lon": "", "target_count": 3},
+    {"query_id": "Q_OOD_08", "search_query": "Mango fruit sliced", "group_id": "grp_ood_fruit", "preferred_split": "auto", "catalog_membership": "non_place_ood", "known_poi_id": "", "recognizable": false, "gt_category": "ood", "gt_region": "UNRESOLVED", "gt_lat": "", "gt_lon": "", "target_count": 3},
+    {"query_id": "Q_OOD_10", "search_query": "Running shoes sneakers", "group_id": "grp_ood_shoe", "preferred_split": "auto", "catalog_membership": "non_place_ood", "known_poi_id": "", "recognizable": false, "gt_category": "ood", "gt_region": "UNRESOLVED", "gt_lat": "", "gt_lon": "", "target_count": 3},
+    {"query_id": "Q_OOD_12", "search_query": "Soccer ball grass", "group_id": "grp_ood_ball", "preferred_split": "auto", "catalog_membership": "non_place_ood", "known_poi_id": "", "recognizable": false, "gt_category": "ood", "gt_region": "UNRESOLVED", "gt_lat": "", "gt_lon": "", "target_count": 3}
+  ]
+}

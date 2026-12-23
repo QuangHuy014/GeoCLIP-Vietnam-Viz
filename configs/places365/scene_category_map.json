@@ -1,0 +1,2242 @@
+{
+  "mapping_version": "places365_to_poi_v2.0",
+  "num_total_scenes": 365,
+  "num_mapped_scenes": 183,
+  "num_unmapped_scenes": 182,
+  "notes": "Explicit 365/365 mapping; no blind substring matching; lodging scenes do not assert verified resort.",
+  "scenes": {
+    "airfield": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "airplane_cabin": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "airport_terminal": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "alcove": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "alley": {
+      "mapped": true,
+      "targets": {
+        "public_space": 0.35
+      }
+    },
+    "amphitheater": {
+      "mapped": true,
+      "targets": {
+        "cultural_center": 0.85,
+        "entertainment": 0.5,
+        "landmark": 0.4
+      }
+    },
+    "amusement_arcade": {
+      "mapped": true,
+      "targets": {
+        "entertainment": 0.95
+      }
+    },
+    "amusement_park": {
+      "mapped": true,
+      "targets": {
+        "entertainment": 1.0,
+        "attraction": 0.6
+      }
+    },
+    "apartment_building/outdoor": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "aquarium": {
+      "mapped": true,
+      "targets": {
+        "entertainment": 0.95,
+        "attraction": 0.6
+      }
+    },
+    "aqueduct": {
+      "mapped": true,
+      "targets": {
+        "architecture": 0.75,
+        "landmark": 0.7
+      }
+    },
+    "arcade": {
+      "mapped": true,
+      "targets": {
+        "market": 0.35,
+        "architecture": 0.3
+      }
+    },
+    "arch": {
+      "mapped": true,
+      "targets": {
+        "architecture": 0.85,
+        "landmark": 0.8
+      }
+    },
+    "archaelogical_excavation": {
+      "mapped": true,
+      "targets": {
+        "landmark": 0.8,
+        "attraction": 0.6
+      }
+    },
+    "archive": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "arena/hockey": {
+      "mapped": true,
+      "targets": {
+        "entertainment": 0.65
+      }
+    },
+    "arena/performance": {
+      "mapped": true,
+      "targets": {
+        "entertainment": 0.75,
+        "cultural_center": 0.6
+      }
+    },
+    "arena/rodeo": {
+      "mapped": true,
+      "targets": {
+        "entertainment": 0.6
+      }
+    },
+    "army_base": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "art_gallery": {
+      "mapped": true,
+      "targets": {
+        "museum": 0.85,
+        "cultural_center": 0.6
+      }
+    },
+    "art_school": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "art_studio": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "artists_loft": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "assembly_line": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "athletic_field/outdoor": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "atrium/public": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "attic": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "auditorium": {
+      "mapped": true,
+      "targets": {
+        "cultural_center": 0.9,
+        "entertainment": 0.5
+      }
+    },
+    "auto_factory": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "auto_showroom": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "badlands": {
+      "mapped": true,
+      "targets": {
+        "nature": 0.9,
+        "viewpoint": 0.75
+      }
+    },
+    "bakery/shop": {
+      "mapped": true,
+      "targets": {
+        "cafe": 0.65,
+        "restaurant": 0.35
+      }
+    },
+    "balcony/exterior": {
+      "mapped": true,
+      "targets": {
+        "cafe": 0.45,
+        "homestay": 0.65,
+        "hotel_or_resort": 0.55
+      }
+    },
+    "balcony/interior": {
+      "mapped": true,
+      "targets": {
+        "cafe": 0.45,
+        "homestay": 0.6,
+        "hotel_or_resort": 0.5
+      }
+    },
+    "ball_pit": {
+      "mapped": true,
+      "targets": {
+        "entertainment": 0.7
+      }
+    },
+    "ballroom": {
+      "mapped": true,
+      "targets": {
+        "hotel_or_resort": 0.65,
+        "hotel": 0.6,
+        "cultural_center": 0.35
+      }
+    },
+    "bamboo_forest": {
+      "mapped": true,
+      "targets": {
+        "nature": 0.95,
+        "park": 0.4,
+        "attraction": 0.5
+      }
+    },
+    "bank_vault": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "banquet_hall": {
+      "mapped": true,
+      "targets": {
+        "restaurant": 0.85,
+        "hotel_or_resort": 0.35
+      }
+    },
+    "bar": {
+      "mapped": true,
+      "targets": {
+        "restaurant": 0.75,
+        "cafe": 0.3,
+        "entertainment": 0.35
+      }
+    },
+    "barn": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "barndoor": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "baseball_field": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "basement": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "basketball_court/indoor": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "bathroom": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "bazaar/indoor": {
+      "mapped": true,
+      "targets": {
+        "market": 1.0
+      }
+    },
+    "bazaar/outdoor": {
+      "mapped": true,
+      "targets": {
+        "market": 1.0
+      }
+    },
+    "beach": {
+      "mapped": true,
+      "targets": {
+        "nature": 0.85,
+        "viewpoint": 0.65,
+        "attraction": 0.55,
+        "hotel_or_resort": 0.25
+      }
+    },
+    "beach_house": {
+      "mapped": true,
+      "targets": {
+        "homestay": 0.65,
+        "hotel_or_resort": 0.4,
+        "nature": 0.3
+      }
+    },
+    "beauty_salon": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "bedchamber": {
+      "mapped": true,
+      "targets": {
+        "hotel_or_resort": 0.45,
+        "hotel": 0.45,
+        "homestay": 0.5,
+        "museum": 0.25
+      }
+    },
+    "bedroom": {
+      "mapped": true,
+      "targets": {
+        "hotel_or_resort": 0.45,
+        "hotel": 0.45,
+        "homestay": 0.55
+      }
+    },
+    "beer_garden": {
+      "mapped": true,
+      "targets": {
+        "restaurant": 0.85,
+        "entertainment": 0.3
+      }
+    },
+    "beer_hall": {
+      "mapped": true,
+      "targets": {
+        "restaurant": 0.85,
+        "entertainment": 0.3
+      }
+    },
+    "berth": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "biology_laboratory": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "boardwalk": {
+      "mapped": true,
+      "targets": {
+        "public_space": 0.6,
+        "nature": 0.45,
+        "viewpoint": 0.4
+      }
+    },
+    "boat_deck": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "boathouse": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "bookstore": {
+      "mapped": true,
+      "targets": {
+        "cafe": 0.2,
+        "cultural_center": 0.3
+      }
+    },
+    "booth/indoor": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "botanical_garden": {
+      "mapped": true,
+      "targets": {
+        "park": 0.95,
+        "nature": 0.7,
+        "attraction": 0.6
+      }
+    },
+    "bow_window/indoor": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "bowling_alley": {
+      "mapped": true,
+      "targets": {
+        "entertainment": 0.9
+      }
+    },
+    "boxing_ring": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "bridge": {
+      "mapped": true,
+      "targets": {
+        "landmark": 0.85,
+        "architecture": 0.6,
+        "viewpoint": 0.4
+      }
+    },
+    "building_facade": {
+      "mapped": true,
+      "targets": {
+        "architecture": 0.7,
+        "landmark": 0.35
+      }
+    },
+    "bullring": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "burial_chamber": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "bus_interior": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "bus_station/indoor": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "butchers_shop": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "butte": {
+      "mapped": true,
+      "targets": {
+        "nature": 0.9,
+        "viewpoint": 0.75
+      }
+    },
+    "cabin/outdoor": {
+      "mapped": true,
+      "targets": {
+        "homestay": 0.85,
+        "hotel_or_resort": 0.45,
+        "nature": 0.35
+      }
+    },
+    "cafeteria": {
+      "mapped": true,
+      "targets": {
+        "restaurant": 0.85,
+        "fast_food": 0.4
+      }
+    },
+    "campsite": {
+      "mapped": true,
+      "targets": {
+        "nature": 0.75,
+        "homestay": 0.45
+      }
+    },
+    "campus": {
+      "mapped": true,
+      "targets": {
+        "cultural_center": 0.4,
+        "public_space": 0.4
+      }
+    },
+    "canal/natural": {
+      "mapped": true,
+      "targets": {
+        "nature": 0.8,
+        "market": 0.3,
+        "attraction": 0.4
+      }
+    },
+    "canal/urban": {
+      "mapped": true,
+      "targets": {
+        "public_space": 0.45,
+        "attraction": 0.4,
+        "market": 0.25
+      }
+    },
+    "candy_store": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "canyon": {
+      "mapped": true,
+      "targets": {
+        "nature": 0.95,
+        "viewpoint": 0.85,
+        "attraction": 0.6
+      }
+    },
+    "car_interior": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "carrousel": {
+      "mapped": true,
+      "targets": {
+        "entertainment": 0.9,
+        "park": 0.3
+      }
+    },
+    "castle": {
+      "mapped": true,
+      "targets": {
+        "architecture": 0.9,
+        "landmark": 0.85,
+        "attraction": 0.7
+      }
+    },
+    "catacomb": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "cemetery": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "chalet": {
+      "mapped": true,
+      "targets": {
+        "homestay": 0.85,
+        "hotel_or_resort": 0.5
+      }
+    },
+    "chemistry_lab": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "childs_room": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "church/indoor": {
+      "mapped": true,
+      "targets": {
+        "religious": 1.0
+      }
+    },
+    "church/outdoor": {
+      "mapped": true,
+      "targets": {
+        "religious": 1.0,
+        "architecture": 0.5
+      }
+    },
+    "classroom": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "clean_room": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "cliff": {
+      "mapped": true,
+      "targets": {
+        "nature": 0.95,
+        "viewpoint": 0.85,
+        "attraction": 0.55
+      }
+    },
+    "closet": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "clothing_store": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "coast": {
+      "mapped": true,
+      "targets": {
+        "nature": 0.95,
+        "viewpoint": 0.85,
+        "attraction": 0.55
+      }
+    },
+    "cockpit": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "coffee_shop": {
+      "mapped": true,
+      "targets": {
+        "cafe": 1.0
+      }
+    },
+    "computer_room": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "conference_center": {
+      "mapped": true,
+      "targets": {
+        "hotel_or_resort": 0.5,
+        "cultural_center": 0.55
+      }
+    },
+    "conference_room": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "construction_site": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "corn_field": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "corral": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "corridor": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "cottage": {
+      "mapped": true,
+      "targets": {
+        "homestay": 0.85,
+        "hotel_or_resort": 0.45
+      }
+    },
+    "courthouse": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "courtyard": {
+      "mapped": true,
+      "targets": {
+        "architecture": 0.5,
+        "public_space": 0.45,
+        "cafe": 0.25
+      }
+    },
+    "creek": {
+      "mapped": true,
+      "targets": {
+        "nature": 0.9,
+        "viewpoint": 0.5
+      }
+    },
+    "crevasse": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "crosswalk": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "dam": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "delicatessen": {
+      "mapped": true,
+      "targets": {
+        "restaurant": 0.8,
+        "fast_food": 0.3
+      }
+    },
+    "department_store": {
+      "mapped": true,
+      "targets": {
+        "market": 0.4
+      }
+    },
+    "desert/sand": {
+      "mapped": true,
+      "targets": {
+        "nature": 0.9,
+        "viewpoint": 0.7,
+        "attraction": 0.45
+      }
+    },
+    "desert/vegetation": {
+      "mapped": true,
+      "targets": {
+        "nature": 0.85,
+        "viewpoint": 0.6
+      }
+    },
+    "desert_road": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "diner/outdoor": {
+      "mapped": true,
+      "targets": {
+        "restaurant": 0.9,
+        "fast_food": 0.4
+      }
+    },
+    "dining_hall": {
+      "mapped": true,
+      "targets": {
+        "restaurant": 0.9
+      }
+    },
+    "dining_room": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "discotheque": {
+      "mapped": true,
+      "targets": {
+        "entertainment": 0.85,
+        "restaurant": 0.25
+      }
+    },
+    "doorway/outdoor": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "dorm_room": {
+      "mapped": true,
+      "targets": {
+        "hostel": 0.7,
+        "homestay": 0.35
+      }
+    },
+    "downtown": {
+      "mapped": true,
+      "targets": {
+        "public_space": 0.6,
+        "landmark": 0.35
+      }
+    },
+    "dressing_room": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "driveway": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "drugstore": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "elevator/door": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "elevator_lobby": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "elevator_shaft": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "embassy": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "engine_room": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "entrance_hall": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "escalator/indoor": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "excavation": {
+      "mapped": true,
+      "targets": {
+        "landmark": 0.5,
+        "attraction": 0.3
+      }
+    },
+    "fabric_store": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "farm": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "fastfood_restaurant": {
+      "mapped": true,
+      "targets": {
+        "fast_food": 0.95,
+        "restaurant": 0.55
+      }
+    },
+    "field/cultivated": {
+      "mapped": true,
+      "targets": {
+        "nature": 0.75,
+        "viewpoint": 0.45
+      }
+    },
+    "field/wild": {
+      "mapped": true,
+      "targets": {
+        "nature": 0.85,
+        "viewpoint": 0.5
+      }
+    },
+    "field_road": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "fire_escape": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "fire_station": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "fishpond": {
+      "mapped": true,
+      "targets": {
+        "nature": 0.65,
+        "park": 0.35
+      }
+    },
+    "flea_market/indoor": {
+      "mapped": true,
+      "targets": {
+        "market": 0.95
+      }
+    },
+    "florist_shop/indoor": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "food_court": {
+      "mapped": true,
+      "targets": {
+        "restaurant": 0.8,
+        "fast_food": 0.6,
+        "market": 0.3
+      }
+    },
+    "football_field": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "forest/broadleaf": {
+      "mapped": true,
+      "targets": {
+        "nature": 0.95,
+        "park": 0.35
+      }
+    },
+    "forest_path": {
+      "mapped": true,
+      "targets": {
+        "nature": 0.9,
+        "park": 0.4
+      }
+    },
+    "forest_road": {
+      "mapped": true,
+      "targets": {
+        "nature": 0.85
+      }
+    },
+    "formal_garden": {
+      "mapped": true,
+      "targets": {
+        "park": 0.85,
+        "attraction": 0.5,
+        "landmark": 0.3
+      }
+    },
+    "fountain": {
+      "mapped": true,
+      "targets": {
+        "public_space": 0.75,
+        "landmark": 0.5,
+        "park": 0.4
+      }
+    },
+    "galley": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "garage/indoor": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "garage/outdoor": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "gas_station": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "gazebo/exterior": {
+      "mapped": true,
+      "targets": {
+        "park": 0.65,
+        "landmark": 0.35,
+        "cafe": 0.2
+      }
+    },
+    "general_store/indoor": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "general_store/outdoor": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "gift_shop": {
+      "mapped": true,
+      "targets": {
+        "market": 0.4,
+        "attraction": 0.2
+      }
+    },
+    "glacier": {
+      "mapped": true,
+      "targets": {
+        "nature": 0.9,
+        "viewpoint": 0.7
+      }
+    },
+    "golf_course": {
+      "mapped": true,
+      "targets": {
+        "entertainment": 0.6,
+        "park": 0.4,
+        "hotel_or_resort": 0.3
+      }
+    },
+    "greenhouse/indoor": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "greenhouse/outdoor": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "grotto": {
+      "mapped": true,
+      "targets": {
+        "nature": 0.95,
+        "attraction": 0.75,
+        "landmark": 0.4
+      }
+    },
+    "gymnasium/indoor": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "hangar/indoor": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "hangar/outdoor": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "harbor": {
+      "mapped": true,
+      "targets": {
+        "viewpoint": 0.55,
+        "nature": 0.5,
+        "attraction": 0.45
+      }
+    },
+    "hardware_store": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "hayfield": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "heliport": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "highway": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "home_office": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "home_theater": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "hospital": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "hospital_room": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "hot_spring": {
+      "mapped": true,
+      "targets": {
+        "nature": 0.8,
+        "hotel_or_resort": 0.35,
+        "attraction": 0.55
+      }
+    },
+    "hotel/outdoor": {
+      "mapped": true,
+      "targets": {
+        "hotel_or_resort": 0.9,
+        "hotel": 0.9,
+        "homestay": 0.4,
+        "hostel": 0.4
+      }
+    },
+    "hotel_room": {
+      "mapped": true,
+      "targets": {
+        "hotel_or_resort": 0.9,
+        "hotel": 0.9,
+        "homestay": 0.45,
+        "hostel": 0.45
+      }
+    },
+    "house": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "hunting_lodge/outdoor": {
+      "mapped": true,
+      "targets": {
+        "homestay": 0.7,
+        "hotel_or_resort": 0.4,
+        "nature": 0.3
+      }
+    },
+    "ice_cream_parlor": {
+      "mapped": true,
+      "targets": {
+        "cafe": 0.65,
+        "restaurant": 0.35
+      }
+    },
+    "ice_floe": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "ice_shelf": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "ice_skating_rink/indoor": {
+      "mapped": true,
+      "targets": {
+        "entertainment": 0.75
+      }
+    },
+    "ice_skating_rink/outdoor": {
+      "mapped": true,
+      "targets": {
+        "entertainment": 0.7
+      }
+    },
+    "iceberg": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "igloo": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "industrial_area": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "inn/outdoor": {
+      "mapped": true,
+      "targets": {
+        "hotel_or_resort": 0.85,
+        "hotel": 0.8,
+        "homestay": 0.6
+      }
+    },
+    "islet": {
+      "mapped": true,
+      "targets": {
+        "nature": 0.95,
+        "viewpoint": 0.8,
+        "landmark": 0.45
+      }
+    },
+    "jacuzzi/indoor": {
+      "mapped": true,
+      "targets": {
+        "hotel_or_resort": 0.55,
+        "homestay": 0.3
+      }
+    },
+    "jail_cell": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "japanese_garden": {
+      "mapped": true,
+      "targets": {
+        "park": 0.85,
+        "attraction": 0.5,
+        "cafe": 0.2
+      }
+    },
+    "jewelry_shop": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "junkyard": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "kasbah": {
+      "mapped": true,
+      "targets": {
+        "architecture": 0.75,
+        "landmark": 0.7
+      }
+    },
+    "kennel/outdoor": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "kindergarden_classroom": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "kitchen": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "lagoon": {
+      "mapped": true,
+      "targets": {
+        "nature": 0.9,
+        "viewpoint": 0.7,
+        "attraction": 0.5,
+        "hotel_or_resort": 0.25
+      }
+    },
+    "lake/natural": {
+      "mapped": true,
+      "targets": {
+        "nature": 0.95,
+        "viewpoint": 0.75,
+        "attraction": 0.55
+      }
+    },
+    "landfill": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "landing_deck": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "laundromat": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "lawn": {
+      "mapped": true,
+      "targets": {
+        "park": 0.55,
+        "nature": 0.35
+      }
+    },
+    "lecture_room": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "legislative_chamber": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "library/indoor": {
+      "mapped": true,
+      "targets": {
+        "cultural_center": 0.65
+      }
+    },
+    "library/outdoor": {
+      "mapped": true,
+      "targets": {
+        "cultural_center": 0.6,
+        "architecture": 0.4
+      }
+    },
+    "lighthouse": {
+      "mapped": true,
+      "targets": {
+        "architecture": 0.85,
+        "landmark": 0.85,
+        "viewpoint": 0.5
+      }
+    },
+    "living_room": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "loading_dock": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "lobby": {
+      "mapped": true,
+      "targets": {
+        "hotel_or_resort": 0.7,
+        "hotel": 0.7,
+        "cultural_center": 0.25
+      }
+    },
+    "lock_chamber": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "locker_room": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "mansion": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "manufactured_home": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "market/indoor": {
+      "mapped": true,
+      "targets": {
+        "market": 1.0
+      }
+    },
+    "market/outdoor": {
+      "mapped": true,
+      "targets": {
+        "market": 1.0
+      }
+    },
+    "marsh": {
+      "mapped": true,
+      "targets": {
+        "nature": 0.85
+      }
+    },
+    "martial_arts_gym": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "mausoleum": {
+      "mapped": true,
+      "targets": {
+        "religious": 0.85,
+        "landmark": 0.7
+      }
+    },
+    "medina": {
+      "mapped": true,
+      "targets": {
+        "market": 0.5,
+        "architecture": 0.5,
+        "attraction": 0.5
+      }
+    },
+    "mezzanine": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "moat/water": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "mosque/outdoor": {
+      "mapped": true,
+      "targets": {
+        "religious": 1.0,
+        "architecture": 0.4
+      }
+    },
+    "motel": {
+      "mapped": true,
+      "targets": {
+        "hotel_or_resort": 0.85,
+        "hotel": 0.85,
+        "hostel": 0.4
+      }
+    },
+    "mountain": {
+      "mapped": true,
+      "targets": {
+        "nature": 0.95,
+        "viewpoint": 0.9,
+        "attraction": 0.6
+      }
+    },
+    "mountain_path": {
+      "mapped": true,
+      "targets": {
+        "nature": 0.95,
+        "viewpoint": 0.8,
+        "attraction": 0.5
+      }
+    },
+    "mountain_snowy": {
+      "mapped": true,
+      "targets": {
+        "nature": 0.9,
+        "viewpoint": 0.8
+      }
+    },
+    "movie_theater/indoor": {
+      "mapped": true,
+      "targets": {
+        "entertainment": 1.0
+      }
+    },
+    "museum/indoor": {
+      "mapped": true,
+      "targets": {
+        "museum": 1.0,
+        "cultural_center": 0.4
+      }
+    },
+    "museum/outdoor": {
+      "mapped": true,
+      "targets": {
+        "museum": 1.0,
+        "landmark": 0.5,
+        "cultural_center": 0.4
+      }
+    },
+    "music_studio": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "natural_history_museum": {
+      "mapped": true,
+      "targets": {
+        "museum": 1.0
+      }
+    },
+    "nursery": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "nursing_home": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "oast_house": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "ocean": {
+      "mapped": true,
+      "targets": {
+        "nature": 0.9,
+        "viewpoint": 0.75
+      }
+    },
+    "office": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "office_building": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "office_cubicles": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "oilrig": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "operating_room": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "orchard": {
+      "mapped": true,
+      "targets": {
+        "nature": 0.8,
+        "attraction": 0.4
+      }
+    },
+    "orchestra_pit": {
+      "mapped": true,
+      "targets": {
+        "cultural_center": 0.8,
+        "entertainment": 0.4
+      }
+    },
+    "pagoda": {
+      "mapped": true,
+      "targets": {
+        "religious": 1.0,
+        "landmark": 0.6
+      }
+    },
+    "palace": {
+      "mapped": true,
+      "targets": {
+        "architecture": 0.9,
+        "landmark": 0.9,
+        "attraction": 0.75
+      }
+    },
+    "pantry": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "park": {
+      "mapped": true,
+      "targets": {
+        "park": 0.95,
+        "nature": 0.5,
+        "attraction": 0.4
+      }
+    },
+    "parking_garage/indoor": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "parking_garage/outdoor": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "parking_lot": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "pasture": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "patio": {
+      "mapped": true,
+      "targets": {
+        "cafe": 0.45,
+        "restaurant": 0.45,
+        "homestay": 0.25
+      }
+    },
+    "pavilion": {
+      "mapped": true,
+      "targets": {
+        "park": 0.5,
+        "architecture": 0.5,
+        "landmark": 0.4
+      }
+    },
+    "pet_shop": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "pharmacy": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "phone_booth": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "physics_laboratory": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "picnic_area": {
+      "mapped": true,
+      "targets": {
+        "park": 0.8,
+        "nature": 0.6
+      }
+    },
+    "pier": {
+      "mapped": true,
+      "targets": {
+        "viewpoint": 0.5,
+        "nature": 0.5,
+        "attraction": 0.4
+      }
+    },
+    "pizzeria": {
+      "mapped": true,
+      "targets": {
+        "restaurant": 0.95,
+        "fast_food": 0.4
+      }
+    },
+    "playground": {
+      "mapped": true,
+      "targets": {
+        "park": 0.75,
+        "entertainment": 0.4
+      }
+    },
+    "playroom": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "plaza": {
+      "mapped": true,
+      "targets": {
+        "public_space": 0.9,
+        "landmark": 0.5,
+        "attraction": 0.4
+      }
+    },
+    "pond": {
+      "mapped": true,
+      "targets": {
+        "nature": 0.8,
+        "park": 0.45
+      }
+    },
+    "porch": {
+      "mapped": true,
+      "targets": {
+        "cafe": 0.5,
+        "homestay": 0.7,
+        "hotel_or_resort": 0.45
+      }
+    },
+    "promenade": {
+      "mapped": true,
+      "targets": {
+        "public_space": 0.85,
+        "viewpoint": 0.45,
+        "attraction": 0.4
+      }
+    },
+    "pub/indoor": {
+      "mapped": true,
+      "targets": {
+        "restaurant": 0.75,
+        "entertainment": 0.35
+      }
+    },
+    "racecourse": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "raceway": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "raft": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "railroad_track": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "rainforest": {
+      "mapped": true,
+      "targets": {
+        "nature": 0.95,
+        "attraction": 0.5
+      }
+    },
+    "reception": {
+      "mapped": true,
+      "targets": {
+        "hotel_or_resort": 0.65,
+        "hotel": 0.65
+      }
+    },
+    "recreation_room": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "repair_shop": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "residential_neighborhood": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "restaurant": {
+      "mapped": true,
+      "targets": {
+        "restaurant": 1.0
+      }
+    },
+    "restaurant_kitchen": {
+      "mapped": true,
+      "targets": {
+        "restaurant": 0.5
+      }
+    },
+    "restaurant_patio": {
+      "mapped": true,
+      "targets": {
+        "restaurant": 0.95,
+        "cafe": 0.3
+      }
+    },
+    "rice_paddy": {
+      "mapped": true,
+      "targets": {
+        "nature": 0.95,
+        "viewpoint": 0.85,
+        "attraction": 0.6
+      }
+    },
+    "river": {
+      "mapped": true,
+      "targets": {
+        "nature": 0.9,
+        "viewpoint": 0.65,
+        "attraction": 0.45
+      }
+    },
+    "rock_arch": {
+      "mapped": true,
+      "targets": {
+        "nature": 0.95,
+        "viewpoint": 0.8,
+        "landmark": 0.5
+      }
+    },
+    "roof_garden": {
+      "mapped": true,
+      "targets": {
+        "cafe": 0.4,
+        "restaurant": 0.35,
+        "park": 0.4
+      }
+    },
+    "rope_bridge": {
+      "mapped": true,
+      "targets": {
+        "nature": 0.6,
+        "attraction": 0.7,
+        "landmark": 0.4
+      }
+    },
+    "ruin": {
+      "mapped": true,
+      "targets": {
+        "landmark": 0.85,
+        "attraction": 0.7,
+        "architecture": 0.6
+      }
+    },
+    "runway": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "sandbox": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "sauna": {
+      "mapped": true,
+      "targets": {
+        "hotel_or_resort": 0.5,
+        "entertainment": 0.3
+      }
+    },
+    "schoolhouse": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "science_museum": {
+      "mapped": true,
+      "targets": {
+        "museum": 1.0
+      }
+    },
+    "server_room": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "shed": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "shoe_shop": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "shopfront": {
+      "mapped": true,
+      "targets": {
+        "market": 0.35,
+        "cafe": 0.2,
+        "restaurant": 0.2
+      }
+    },
+    "shopping_mall/indoor": {
+      "mapped": true,
+      "targets": {
+        "market": 0.45,
+        "entertainment": 0.35
+      }
+    },
+    "shower": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "ski_resort": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "ski_slope": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "sky": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "skyscraper": {
+      "mapped": true,
+      "targets": {
+        "architecture": 0.9,
+        "landmark": 0.6
+      }
+    },
+    "slum": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "snowfield": {
+      "mapped": true,
+      "targets": {
+        "nature": 0.8
+      }
+    },
+    "soccer_field": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "stable": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "stadium/baseball": {
+      "mapped": true,
+      "targets": {
+        "entertainment": 0.65,
+        "public_space": 0.35
+      }
+    },
+    "stadium/football": {
+      "mapped": true,
+      "targets": {
+        "entertainment": 0.7,
+        "public_space": 0.4
+      }
+    },
+    "stadium/soccer": {
+      "mapped": true,
+      "targets": {
+        "entertainment": 0.7,
+        "public_space": 0.4
+      }
+    },
+    "stage/indoor": {
+      "mapped": true,
+      "targets": {
+        "cultural_center": 0.8,
+        "entertainment": 0.6
+      }
+    },
+    "stage/outdoor": {
+      "mapped": true,
+      "targets": {
+        "cultural_center": 0.75,
+        "entertainment": 0.6
+      }
+    },
+    "staircase": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "storage_room": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "street": {
+      "mapped": true,
+      "targets": {
+        "public_space": 0.45
+      }
+    },
+    "subway_station/platform": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "supermarket": {
+      "mapped": true,
+      "targets": {
+        "market": 0.45
+      }
+    },
+    "sushi_bar": {
+      "mapped": true,
+      "targets": {
+        "restaurant": 1.0
+      }
+    },
+    "swamp": {
+      "mapped": true,
+      "targets": {
+        "nature": 0.85
+      }
+    },
+    "swimming_hole": {
+      "mapped": true,
+      "targets": {
+        "nature": 0.85,
+        "attraction": 0.45
+      }
+    },
+    "swimming_pool/indoor": {
+      "mapped": true,
+      "targets": {
+        "hotel_or_resort": 0.45,
+        "entertainment": 0.45
+      }
+    },
+    "swimming_pool/outdoor": {
+      "mapped": true,
+      "targets": {
+        "hotel_or_resort": 0.45,
+        "entertainment": 0.45,
+        "nature": 0.2
+      }
+    },
+    "synagogue/outdoor": {
+      "mapped": true,
+      "targets": {
+        "religious": 1.0
+      }
+    },
+    "television_room": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "television_studio": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "temple/asia": {
+      "mapped": true,
+      "targets": {
+        "religious": 1.0,
+        "landmark": 0.5
+      }
+    },
+    "throne_room": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "ticket_booth": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "topiary_garden": {
+      "mapped": true,
+      "targets": {
+        "park": 0.85,
+        "attraction": 0.45
+      }
+    },
+    "tower": {
+      "mapped": true,
+      "targets": {
+        "architecture": 0.85,
+        "landmark": 0.8,
+        "viewpoint": 0.4
+      }
+    },
+    "toyshop": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "train_interior": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "train_station/platform": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "tree_farm": {
+      "mapped": true,
+      "targets": {
+        "nature": 0.75
+      }
+    },
+    "tree_house": {
+      "mapped": true,
+      "targets": {
+        "homestay": 0.7,
+        "nature": 0.5,
+        "attraction": 0.4
+      }
+    },
+    "trench": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "tundra": {
+      "mapped": true,
+      "targets": {
+        "nature": 0.8
+      }
+    },
+    "underwater/ocean_deep": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "utility_room": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "valley": {
+      "mapped": true,
+      "targets": {
+        "nature": 0.95,
+        "viewpoint": 0.85,
+        "attraction": 0.5
+      }
+    },
+    "vegetable_garden": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "veterinarians_office": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "viaduct": {
+      "mapped": true,
+      "targets": {
+        "architecture": 0.6,
+        "landmark": 0.5
+      }
+    },
+    "village": {
+      "mapped": true,
+      "targets": {
+        "attraction": 0.45,
+        "homestay": 0.35,
+        "nature": 0.3
+      }
+    },
+    "vineyard": {
+      "mapped": true,
+      "targets": {
+        "nature": 0.8,
+        "attraction": 0.4,
+        "restaurant": 0.2
+      }
+    },
+    "volcano": {
+      "mapped": true,
+      "targets": {
+        "nature": 0.95,
+        "viewpoint": 0.85
+      }
+    },
+    "volleyball_court/outdoor": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "waiting_room": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "water_park": {
+      "mapped": true,
+      "targets": {
+        "entertainment": 0.95,
+        "attraction": 0.5
+      }
+    },
+    "water_tower": {
+      "mapped": true,
+      "targets": {
+        "architecture": 0.4,
+        "landmark": 0.3
+      }
+    },
+    "waterfall": {
+      "mapped": true,
+      "targets": {
+        "nature": 1.0,
+        "viewpoint": 0.8,
+        "attraction": 0.7
+      }
+    },
+    "watering_hole": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "wave": {
+      "mapped": true,
+      "targets": {
+        "nature": 0.8,
+        "viewpoint": 0.5
+      }
+    },
+    "wet_bar": {
+      "mapped": true,
+      "targets": {
+        "restaurant": 0.6,
+        "hotel_or_resort": 0.3
+      }
+    },
+    "wheat_field": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "wind_farm": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "windmill": {
+      "mapped": true,
+      "targets": {
+        "architecture": 0.6,
+        "landmark": 0.5,
+        "attraction": 0.4
+      }
+    },
+    "yard": {
+      "mapped": false,
+      "targets": {},
+      "reason": "intentionally_unmapped"
+    },
+    "youth_hostel": {
+      "mapped": true,
+      "targets": {
+        "hostel": 0.95,
+        "homestay": 0.5,
+        "hotel_or_resort": 0.4
+      }
+    },
+    "zen_garden": {
+      "mapped": true,
+      "targets": {
+        "religious": 0.6,
+        "park": 0.55,
+        "attraction": 0.4
+      }
+    }
+  }
+}

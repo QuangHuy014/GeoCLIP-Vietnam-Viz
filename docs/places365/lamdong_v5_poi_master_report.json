@@ -1,0 +1,641 @@
+{
+  "num_rows": 243,
+  "num_core": 106,
+  "num_osm_longtail_added": 137,
+  "num_osm_candidates_available": 205,
+  "num_needs_coordinates": 7,
+  "by_source": {
+    "anchor": 12,
+    "anchor_priority": 23,
+    "curated": 64,
+    "osm_longtail": 137,
+    "pending_team": 7
+  },
+  "by_group": {
+    "?": 6,
+    "cafe": 14,
+    "landmark": 207,
+    "lodging": 16
+  },
+  "by_category": {
+    "?": 6,
+    "cafe": 14,
+    "homestay": 4,
+    "hotel_or_resort": 12,
+    "landmark": 40,
+    "market": 2,
+    "museum": 5,
+    "park": 24,
+    "public_space": 1,
+    "religious": 67,
+    "viewpoint": 68
+  },
+  "by_zone": {
+    "?": 7,
+    "baoloc_core": 33,
+    "dalat_core": 182,
+    "other": 1,
+    "ql20_corridor_landmarks": 20
+  },
+  "by_fame_tier_proposed": {
+    "famous": 58,
+    "long_tail": 185
+  },
+  "dropped_district_markets": [
+    "Chợ Lạc Dương",
+    "Chợ Tu Tra",
+    "Chợ Liên Nghĩa",
+    "Cho Dinh Vanh",
+    "Cho trai mat",
+    "Chợ Bảo Lâm",
+    "Chợ Chi Lăng",
+    "Chợ Châu Sơn",
+    "Chợ Di Linh",
+    "Chợ Hòa Ninh",
+    "Chợ Liên Hiệp",
+    "Chợ Lạc Nghiệp",
+    "Chợ Lộc Quảng",
+    "Chợ Mỹ Thành",
+    "Chợ Phan Chu Trinh",
+    "Chợ Thái Phiên",
+    "Chợ Thạnh Mỹ"
+  ],
+  "merged_duplicates": [
+    {
+      "dropped": "Quảng trường Lâm Viên",
+      "dropped_source": "anchor_priority",
+      "kept": "Quảng trường Lâm Viên",
+      "reason": "same_poi_id"
+    },
+    {
+      "dropped": "Hồ Xuân Hương",
+      "dropped_source": "anchor_priority",
+      "kept": "Hồ Xuân Hương",
+      "reason": "same_poi_id"
+    },
+    {
+      "dropped": "Ga Đà Lạt",
+      "dropped_source": "anchor_priority",
+      "kept": "Ga Đà Lạt",
+      "reason": "same_poi_id"
+    },
+    {
+      "dropped": "Chợ Đà Lạt",
+      "dropped_source": "anchor_priority",
+      "kept": "Chợ Đà Lạt",
+      "reason": "same_poi_id"
+    },
+    {
+      "dropped": "Nhà thờ Domaine de Marie",
+      "dropped_source": "anchor_priority",
+      "kept": "Nhà thờ Domaine de Marie",
+      "reason": "same_poi_id"
+    },
+    {
+      "dropped": "Thiền Viện Trúc Lâm",
+      "dropped_source": "anchor_priority",
+      "kept": "Thiền Viện Trúc Lâm",
+      "reason": "same_poi_id"
+    },
+    {
+      "dropped": "Hồ Tuyền Lâm",
+      "dropped_source": "anchor_priority",
+      "kept": "Hồ Tuyền Lâm",
+      "reason": "same_poi_id"
+    },
+    {
+      "dropped": "Thác Datanla",
+      "dropped_source": "anchor_priority",
+      "kept": "Thác Datanla",
+      "reason": "same_poi_id"
+    },
+    {
+      "dropped": "Crazy House",
+      "dropped_source": "anchor_priority",
+      "kept": "Biệt Thự Hằng Nga - Crazy House",
+      "reason": "same_poi_id"
+    },
+    {
+      "dropped": "Dinh III Bảo Đại",
+      "dropped_source": "anchor_priority",
+      "kept": "Dinh III Bảo Đại",
+      "reason": "same_exact_name (0 m)"
+    },
+    {
+      "dropped": "Đồi chè Cầu Đất",
+      "dropped_source": "anchor_priority",
+      "kept": "Đồi chè Cầu Đất",
+      "reason": "same_exact_name (588 m)"
+    },
+    {
+      "dropped": "Vườn hoa thành phố Đà Lạt",
+      "dropped_source": "anchor_priority",
+      "kept": "Vườn hoa thành phố Đà Lạt",
+      "reason": "same_exact_name (348 m)"
+    },
+    {
+      "dropped": "Thung Lũng Tình Yêu",
+      "dropped_source": "anchor_priority",
+      "kept": "Thung lũng Tình Yêu",
+      "reason": "same_exact_name (298 m)"
+    },
+    {
+      "dropped": "Hồ Than Thở",
+      "dropped_source": "anchor_priority",
+      "kept": "Hồ Than Thở",
+      "reason": "same_exact_name (0 m)"
+    },
+    {
+      "dropped": "Đường hầm điêu khắc",
+      "dropped_source": "anchor_priority",
+      "kept": "Đường hầm Đất sét (Clay Tunnel)",
+      "reason": "same_spot_38m"
+    },
+    {
+      "dropped": "Núi Lang Biang",
+      "dropped_source": "anchor_priority",
+      "kept": "Núi Lang Biang",
+      "reason": "same_exact_name (0 m)"
+    },
+    {
+      "dropped": "Da Phu hill",
+      "dropped_source": "anchor_priority",
+      "kept": "Đồi Đa Phú (Săn mây)",
+      "reason": "same_name (0 m)"
+    },
+    {
+      "dropped": "Ga Trại Mát",
+      "dropped_source": "anchor_priority",
+      "kept": "Ga Trại Mát",
+      "reason": "same_exact_name (0 m)"
+    },
+    {
+      "dropped": "Chùa Linh Sơn",
+      "dropped_source": "anchor_priority",
+      "kept": "Chùa Linh Sơn",
+      "reason": "same_exact_name (0 m)"
+    },
+    {
+      "dropped": "Thác Đambri",
+      "dropped_source": "anchor_priority",
+      "kept": "Thác Đambri",
+      "reason": "same_exact_name (0 m)"
+    },
+    {
+      "dropped": "Linh Quy Pháp Ấn",
+      "dropped_source": "anchor_priority",
+      "kept": "Chùa Linh Quy Pháp Ấn",
+      "reason": "same_core_name (0 m)"
+    },
+    {
+      "dropped": "Thác Pongour",
+      "dropped_source": "anchor_priority",
+      "kept": "Thác Pongour",
+      "reason": "same_exact_name (0 m)"
+    },
+    {
+      "dropped": "Thác Voi",
+      "dropped_source": "anchor_priority",
+      "kept": "Thác Voi (Elephant Waterfall)",
+      "reason": "same_name (0 m)"
+    },
+    {
+      "dropped": "Linh Ẩn Tự",
+      "dropped_source": "anchor_priority",
+      "kept": "Chùa Linh Ẩn (Linh Ẩn Tự)",
+      "reason": "same_core_name (0 m)"
+    },
+    {
+      "dropped": "Samten Hills",
+      "dropped_source": "anchor_priority",
+      "kept": "Samten Hills Dalat",
+      "reason": "same_core_name (0 m)"
+    },
+    {
+      "dropped": "Bao Dai waterfall",
+      "dropped_source": "anchor",
+      "kept": "Thác Bảo Đại",
+      "reason": "same_core_name (41 m)"
+    },
+    {
+      "dropped": "Chợ đêm Da Lat",
+      "dropped_source": "anchor",
+      "kept": "Chợ Đà Lạt",
+      "reason": "same_name (190 m)"
+    },
+    {
+      "dropped": "Clay Tunnels - Dalat Star",
+      "dropped_source": "anchor",
+      "kept": "Đường hầm Đất sét (Clay Tunnel)",
+      "reason": "same_spot_0m"
+    },
+    {
+      "dropped": "Khu du lịch Thung Lũng Tình Yêu",
+      "dropped_source": "osm_longtail",
+      "kept": "Thung lũng Tình Yêu",
+      "reason": "name_contains (694 m)"
+    },
+    {
+      "dropped": "Thác Datanla",
+      "dropped_source": "osm_longtail",
+      "kept": "Thác Datanla",
+      "reason": "same_poi_id"
+    },
+    {
+      "dropped": "Thác Datanla",
+      "dropped_source": "osm_longtail",
+      "kept": "Thác Datanla",
+      "reason": "same_exact_name (15 m)"
+    },
+    {
+      "dropped": "Thác Hang Cọp",
+      "dropped_source": "osm_longtail",
+      "kept": "Thác Hang Cọp",
+      "reason": "same_exact_name (0 m)"
+    },
+    {
+      "dropped": "Thác Voi",
+      "dropped_source": "osm_longtail",
+      "kept": "Thác Voi (Elephant Waterfall)",
+      "reason": "same_name (0 m)"
+    },
+    {
+      "dropped": "Thác Đạ Sar",
+      "dropped_source": "osm_longtail",
+      "kept": "Thác Đạ Sar",
+      "reason": "same_poi_id"
+    },
+    {
+      "dropped": "Đèo D'Ran",
+      "dropped_source": "osm_longtail",
+      "kept": "Đèo D'Ran",
+      "reason": "same_poi_id"
+    },
+    {
+      "dropped": "Đèo D'Ran",
+      "dropped_source": "osm_longtail",
+      "kept": "Đèo D'Ran",
+      "reason": "same_exact_name (973 m)"
+    },
+    {
+      "dropped": "Đèo D'Ran",
+      "dropped_source": "osm_longtail",
+      "kept": "Đèo D'Ran",
+      "reason": "same_exact_name (1209 m)"
+    },
+    {
+      "dropped": "Đèo Mimosa",
+      "dropped_source": "osm_longtail",
+      "kept": "Đèo Mimosa",
+      "reason": "same_poi_id"
+    },
+    {
+      "dropped": "Đèo Mimosa",
+      "dropped_source": "osm_longtail",
+      "kept": "Đèo Mimosa",
+      "reason": "same_exact_name (1187 m)"
+    },
+    {
+      "dropped": "Đèo Mimosa",
+      "dropped_source": "osm_longtail",
+      "kept": "Đèo Mimosa",
+      "reason": "same_exact_name (2824 m)"
+    },
+    {
+      "dropped": "Đèo Mimosa",
+      "dropped_source": "osm_longtail",
+      "kept": "Đèo Mimosa",
+      "reason": "same_exact_name (1343 m)"
+    },
+    {
+      "dropped": "Đèo Mimosa",
+      "dropped_source": "osm_longtail",
+      "kept": "Đèo Mimosa",
+      "reason": "same_exact_name (4145 m)"
+    },
+    {
+      "dropped": "Đèo Prenn",
+      "dropped_source": "osm_longtail",
+      "kept": "Đèo Prenn",
+      "reason": "same_poi_id"
+    },
+    {
+      "dropped": "Đèo Prenn",
+      "dropped_source": "osm_longtail",
+      "kept": "Đèo Prenn",
+      "reason": "same_exact_name (4926 m)"
+    },
+    {
+      "dropped": "Đèo Prenn",
+      "dropped_source": "osm_longtail",
+      "kept": "Đèo Prenn",
+      "reason": "same_exact_name (4824 m)"
+    },
+    {
+      "dropped": "Đèo Prenn",
+      "dropped_source": "osm_longtail",
+      "kept": "Đèo Prenn",
+      "reason": "same_exact_name (4838 m)"
+    },
+    {
+      "dropped": "Đèo Prenn",
+      "dropped_source": "osm_longtail",
+      "kept": "Đèo Prenn",
+      "reason": "same_exact_name (3353 m)"
+    },
+    {
+      "dropped": "Đèo Prenn",
+      "dropped_source": "osm_longtail",
+      "kept": "Đèo Prenn",
+      "reason": "same_exact_name (4649 m)"
+    },
+    {
+      "dropped": "Đèo Prenn",
+      "dropped_source": "osm_longtail",
+      "kept": "Đèo Prenn",
+      "reason": "same_exact_name (1620 m)"
+    },
+    {
+      "dropped": "Đèo Sacom",
+      "dropped_source": "osm_longtail",
+      "kept": "Đèo Sacom",
+      "reason": "same_exact_name (1629 m)"
+    },
+    {
+      "dropped": "Đèo Sacom",
+      "dropped_source": "osm_longtail",
+      "kept": "Đèo Sacom",
+      "reason": "same_exact_name (1686 m)"
+    },
+    {
+      "dropped": "Bia chiến thắng Đèo Bảo Lộc",
+      "dropped_source": "osm_longtail",
+      "kept": "Bia chiến thắng Đèo Bảo Lộc",
+      "reason": "same_poi_id"
+    },
+    {
+      "dropped": "Thác Đambri",
+      "dropped_source": "osm_longtail",
+      "kept": "Thác Đambri",
+      "reason": "same_exact_name (0 m)"
+    },
+    {
+      "dropped": "Đèo Bảo Lộc",
+      "dropped_source": "osm_longtail",
+      "kept": "Bia chiến thắng Đèo Bảo Lộc",
+      "reason": "name_contains (802 m)"
+    },
+    {
+      "dropped": "Đèo Bảo Lộc",
+      "dropped_source": "osm_longtail",
+      "kept": "Đèo Bảo Lộc",
+      "reason": "same_exact_name (2523 m)"
+    },
+    {
+      "dropped": "Đèo Bảo Lộc",
+      "dropped_source": "osm_longtail",
+      "kept": "Bia chiến thắng Đèo Bảo Lộc",
+      "reason": "same_name (532 m)"
+    },
+    {
+      "dropped": "Bao Dai waterfall",
+      "dropped_source": "osm_longtail",
+      "kept": "Thác Bảo Đại",
+      "reason": "same_core_name (41 m)"
+    },
+    {
+      "dropped": "Thác Bobla",
+      "dropped_source": "osm_longtail",
+      "kept": "Thác Bobla",
+      "reason": "same_poi_id"
+    },
+    {
+      "dropped": "Thác Bảo Đại",
+      "dropped_source": "osm_longtail",
+      "kept": "Thác Bảo Đại",
+      "reason": "same_poi_id"
+    },
+    {
+      "dropped": "Thác Bảo Đại",
+      "dropped_source": "osm_longtail",
+      "kept": "Thác Bảo Đại",
+      "reason": "same_exact_name (23 m)"
+    },
+    {
+      "dropped": "Thác Pongour",
+      "dropped_source": "osm_longtail",
+      "kept": "Thác Pongour",
+      "reason": "same_exact_name (0 m)"
+    },
+    {
+      "dropped": "Thác Pongour",
+      "dropped_source": "osm_longtail",
+      "kept": "Thác Pongour",
+      "reason": "same_exact_name (84 m)"
+    },
+    {
+      "dropped": "Thác Pongour",
+      "dropped_source": "osm_longtail",
+      "kept": "Thác Pongour",
+      "reason": "same_exact_name (132 m)"
+    },
+    {
+      "dropped": "Dinh Bao Dai 1",
+      "dropped_source": "osm_longtail",
+      "kept": "Dinh Bao Dai 1",
+      "reason": "same_poi_id"
+    },
+    {
+      "dropped": "Dinh III Bảo Đại",
+      "dropped_source": "osm_longtail",
+      "kept": "Dinh III Bảo Đại",
+      "reason": "same_exact_name (0 m)"
+    },
+    {
+      "dropped": "Dinh Toàn Quyền",
+      "dropped_source": "osm_longtail",
+      "kept": "Dinh Toàn Quyền",
+      "reason": "same_poi_id"
+    },
+    {
+      "dropped": "Ga Trại Mát",
+      "dropped_source": "osm_longtail",
+      "kept": "Ga Trại Mát",
+      "reason": "same_exact_name (0 m)"
+    },
+    {
+      "dropped": "Ga Trại Mát",
+      "dropped_source": "osm_longtail",
+      "kept": "Ga Trại Mát",
+      "reason": "same_exact_name (113 m)"
+    },
+    {
+      "dropped": "Hồ Suối Vàng",
+      "dropped_source": "osm_longtail",
+      "kept": "Hồ Suối Vàng",
+      "reason": "same_poi_id"
+    },
+    {
+      "dropped": "Hồ Than Thở",
+      "dropped_source": "osm_longtail",
+      "kept": "Hồ Than Thở",
+      "reason": "same_exact_name (0 m)"
+    },
+    {
+      "dropped": "Hồ Tuyền Lâm",
+      "dropped_source": "osm_longtail",
+      "kept": "Hồ Tuyền Lâm",
+      "reason": "same_poi_id"
+    },
+    {
+      "dropped": "Hồ Tuyền Lâm",
+      "dropped_source": "osm_longtail",
+      "kept": "Hồ Tuyền Lâm",
+      "reason": "same_exact_name (1699 m)"
+    },
+    {
+      "dropped": "Hồ Xuân Hương",
+      "dropped_source": "osm_longtail",
+      "kept": "Hồ Xuân Hương",
+      "reason": "same_poi_id"
+    },
+    {
+      "dropped": "Hồ Đa Thiện",
+      "dropped_source": "osm_longtail",
+      "kept": "Hồ Đa Thiện",
+      "reason": "same_poi_id"
+    },
+    {
+      "dropped": "Lang Biang",
+      "dropped_source": "osm_longtail",
+      "kept": "Núi Lang Biang",
+      "reason": "same_core_name (3340 m)"
+    },
+    {
+      "dropped": "Làng Cu Lần",
+      "dropped_source": "osm_longtail",
+      "kept": "Làng Cu Lần",
+      "reason": "same_poi_id"
+    },
+    {
+      "dropped": "Núi Lang Biang",
+      "dropped_source": "osm_longtail",
+      "kept": "Núi Lang Biang",
+      "reason": "same_exact_name (0 m)"
+    },
+    {
+      "dropped": "Thiên Vương Cổ Sát (Chùa Tàu)",
+      "dropped_source": "osm_longtail",
+      "kept": "Chùa Tàu (Thiên Vương Cổ Sát)",
+      "reason": "same_core_name (206 m)"
+    },
+    {
+      "dropped": "Thung Lũng Tình Yêu",
+      "dropped_source": "osm_longtail",
+      "kept": "Thung lũng Tình Yêu",
+      "reason": "same_exact_name (298 m)"
+    },
+    {
+      "dropped": "Thung Lũng Vàng",
+      "dropped_source": "osm_longtail",
+      "kept": "Thung Lũng Vàng",
+      "reason": "same_exact_name (0 m)"
+    },
+    {
+      "dropped": "Vườn hoa Hữu nghị Việt-Nhật",
+      "dropped_source": "osm_longtail",
+      "kept": "Vườn hoa thành phố Đà Lạt",
+      "reason": "same_spot_49m"
+    },
+    {
+      "dropped": "Vườn hoa Thành phố Đà Lạt",
+      "dropped_source": "osm_longtail",
+      "kept": "Vườn hoa thành phố Đà Lạt",
+      "reason": "same_exact_name (524 m)"
+    },
+    {
+      "dropped": "Vườn hoa Trần Hưng Đạo",
+      "dropped_source": "osm_longtail",
+      "kept": "Vườn hoa Trần Hưng Đạo",
+      "reason": "same_poi_id"
+    },
+    {
+      "dropped": "Vườn hoa thành phố Đà Lạt",
+      "dropped_source": "osm_longtail",
+      "kept": "Vườn hoa thành phố Đà Lạt",
+      "reason": "same_exact_name (348 m)"
+    },
+    {
+      "dropped": "làng hoa vạn thành mới",
+      "dropped_source": "osm_longtail",
+      "kept": "Làng hoa Vạn Thành",
+      "reason": "same_spot_0m"
+    },
+    {
+      "dropped": "Đồi Tỉnh Trưởng",
+      "dropped_source": "osm_longtail",
+      "kept": "Đồi Tỉnh Trưởng",
+      "reason": "same_poi_id"
+    },
+    {
+      "dropped": "Đồi chè Cầu Đất",
+      "dropped_source": "osm_longtail",
+      "kept": "Đồi chè Cầu Đất",
+      "reason": "same_exact_name (588 m)"
+    },
+    {
+      "dropped": "Đồi trà cầu đất",
+      "dropped_source": "osm_longtail",
+      "kept": "Đồi chè Cầu Đất",
+      "reason": "same_name (0 m)"
+    },
+    {
+      "dropped": "Bảo Tàng Lâm Đồng",
+      "dropped_source": "osm_longtail",
+      "kept": "Bảo Tàng Lâm Đồng",
+      "reason": "same_poi_id"
+    },
+    {
+      "dropped": "Chùa Linh Sơn",
+      "dropped_source": "osm_longtail",
+      "kept": "Chùa Linh Sơn",
+      "reason": "same_exact_name (0 m)"
+    },
+    {
+      "dropped": "Nhà thờ Chánh tòa",
+      "dropped_source": "osm_longtail",
+      "kept": "Nhà thờ Chính tòa Đà Lạt",
+      "reason": "same_name (0 m)"
+    },
+    {
+      "dropped": "Nhà thờ Domaine de Marie",
+      "dropped_source": "osm_longtail",
+      "kept": "Nhà thờ Domaine de Marie",
+      "reason": "same_poi_id"
+    },
+    {
+      "dropped": "Thiền viện Vạn Hạnh",
+      "dropped_source": "osm_longtail",
+      "kept": "Thiền viện Vạn Hạnh",
+      "reason": "same_exact_name (0 m)"
+    },
+    {
+      "dropped": "Công Viên Bùng Binh Đồng Nai",
+      "dropped_source": "osm_longtail",
+      "kept": "Công Viên Bùng Binh Đồng Nai",
+      "reason": "same_poi_id"
+    },
+    {
+      "dropped": "Công viên Golf Valley",
+      "dropped_source": "osm_longtail",
+      "kept": "Công viên Golf Valley",
+      "reason": "same_poi_id"
+    },
+    {
+      "dropped": "Công viên Nguyễn Lương Bằng",
+      "dropped_source": "osm_longtail",
+      "kept": "Công viên Nguyễn Lương Bằng",
+      "reason": "same_poi_id"
+    }
+  ]
+}

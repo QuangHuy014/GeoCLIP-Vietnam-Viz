@@ -1,21 +1,27 @@
 # ==============================================================================
-# TOOL: Lam Dong FB-Real / Blind Eval Manifest Builder & Zero-Leakage Checker (V4-4)
+# TOOL: Eval Manifest Builder & Zero-Leakage Auditor (V4-4 -> V5)
 # RESPONSIBILITY:
-#   1) build  : scan an eval image folder (outside the repo) and write a manifest
-#               CSV with sha256 + dhash + ground truth taken from curated venues.
-#               Supported layouts:
-#                 a) <root>/<group>/<venue_slug>/<image>   (group: landmark|cafe|lodging)
-#                 b) <root>/labels.csv  with columns  file,venue_slug[,group,label_confidence]
-#   2) check  : automated anti-leakage audit
-#                 - 0 duplicated SHA-256 inside / across eval sets
-#                 - 100% eval-vs-reference-inbox image pairs have dHash > 4
-#                 - 0 raw image files inside weights/
-#               Writes docs/places365/lamdong_fb_real_leakage_report.json
+#   1) build       : scan an eval image folder (outside the repo) and write a
+#                    manifest CSV with sha256 + dhash + ground truth taken from
+#                    curated venues. Supported layouts:
+#                      a) <root>/<group>/<venue_slug>/<image>   (group: landmark|cafe|lodging)
+#                      b) <root>/<venue_slug>/<image>
+#                      c) <root>/labels.csv  with columns  file,venue_slug[,group,label_confidence]
+#   2) build-blind : manifest for the source/imagelamdong blind set
+#   3) check       : automated anti-leakage audit
+#                      - 0 duplicated SHA-256 inside / across eval sets
+#                      - 100% eval-vs-reference-inbox image pairs have dHash > 4
+#                      - 0 raw image files inside weights/
+#                    Writes docs/places365/lamdong_leakage_report.json
+#   4) check-embed : vector-level audit of eval images vs the runtime anchor bank
+#
+# The V4-4 FB-Real (Facebook screenshot) eval set was dropped in V5.
 #
 # Usage:
-#   python tools/build_lamdong_fb_real_manifest.py build
-#   python tools/build_lamdong_fb_real_manifest.py build-blind
-#   python tools/build_lamdong_fb_real_manifest.py check
+#   python tools/eval_leakage_audit.py build --root <folder> --out <manifest.csv>
+#   python tools/eval_leakage_audit.py build-blind
+#   python tools/eval_leakage_audit.py check
+#   python tools/eval_leakage_audit.py check-embed
 # ==============================================================================
 
 import argparse
@@ -44,15 +50,17 @@ PARENT_DIR = os.path.dirname(ROOT_DIR)
 DOCS_DIR = os.path.join(ROOT_DIR, "docs", "places365")
 CURATED_CSV = os.path.join(ROOT_DIR, "data", "lamdong_v1", "lamdong_curated_venues.csv")
 
-FB_REAL_DIR = os.path.join(PARENT_DIR, "eval_images", "lamdong_fb_real_eval")
 HARD20_DIR = os.path.join(PARENT_DIR, "eval_images", "lamdong_hard20_eval")
 BLIND_DIR = os.path.join(ROOT_DIR, "imagelamdong")
+V5_TEST_DIR = os.path.join(PARENT_DIR, "eval_images", "lamdong_v5_test_inbox")
 INBOX_DIR = os.path.join(PARENT_DIR, "eval_images", "lamdong_reference_inbox")
 
-FB_REAL_MANIFEST = os.path.join(DOCS_DIR, "eval_manifest_lamdong_fb_real.csv")
 BLIND_MANIFEST = os.path.join(DOCS_DIR, "eval_manifest_lamdong_blind_imagelamdong.csv")
 BLIND_LABELS = os.path.join(DOCS_DIR, "eval_labels_lamdong_blind_imagelamdong.csv")
-LEAK_REPORT = os.path.join(DOCS_DIR, "lamdong_fb_real_leakage_report.json")
+LEAK_REPORT = os.path.join(DOCS_DIR, "lamdong_leakage_report.json")
+
+# Eval sets audited by default (missing folders are simply empty).
+DEFAULT_EVAL_DIRS = {"hard20": HARD20_DIR, "blind_imagelamdong": BLIND_DIR, "v5_test": V5_TEST_DIR}
 
 MANIFEST_FIELDS = [
     "eval_id", "group", "venue_slug", "poi_name_ref", "gt_category", "gt_lat", "gt_lon",
@@ -114,7 +122,7 @@ def _labels_from_tree(root: str) -> List[Dict[str, str]]:
         else:
             group, slug = "", ""
         out.append({"path": fp, "rel": rel, "venue_slug": slug, "group": group,
-                    "label_confidence": "confirmed", "source_note": "fb_group_tree_layout"})
+                    "label_confidence": "confirmed", "source_note": "folder_tree_layout"})
     return out
 
 
@@ -208,7 +216,7 @@ def check_leakage(
     dhash_threshold: int = 4,
 ) -> Dict[str, Any]:
     """Automated zero-leakage audit. `passed` is True only when every rule holds."""
-    eval_dirs = eval_dirs or {"hard20": HARD20_DIR, "fb_real": FB_REAL_DIR, "blind_imagelamdong": BLIND_DIR}
+    eval_dirs = eval_dirs or dict(DEFAULT_EVAL_DIRS)
     weights_dir = weights_dir or os.path.join(ROOT_DIR, "weights")
 
     eval_fps: Dict[str, List[Dict[str, str]]] = {k: _fingerprint_dir(v) for k, v in eval_dirs.items()}
@@ -299,7 +307,7 @@ def check_embedding_leakage(
     """
     import numpy as np
 
-    eval_dirs = eval_dirs or {"hard20": HARD20_DIR, "fb_real": FB_REAL_DIR, "blind_imagelamdong": BLIND_DIR}
+    eval_dirs = eval_dirs or dict(DEFAULT_EVAL_DIRS)
     gc_dir = os.path.join(ROOT_DIR, "weights", "geoclip_lamdong")
     anchors_npy = anchors_npy or os.path.join(gc_dir, "lamdong_visual_anchors.npy")
     anchors_meta = anchors_meta or os.path.join(gc_dir, "lamdong_visual_anchors_meta.json")
@@ -349,12 +357,13 @@ def check_embedding_leakage(
 
 
 def main(argv: Optional[Sequence[str]] = None) -> int:
-    ap = argparse.ArgumentParser(description="Lam Dong FB-Real / Blind eval manifest & leakage checker (V4-4)")
+    ap = argparse.ArgumentParser(description="Eval manifest builder & zero-leakage auditor (Lam Dong)")
     sub = ap.add_subparsers(dest="cmd", required=True)
-    b = sub.add_parser("build", help="Build FB-Real manifest from eval_images/lamdong_fb_real_eval")
-    b.add_argument("--root", default=FB_REAL_DIR)
+    b = sub.add_parser("build", help="Build an eval manifest from an image folder outside the repo")
+    b.add_argument("--root", required=True)
     b.add_argument("--labels", default=None, help="Optional labels.csv (default: <root>/labels.csv if present)")
-    b.add_argument("--out", default=FB_REAL_MANIFEST)
+    b.add_argument("--out", required=True)
+    b.add_argument("--id-prefix", default="LDEV")
     bb = sub.add_parser("build-blind", help="Build manifest for source/imagelamdong blind set")
     bb.add_argument("--labels", default=BLIND_LABELS)
     bb.add_argument("--out", default=BLIND_MANIFEST)
@@ -371,12 +380,12 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
 
     if args.cmd == "build":
         if not os.path.isdir(args.root):
-            print(f"[FB-Real] Folder not found: {args.root}\n"
+            print(f"[Eval manifest] Folder not found: {args.root}\n"
                   f"Create it outside the repo with layout <group>/<venue_slug>/<image> "
                   f"(group = landmark|cafe|lodging) or add a labels.csv (file,venue_slug,group).")
             return 2
         labels = args.labels or os.path.join(args.root, "labels.csv")
-        summary = build_manifest(args.root, args.out, "LDFB", labels_csv=labels)
+        summary = build_manifest(args.root, args.out, args.id_prefix, labels_csv=labels)
     elif args.cmd == "build-blind":
         summary = build_manifest(BLIND_DIR, args.out, "LDBL", labels_csv=args.labels)
     else:

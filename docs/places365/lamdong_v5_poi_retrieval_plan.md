@@ -1,7 +1,7 @@
 # Kế hoạch V5 — Nhận diện Địa điểm Lâm Đồng bằng Kho ảnh POI & Model Nhóm Tự Train
 
 - **Ngày lập:** 24/12/2026
-- **Trạng thái:** `ĐÃ DUYỆT HƯỚNG — CHỜ BẮT ĐẦU GIAI ĐOẠN 0`
+- **Trạng thái:** `GĐ 0 XONG (trừ 0.4 chờ nhóm duyệt, 0.5 chờ dung lượng ổ) — CHỜ BẮT ĐẦU GĐ 1`
 - **Phạm vi:** Chỉ Lâm Đồng. TP.HCM giữ nguyên `HCMCV3Engine` (0 hồi quy) cho tới Giai đoạn 6.
 - **Bỏ:** toàn bộ hướng FB-Real (ảnh chụp màn hình Facebook / check-in).
 - **Kế thừa từ:** [`lamdong_v4_report.md`](./lamdong_v4_report.md) (số liệu sạch V4-4 là baseline).
@@ -106,12 +106,23 @@ Mỗi ảnh test có `fame_tier` của POI: `famous` (địa danh nổi tiếng)
 
 **Gate 0:** danh sách POI 150–250 điểm được nhóm duyệt; test suite hiện tại vẫn PASS sau khi gỡ FB-Real; `torch.cuda.is_available() == True` (hoặc ghi nhận chạy CPU).
 
+**Kết quả GĐ 0 (24/12/2026):**
+
+| Hạng mục | Kết quả |
+|---|---|
+| 0.1 Baseline | Commit `4cb58b8` + tag `v4-4-baseline`; test trước thay đổi: `187` PASS (1 skip). `training/data_meta/hcmc_mapillary_v3_raw.csv` (228 MB, vượt giới hạn GitHub) đưa vào `.gitignore` |
+| 0.2 Gỡ FB-Real | `tools/build_lamdong_fb_real_manifest.py` → `tools/eval_leakage_audit.py` (giữ bộ kiểm tra rò rỉ dùng chung, bỏ lệnh/thư mục FB-Real, thêm thư mục test V5); `eval_lamdong_v3.py` bỏ tập FB-Real (khóa báo cáo mới `blind_lamdong`, vẫn đọc được snapshot cũ); `ingest_tourism_reference_bank.py` chặn rò rỉ với tập blind + tập test V5 thay cho FB-Real; test đổi tên `tests/test_ld_v4_4_bank_and_leakage.py`. `social_image_adapter` giữ nguyên (HCMC đang dùng) — quyết định ở GĐ 2 |
+| 0.3 POI chủ | `tools/build_lamdong_poi_master.py` → `data/lamdong_v1/lamdong_poi_master.csv`: **243 POI** = 64 curated + 35 anchor + 7 chờ tọa độ + 137 long-tail OSM (ứng viên, GĐ 1 sẽ loại POI không đủ ảnh); đề xuất `58 famous / 185 long_tail`; bỏ 17 chợ huyện; 96 lần gộp trùng ghi tại `docs/places365/lamdong_v5_poi_master_report.json`; test `tests/test_ld_v5_0_poi_master.py` (12) |
+| 0.4 Nhóm duyệt | **Chờ nhóm**: sửa `fame_tier`, xóa POI không muốn hỗ trợ, điền tọa độ 7 dòng `needs_coordinates`, đổi `review_status` → `approved` |
+| 0.5 PyTorch CUDA | **Hoãn**: wheel `torch 2.13.0+cu130` nặng 1,9 GB khi tải, cài xong lớn hơn nhiều; ổ P: còn ~3,3 GB → không cài an toàn được. Tạm chạy CPU local, việc nặng (GĐ 2 benchmark lớn, GĐ 3 train) chạy trên Colab GPU |
+| Test sau GĐ 0 | `199` PASS (1 skip), 0 lỗi |
+
 ### GĐ 1 — Gom kho ảnh tự động + bổ sung tay (3–5 ngày, chạy song song với nhóm)
 
 | # | Việc | File / Sản phẩm | Ai |
 |---|---|---|---|
 | 1.1 | Tool gom ảnh theo tên + tọa độ POI, mỗi nguồn là 1 adapter, có cache + throttle + tôn trọng `Retry-After`: **(A)** Openverse (đã gồm ảnh Flickr CC + Wikimedia, không cần Flickr Pro), **(A)** Wikimedia Commons geosearch/search (tái dùng `search_wikimedia_commons_urls`, gọi tuần tự), **(B — đã chốt)** SerpApi Google Images (`engine=google_images`) chỉ cho POI còn < 15 ảnh sau tầng A, ưu tiên cafe/homestay/khách sạn; ngân sách gói free 250 lượt/tháng, tool có bộ đếm quota + cache truy vấn để không tốn lượt lặp lại, chạy `--dry-run` liệt kê truy vấn trước khi tiêu lượt | `tools/collect_poi_reference_images.py` → `data/lamdong_v1/poi_gallery_manifest.jsonl` | Claude |
-| 1.2 | Đăng ký ứng dụng Openverse miễn phí (OAuth `client_id/secret` → `.env`: `OPENVERSE_CLIENT_ID`, `OPENVERSE_CLIENT_SECRET`); chọn User-Agent có URL/email liên hệ của nhóm cho Wikimedia (`WIKIMEDIA_UA`); tạo tài khoản SerpApi gói free và dán key vào `.env` (`SERPAPI_KEY`) | `.env` | **Anh** |
+| 1.2 | Đăng ký ứng dụng Openverse miễn phí (OAuth `client_id/secret` → `.env`: `OPENVERSE_CLIENT_ID`, `OPENVERSE_CLIENT_SECRET`); chọn User-Agent có URL/email liên hệ của nhóm cho Wikimedia (`WIKIMEDIA_USER_AGENT`); tạo tài khoản SerpApi gói free và dán key vào `.env` (`SERPAPI_API_KEY`) | `.env` | **Anh** |
 | 1.3 | Tự làm sạch: lọc trùng SHA/dHash, cổng CLIP image-text (tái dùng), loại ảnh lạc cụm (cosine tới tâm POI thấp), ảnh quá nhỏ | trong 1.1 | Claude |
 | 1.4 | Tách tập: VAL theo tác giả/nguồn; T1/T2 theo kiểm tra rò rỉ | `docs/places365/eval_manifest_lamdong_v5_{t1,t2,t4}.csv` | Claude |
 | 1.5 | Báo cáo độ phủ: liệt kê POI < 15 ảnh kho → checklist cho nhóm | `tools/report_poi_coverage.py` | Claude |

@@ -3,11 +3,11 @@
 # RESPONSIBILITY:
 #   Set A: Hard-20 Lam Dong (n=39) - Base GeoCLIP vs GeoCLIP-LamDong vs Unified V3
 #          Gate V4: median <= 150 m, POI Top-1 >= 65 %, POI Top-5 >= 85 %
-#   Set B: Blind / FB-Real Lam Dong (landmark + cafe + lodging) - Top-1, Top-5,
+#   Set B: Blind Lam Dong (landmark + cafe + lodging) - Top-1, Top-5,
 #          Best-of-Top-5 error, OOD false-block rate on cafe/lodging (<= 5 %),
-#          honest per-case failure analysis. Sources:
-#            - docs/places365/eval_manifest_lamdong_fb_real.csv  (if images exist)
+#          honest per-case failure analysis. Source:
 #            - docs/places365/eval_manifest_lamdong_blind_imagelamdong.csv
+#          (the V4-4 FB-Real set was dropped in V5)
 #   Set C: Cross-Region Auto-Routing HCMC + Lam Dong (n=79) - >= 92 % and 0 %
 #          HCMC per-case regression vs the frozen "before" snapshot.
 #   + Kauai OOD sanity check, latency delta of the V4-4 multi-crop path.
@@ -69,7 +69,7 @@ def _load_hard20_rows(csv_path: str, eval_dir: str) -> List[Dict[str, Any]]:
 
 
 def _load_labeled_rows(csv_path: str, images_root: str, set_name: str) -> List[Dict[str, Any]]:
-    """Rows from an FB-Real / blind manifest. Unlabeled rows are kept for reporting only."""
+    """Rows from a blind eval manifest. Unlabeled rows are kept for reporting only."""
     rows: List[Dict[str, Any]] = []
     if not os.path.exists(csv_path):
         return rows
@@ -373,7 +373,8 @@ def evaluate_gates(report: Dict[str, Any]) -> Dict[str, Any]:
         gates["A_median_le_150m"] = a["median_error_km"] <= GATE_A["median_error_km_max"]
         gates["A_top1_ge_65"] = a["poi_name_top1_pct"] >= GATE_A["poi_top1_pct_min"]
         gates["A_top5_ge_85"] = a["poi_name_top5_pct"] >= GATE_A["poi_top5_pct_min"]
-    b = report.get("blind_fb_real_lamdong") or {}
+    # "blind_fb_real_lamdong" is the pre-V5 key kept for reading frozen snapshots
+    b = report.get("blind_lamdong") or report.get("blind_fb_real_lamdong") or {}
     ofb = (b.get("ood_false_block_cafe_lodging") or {}).get("pct")
     if ofb is not None:
         gates["B_ood_false_block_le_5"] = ofb <= GATE_B["ood_false_block_pct_max"]
@@ -408,9 +409,6 @@ def run_eval(sets: str = "A,B,C", base_compare: bool = True) -> Dict[str, Any]:
         os.path.join(PARENT_DIR, "eval_images", "hcmc_hard20_eval"),
     )
     b_rows = _load_labeled_rows(
-        os.path.join(DOCS_DIR, "eval_manifest_lamdong_fb_real.csv"),
-        os.path.join(PARENT_DIR, "eval_images", "lamdong_fb_real_eval"), "fb_real",
-    ) + _load_labeled_rows(
         os.path.join(DOCS_DIR, "eval_manifest_lamdong_blind_imagelamdong.csv"),
         os.path.join(ROOT_DIR, "imagelamdong"), "blind_imagelamdong",
     )
@@ -438,7 +436,7 @@ def run_eval(sets: str = "A,B,C", base_compare: bool = True) -> Dict[str, Any]:
         if os.path.exists(meta_p):
             with open(meta_p, "r", encoding="utf-8") as f:
                 anchor_norms = {normalize_vn_text(a["name"]) for a in (json.load(f).get("anchors") or [])}
-        report["blind_fb_real_lamdong"] = eval_set_b(router, b_rows, anchor_norms)
+        report["blind_lamdong"] = eval_set_b(router, b_rows, anchor_norms)
         print("[V4-4 Eval] Set B done", flush=True)
 
     if "C" in want:
@@ -459,8 +457,8 @@ def run_eval(sets: str = "A,B,C", base_compare: bool = True) -> Dict[str, Any]:
     with open(out_path, "w", encoding="utf-8") as f:
         json.dump(report, f, ensure_ascii=False, indent=2)
     printable = {k: v for k, v in report.items() if k not in ("lamdong_cases",)}
-    if "blind_fb_real_lamdong" in printable:
-        printable["blind_fb_real_lamdong"] = {k: v for k, v in printable["blind_fb_real_lamdong"].items() if k != "cases"}
+    if "blind_lamdong" in printable:
+        printable["blind_lamdong"] = {k: v for k, v in printable["blind_lamdong"].items() if k != "cases"}
     print(json.dumps(printable, ensure_ascii=False, indent=2))
     print(f"[V4-4 Eval] wrote {os.path.relpath(out_path, ROOT_DIR)}")
     return report

@@ -6,7 +6,7 @@
 #        - Curated Wikimedia Commons photo URLs (0 dashcam URLs)
 #        - Local team inbox folders: `..\eval_images\lamdong_reference_inbox\<venue_slug>\`
 #        - Curated venue registry: `data/lamdong_v1/lamdong_curated_venues.csv`
-#   3) Enforce anti-leakage dHash (> 4) against Hard-20 & FB-Real eval manifests
+#   3) Enforce anti-leakage dHash (> 4) against Hard-20, blind & V5 test eval sets
 #   4) Export Dual-Embedding vectors (`CLIP 768-D fp16` + `MegaLoc PCA-1024 fp16`)
 #      into `weights/geoclip_lamdong/` with SHA-256 manifest verification.
 # ==============================================================================
@@ -105,8 +105,8 @@ def load_eval_dhashes(eval_manifest_paths: Sequence[str]) -> List[str]:
 
 # ------------------------------------------------------------------------------
 # V4-4 Zero-Leakage: fingerprint the ACTUAL eval image files (not only manifest
-# dhash columns) so the blind test set `source/imagelamdong/` and the FB-Real
-# folder are protected even when their manifests are missing or incomplete.
+# dhash columns) so the blind test set `source/imagelamdong/` and the V5 test
+# inbox are protected even when their manifests are missing or incomplete.
 # ------------------------------------------------------------------------------
 IMAGE_EXTS = (".jpg", ".jpeg", ".png", ".webp", ".bmp")
 
@@ -115,7 +115,7 @@ def default_eval_image_dirs(region_id: str = "lamdong") -> List[str]:
     parent = os.path.dirname(ROOT_DIR)
     return [
         os.path.join(parent, "eval_images", f"{region_id}_hard20_eval"),
-        os.path.join(parent, "eval_images", f"{region_id}_fb_real_eval"),
+        os.path.join(parent, "eval_images", f"{region_id}_v5_test_inbox"),
         os.path.join(ROOT_DIR, "imagelamdong") if region_id == "lamdong" else "",
     ]
 
@@ -700,11 +700,13 @@ def build_dual_reference_bank(
     production_mode = eval_manifests is None
     manifests = list(eval_manifests or [
         os.path.join(ROOT_DIR, "docs", "places365", f"eval_manifest_{region_id}_hard20.csv"),
-        os.path.join(ROOT_DIR, "docs", "places365", f"eval_manifest_{region_id}_fb_real.csv"),
+        os.path.join(ROOT_DIR, "docs", "places365", f"eval_manifest_{region_id}_blind_imagelamdong.csv"),
+        os.path.join(ROOT_DIR, "docs", "places365", f"eval_manifest_{region_id}_v5_t1.csv"),
+        os.path.join(ROOT_DIR, "docs", "places365", f"eval_manifest_{region_id}_v5_t2.csv"),
     ])
     eval_dhashes = load_eval_dhashes(manifests)
 
-    # Fingerprint actual eval image files (Hard-20 + FB-Real + imagelamdong blind set).
+    # Fingerprint actual eval image files (Hard-20 + V5 test inbox + imagelamdong blind set).
     # In production (no explicit manifests) default dirs are always scanned; tests
     # stay hermetic unless they pass eval_image_dirs explicitly.
     if eval_image_dirs is None:

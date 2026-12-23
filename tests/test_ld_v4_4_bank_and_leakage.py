@@ -1,5 +1,5 @@
 # ==============================================================================
-# TEST SUITE: Lam Dong V4-4 — FB-Real eval tooling, Multi-Crop background views,
+# TEST SUITE: Lam Dong V4-4 — eval manifest & leakage audit, Multi-Crop views,
 #             neon OCR contrast, CLIP anchor quality gate, embedding-level leak
 #             guard (prune + build), curated venue registry 60-80, eval gates.
 # All tests are CPU-only and load NO model weights.
@@ -22,7 +22,7 @@ if ROOT_DIR not in sys.path:
 
 from src.core.social_image_adapter import adapt_social_image, build_background_crops, enhance_ocr_contrast
 from tools.build_hcmc_osm_pois import normalize_vn_text
-from tools.build_lamdong_fb_real_manifest import (
+from tools.eval_leakage_audit import (
     build_manifest,
     check_embedding_leakage,
     check_leakage,
@@ -256,10 +256,10 @@ class TestEmbeddingLeakGuard(unittest.TestCase):
         self.assertEqual(rep["suspected_near_duplicates"][0]["nearest_anchor"], "C")
 
 
-class TestFBRealManifestAndLeakage(unittest.TestCase):
+class TestEvalManifestAndLeakage(unittest.TestCase):
     def test_manifest_from_tree_and_sha_dhash_audit(self):
         tmp = tempfile.mkdtemp(dir=os.environ.get("TMP") or None)
-        root = os.path.join(tmp, "fb_real")
+        root = os.path.join(tmp, "set_a")
         cafe_dir = os.path.join(root, "cafe", "tui_mo_to_cafe")
         os.makedirs(cafe_dir)
         img = _textured(120, 160, 3)
@@ -283,7 +283,7 @@ class TestFBRealManifestAndLeakage(unittest.TestCase):
         img.resize((240, 320)).save(os.path.join(inbox, "ref.jpg"))
         weights = os.path.join(tmp, "weights")
         os.makedirs(weights)
-        rep = check_leakage({"fb_real": root, "blind": other}, os.path.join(tmp, "inbox"), weights, out_json=None)
+        rep = check_leakage({"set_a": root, "blind": other}, os.path.join(tmp, "inbox"), weights, out_json=None)
         self.assertFalse(rep["passed"])
         self.assertFalse(rep["rules"]["sha256_unique"])
         self.assertFalse(rep["rules"]["dhash_gt_threshold_all_pairs"])
@@ -307,7 +307,7 @@ class TestEvalReportingHelpers(unittest.TestCase):
     def test_gates(self):
         report = {
             "hard20_lamdong": {"lamdong_unified_v3": {"median_error_km": 0.12, "poi_name_top1_pct": 66.0, "poi_name_top5_pct": 84.0}},
-            "blind_fb_real_lamdong": {"ood_false_block_cafe_lodging": {"pct": 0.0}},
+            "blind_lamdong": {"ood_false_block_cafe_lodging": {"pct": 0.0}},
             "cross_region_auto_routing": {"overall_acc_pct": 92.41},
             "comparison": {"set_c": {"hcmc_new_regressions": []}, "set_a_latency_delta_pct": 9.0},
         }

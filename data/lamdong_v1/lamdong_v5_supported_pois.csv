@@ -10,6 +10,7 @@ lamdong_osm_1fb6e541ad510b85,bo_ho_dinh_van,Bờ hồ Đinh Văn,viewpoint,core,
 lamdong_osm_5f10ff9871c29305,bung_binh_ha_giang,Bùng Binh Hà Giang,park,core,long_tail,5,unsupported_few_photos,long_tail with 5 < 10 clean photos
 lamdong_osm_ef5550874e0bfa1b,bung_binh_lam_ha,Bùng binh Lâm Hà,park,core,long_tail,2,unsupported_few_photos,long_tail with 2 < 10 clean photos
 curated_cao_dang_su_pham,cao_dang_su_pham,Trường Cao đẳng Sư phạm Đà Lạt,landmark,core,famous,43,supported,
+curated_cap_treo_da_lat,cap_treo_da_lat,Cáp treo Đà Lạt (Đồi Robin),landmark,core,famous,24,supported,
 lamdong_osm_086a3aed1baa01ee,cau_ba_ho_chuc,Cầu Bá Hộ Chúc,landmark,candidate,long_tail,0,unsupported_few_photos,long_tail with 0 < 10 clean photos
 lamdong_osm_438182049367b85d,cau_bidoup,Cầu Biđoúp,landmark,candidate,long_tail,0,unsupported_few_photos,long_tail with 0 < 10 clean photos
 lamdong_osm_be1d53de6a346944,cau_cam_ly,Cầu Cam Ly,landmark,candidate,long_tail,0,unsupported_few_photos,long_tail with 0 < 10 clean photos
@@ -224,6 +225,7 @@ lamdong_osm_e9909df066304d8b,to_dinh_sac_tu_giac_nguyen,Tổ Đình Sắc Tứ G
 curated_ttc_ngoc_lan,ttc_ngoc_lan_hotel,TTC Hotel Ngọc Lan,hotel_or_resort,core,long_tail,34,supported,
 curated_tui_mo_to,tui_mo_to_cafe,Tiệm Cà Phê Túi Mơ To,cafe,core,long_tail,30,supported,
 curated_tuyet_tinh_coc,tuyet_tinh_coc,Tuyệt Tình Cốc Đà Lạt,landmark,core,famous,42,supported,
+curated_vong_xoay_trai_mat,vong_xoay_trai_mat,Vòng xoay Trại Mát (Bông Atiso),public_space,core,long_tail,10,supported_needs_photos,10 < 15 clean photos
 lamdong_osm_12b4f4a4e305b468,vuon_dau_88,Vườn dâu 88,landmark,candidate,long_tail,0,unsupported_few_photos,long_tail with 0 < 10 clean photos
 lamdong_osm_477b63f5612f852d,vuon_dau_cong_nghe_cao_binh_yen,Vườn dâu Công nghệ cao Bình Yên,landmark,candidate,long_tail,0,unsupported_few_photos,long_tail with 0 < 10 clean photos
 lamdong_osm_4fdab780893dec06,vuon_hoa_anh_sang,Vườn hoa Ánh Sáng,park,candidate,long_tail,0,unsupported_few_photos,long_tail with 0 < 10 clean photos

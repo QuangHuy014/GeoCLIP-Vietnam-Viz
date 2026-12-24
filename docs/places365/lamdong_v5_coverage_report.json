@@ -1,35 +1,36 @@
 {
-  "num_pois": 235,
+  "num_pois": 237,
   "target_per_poi": 15,
-  "pois_at_target": 121,
-  "pct_pois_at_target": 51.49,
-  "pois_core_at_target": 85,
-  "pois_core_total": 98,
+  "pois_at_target": 122,
+  "pct_pois_at_target": 51.48,
+  "pois_core_at_target": 86,
+  "pois_core_total": 100,
   "buckets": {
     "0": 60,
     "1-4": 20,
     "5-9": 26,
-    "10-14": 8,
-    "15-29": 49,
+    "10-14": 9,
+    "15-29": 50,
     "30+": 72
   },
-  "kept_images_total": 4379,
+  "kept_images_total": 4413,
   "kept_by_source": {
-    "openverse": 637,
+    "openverse": 661,
     "serpapi": 3353,
-    "wikimedia": 389
+    "wikimedia": 389,
+    "inbox": 10
   },
   "kept_by_license": {
-    "cc-by-nc-sa": 159,
-    "cc-by": 133,
-    "unknown_copyright_research_only": 3353,
+    "cc-by-nc-sa": 167,
+    "cc-by": 134,
+    "unknown_copyright_research_only": 3363,
     "CC BY-SA 2.0": 62,
     "Public domain": 87,
     "CC BY-SA 3.0": 86,
-    "cc-by-nc-nd": 119,
-    "cc-by-nc": 53,
+    "cc-by-nc-nd": 121,
+    "cc-by-nc": 54,
     "cc-by-nd": 10,
-    "cc-by-sa": 135,
+    "cc-by-sa": 147,
     "CC BY-SA 4.0": 113,
     "CC BY 2.0": 17,
     "CC0": 3,
@@ -40,18 +41,20 @@
   },
   "reject_reasons": {
     "geo_only_unnamed": 522,
-    "offtopic_clip": 408,
+    "offtopic_clip": 412,
     "dup_sha256": 10,
-    "download_failed:HTTPError": 279,
+    "download_failed:HTTPError": 281,
     "dup_dhash": 151,
     "cross_poi_dup": 333,
-    "decode_failed": 687,
+    "decode_failed": 708,
     "too_small": 19,
     "outlier": 34,
-    "download_failed:URLError": 66
+    "download_failed:URLError": 66,
+    "manual_review_view_not_poi": 35,
+    "manual_review_not_this_place": 15
   },
   "split_totals": {
-    "gallery": 3763,
+    "gallery": 3797,
     "val": 388,
     "t1_candidate": 228
   },
@@ -1776,6 +1779,23 @@
       "support_status": "supported_needs_photos"
     },
     {
+      "poi_id": "curated_vong_xoay_trai_mat",
+      "venue_slug": "vong_xoay_trai_mat",
+      "name": "Vòng xoay Trại Mát (Bông Atiso)",
+      "category": "public_space",
+      "tier": "core",
+      "fame_tier": "long_tail",
+      "candidates": 48,
+      "kept": 10,
+      "gallery": 10,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {
+        "inbox": 10
+      },
+      "support_status": "supported_needs_photos"
+    },
+    {
       "poi_id": "lamdong_osm_2bd0986d9f8409cc",
       "venue_slug": "ho_dambri",
       "name": "Hồ Dambri",
@@ -2344,6 +2364,23 @@
       "by_source": {
         "wikimedia": 18,
         "openverse": 5
+      },
+      "support_status": "supported"
+    },
+    {
+      "poi_id": "curated_cap_treo_da_lat",
+      "venue_slug": "cap_treo_da_lat",
+      "name": "Cáp treo Đà Lạt (Đồi Robin)",
+      "category": "landmark",
+      "tier": "core",
+      "fame_tier": "famous",
+      "candidates": 63,
+      "kept": 24,
+      "gallery": 24,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {
+        "openverse": 24
       },
       "support_status": "supported"
     },
@@ -4022,9 +4059,9 @@
     }
   ],
   "support_status_counts": {
-    "supported": 121,
+    "supported": 122,
     "unsupported_few_photos": 103,
-    "supported_needs_photos": 11
+    "supported_needs_photos": 12
   },
-  "supported_pois": 132
+  "supported_pois": 134
 }

@@ -2268,6 +2268,51 @@
    "address": "",
    "ward": "",
    "province": "Tỉnh Lâm Đồng"
+  },
+  {
+   "poi_id": "curated_vong_xoay_trai_mat",
+   "venue_slug": "vong_xoay_trai_mat",
+   "name": "Vòng xoay Trại Mát (Bông Atiso)",
+   "aliases": [
+    "Vong xoay Trai Mat",
+    "Bung binh Trai Mat",
+    "Bong Atiso Trai Mat",
+    "Bieu tuong bong Atiso Trai Mat",
+    "Vong xoay Xuan Truong"
+   ],
+   "category": "public_space",
+   "category_label": "Quảng trường",
+   "group": "landmark",
+   "fame_tier": "long_tail",
+   "lat": 11.946736,
+   "lon": 108.491355,
+   "district": "TP. Đà Lạt",
+   "address": "Bùng binh Trại Mát, Quốc lộ 20, Trại Mát, TP. Đà Lạt, Tỉnh Lâm Đồng",
+   "ward": "",
+   "province": "Tỉnh Lâm Đồng"
+  },
+  {
+   "poi_id": "curated_cap_treo_da_lat",
+   "venue_slug": "cap_treo_da_lat",
+   "name": "Cáp treo Đà Lạt (Đồi Robin)",
+   "aliases": [
+    "Cap treo Da Lat",
+    "Da Lat Cable Car",
+    "Dalat Cable Car",
+    "Doi Robin",
+    "Robin Hill",
+    "Cap treo Robin"
+   ],
+   "category": "landmark",
+   "category_label": "Địa danh tham quan",
+   "group": "landmark",
+   "fame_tier": "famous",
+   "lat": 11.923039,
+   "lon": 108.44343,
+   "district": "TP. Đà Lạt",
+   "address": "Đồi Robin, Đèo Prenn, TP. Đà Lạt, Tỉnh Lâm Đồng",
+   "ward": "",
+   "province": "Tỉnh Lâm Đồng"
   }
  ]
 }

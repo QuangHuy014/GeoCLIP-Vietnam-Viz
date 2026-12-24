@@ -3,8 +3,8 @@
   "region_id": "lamdong",
   "engine": "poi_retrieval_v5",
   "backbone": "megaloc_lora",
-  "gallery_photos": 3552,
-  "gallery_pois": 131,
+  "gallery_photos": 3586,
+  "gallery_pois": 133,
   "lora_best_epoch": 11,
   "reranker_ablation": "retrieval+poi_z+ocr",
   "confidence_tiers": {
@@ -12,9 +12,9 @@
     "medium": 0.2
   },
   "artifacts_sha256": {
-    "poi_gallery_megaloc_lora_fp16.npy": "efe32074fa6488f8464b231c111107a97bf0047db1d61d20148d5fb48ea726e6",
-    "poi_gallery_megaloc_lora_meta.json": "f5d7994f11b910b329f28af618b2d96690795dfceb3300ea7f8ffc034e0b09d2",
-    "poi_meta.json": "1b87f488b2133776dd5f64629de8386cd4ae61d2eb7628bbb3c15fa0092f9b83",
+    "poi_gallery_megaloc_lora_fp16.npy": "4fb8b2b51be2f405df4271d33be04322dd8689736f423008a9ad1348b2d4af52",
+    "poi_gallery_megaloc_lora_meta.json": "9dc8ba6c12e150a5a28be75b3c9d1f7d5ac390d05adff8b5159d955223c5d28f",
+    "poi_meta.json": "c90a067b763ba28f96bb05c10b7c7594a77759b7d4e16dda60111a0a85cdfbd5",
     "megaloc_lora_poi.pt": "647c7fd5302e6c7571a39f08ffe28f3cfcc8c597e8b755732709385382bc9863",
     "poi_reranker.json": "d15ee940e5340db680d99a77dc7c0a785ff8ba65f7466a1b36e790cc91f634ec"
   }

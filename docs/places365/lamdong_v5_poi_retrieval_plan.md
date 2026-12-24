@@ -1,7 +1,7 @@
 # Kế hoạch V5 — Nhận diện Địa điểm Lâm Đồng bằng Kho ảnh POI & Model Nhóm Tự Train
 
 - **Ngày lập:** 24/12/2026
-- **Trạng thái:** `GĐ 0 XONG (trừ 0.4 chờ nhóm duyệt, 0.5 chờ dung lượng ổ) — CHỜ BẮT ĐẦU GĐ 1`
+- **Trạng thái:** `GĐ 0 XONG (trừ 0.4 chờ nhóm duyệt; 0.5 chốt chạy CPU + Colab) — CHỜ BẮT ĐẦU GĐ 1`
 - **Phạm vi:** Chỉ Lâm Đồng. TP.HCM giữ nguyên `HCMCV3Engine` (0 hồi quy) cho tới Giai đoạn 6.
 - **Bỏ:** toàn bộ hướng FB-Real (ảnh chụp màn hình Facebook / check-in).
 - **Kế thừa từ:** [`lamdong_v4_report.md`](./lamdong_v4_report.md) (số liệu sạch V4-4 là baseline).
@@ -114,7 +114,7 @@ Mỗi ảnh test có `fame_tier` của POI: `famous` (địa danh nổi tiếng)
 | 0.2 Gỡ FB-Real | `tools/build_lamdong_fb_real_manifest.py` → `tools/eval_leakage_audit.py` (giữ bộ kiểm tra rò rỉ dùng chung, bỏ lệnh/thư mục FB-Real, thêm thư mục test V5); `eval_lamdong_v3.py` bỏ tập FB-Real (khóa báo cáo mới `blind_lamdong`, vẫn đọc được snapshot cũ); `ingest_tourism_reference_bank.py` chặn rò rỉ với tập blind + tập test V5 thay cho FB-Real; test đổi tên `tests/test_ld_v4_4_bank_and_leakage.py`. `social_image_adapter` giữ nguyên (HCMC đang dùng) — quyết định ở GĐ 2 |
 | 0.3 POI chủ | `tools/build_lamdong_poi_master.py` → `data/lamdong_v1/lamdong_poi_master.csv`: **243 POI** = 64 curated + 35 anchor + 7 chờ tọa độ + 137 long-tail OSM (ứng viên, GĐ 1 sẽ loại POI không đủ ảnh); đề xuất `58 famous / 185 long_tail`; bỏ 17 chợ huyện; 96 lần gộp trùng ghi tại `docs/places365/lamdong_v5_poi_master_report.json`; test `tests/test_ld_v5_0_poi_master.py` (12) |
 | 0.4 Nhóm duyệt | **Chờ nhóm**: sửa `fame_tier`, xóa POI không muốn hỗ trợ, điền tọa độ 7 dòng `needs_coordinates`, đổi `review_status` → `approved` |
-| 0.5 PyTorch CUDA | **Hoãn**: wheel `torch 2.13.0+cu130` nặng 1,9 GB khi tải, cài xong lớn hơn nhiều; ổ P: còn ~3,3 GB → không cài an toàn được. Tạm chạy CPU local, việc nặng (GĐ 2 benchmark lớn, GĐ 3 train) chạy trên Colab GPU |
+| 0.5 PyTorch CUDA | **Chốt: giữ CPU local, việc nặng chạy Colab GPU** (anh duyệt 24/12/2026). Lý do: wheel `torch 2.13.0+cu130` nặng 1,9 GB khi tải, cài xong lớn hơn nhiều; ổ P: còn ~3,3 GB → không cài an toàn được. Tạm chạy CPU local, việc nặng (GĐ 2 benchmark lớn, GĐ 3 train) chạy trên Colab GPU |
 | Test sau GĐ 0 | `199` PASS (1 skip), 0 lỗi |
 
 ### GĐ 1 — Gom kho ảnh tự động + bổ sung tay (3–5 ngày, chạy song song với nhóm)

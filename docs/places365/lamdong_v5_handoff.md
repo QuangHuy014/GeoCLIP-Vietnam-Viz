@@ -1,6 +1,6 @@
 # Bàn giao ngữ cảnh — Lâm Đồng V5 (để tiếp tục ở phiên chat mới)
 
-- **Ngày:** 24/12/2026 · **Nhánh:** `image` (đã push tới `90e2d46`; phần GĐ 6 chưa commit/push) · **Repo:** `P:\CITD\HK3\Lập trình Python\DuAn\source`
+- **Ngày:** 24/12/2026 · **Nhánh:** `image` (đã push tới `90e2d46`; GĐ 6 + sửa lỗi 25/12 đã commit `0f41b10`…`8978ce1`, chưa push) · **Repo:** `P:\CITD\HK3\Lập trình Python\DuAn\source`
 - **Plan đầy đủ + số liệu từng giai đoạn:** [`lamdong_v5_poi_retrieval_plan.md`](./lamdong_v5_poi_retrieval_plan.md) (đọc file này trước)
 
 ## 1. Bài toán & hướng đã duyệt
@@ -42,12 +42,12 @@
 
 ## 5. GĐ 6 (24/12/2026) và việc còn lại
 
-**Đã làm (chưa commit):**
+**Đã làm:**
 - `tools/eval_chatgpt_comparison.py` + `tests/test_ld_v5_6_chatgpt_compare.py` (9 test). Bộ 80 ảnh đã làm sạch (xóa EXIF, tên `Q001…`) ở `..\eval_images\chatgpt_compare\`, kèm `chatgpt_answers.csv`, `prompts.txt`, `HUONG_DAN.md`. Đáp án: `docs/places365/lamdong_v5_chatgpt_compare_manifest.csv`; hướng dẫn: `lamdong_v5_chatgpt_protocol.md`.
 - V5 trên đúng 80 ảnh đó: Top-1 72,5% · Top-5 87,5% (famous 82,5/95; long_tail 62,5/80) → `lamdong_v5_chatgpt_compare_v5.json`.
 - Báo cáo `docs/places365/lamdong_v5_report.md`; `README.md` viết lại; kế hoạch TP.HCM `docs/places365/hcmc_v5_plan.md` (chờ duyệt).
 
-**25/12/2026: ảnh người dùng "XUÂN TRƯỜNG ĐÀ LẠT" (vòng xoay ban đêm) bị sai.** Hai nguyên nhân: EasyOCR không đọc được chữ phát sáng, và nơi này chưa có trong danh sách POI. Địa điểm thật là **Vòng xoay Trại Mát (biểu tượng bông Atiso)**, thuộc Phường Xuân Trường - Đà Lạt (phường mới sau sáp nhập). Đã làm (chưa commit):
+**25/12/2026: ảnh người dùng "XUÂN TRƯỜNG ĐÀ LẠT" (vòng xoay ban đêm) bị sai.** Hai nguyên nhân: EasyOCR không đọc được chữ phát sáng, và nơi này chưa có trong danh sách POI. Địa điểm thật là **Vòng xoay Trại Mát (biểu tượng bông Atiso)**, thuộc Phường Xuân Trường - Đà Lạt (phường mới sau sáp nhập). Đã làm:
 - **Gợi ý khu vực từ OCR:** `src/retrieval/poi_v5_engine.py` đọc `configs/regions/lamdong.json`:
   - `area_hints`: Phường Xuân Trường - Đà Lạt (lấy tâm phường theo OSM relation 17012710, bán kính 10 km; tên khác: xuan truong, trai mat, cau dat…).
   - Các huyện lấy từ `admin_units` (bỏ TP. Đà Lạt).
@@ -65,7 +65,7 @@
 - **Không** đưa chính ảnh người dùng vào kho: giữ ảnh đó để kiểm tra.
 - **Máy:** khi chạy nhiều app Streamlit cùng lúc, máy hết bộ nhớ và CLIP crash khi nạp (đó là lý do 3 file test segfault). Đã tắt 3 app Streamlit (theo yêu cầu của anh) rồi chạy lại.
 
-**25/12/2026 (tiếp): kiểm tra 33 ảnh `imagelamdong/`.** Kết quả từng ảnh ở `docs/places365/imagelamdong_v5_check_20261225.csv`; còn 17 ảnh chưa có nhãn, chờ anh điền. Đã sửa (chưa commit):
+**25/12/2026 (tiếp): kiểm tra 33 ảnh `imagelamdong/`.** Kết quả từng ảnh ở `docs/places365/imagelamdong_v5_check_20261225.csv`; còn 17 ảnh chưa có nhãn, chờ anh điền. Đã sửa:
 - **OCR khớp tên viết liền, gần đúng** (`compact_ocr_matches` trong `poi_v5_engine.py`, chỉ áp dụng cho V5, không đụng `OCRPOIMatcher` dùng chung với TP.HCM):
   - Khớp được "LANGBIANG" và "Langeiang" ≈ Núi Lang Biang. Cách làm: bỏ chữ chỉ loại hình ở đầu/cuối tên (núi, thác, hồ… / hotel, cafe, đà lạt…), cần ≥ 7 chữ cái, `fuzz.ratio` ≥ 85.
   - Đo lại: T1 không đổi; VAL có 4 ảnh thay đổi và cả 4 đều đúng; T4 không có ảnh nào bị khớp nhầm.

@@ -64,6 +64,9 @@ T1_INBOX = os.path.join(PARENT_DIR, "eval_images", "lamdong_v5_test_inbox")
 T1_MANIFEST = os.path.join(DOCS_DIR, "eval_manifest_lamdong_v5_t1.csv")
 COVERAGE_JSON = os.path.join(DOCS_DIR, "lamdong_v5_coverage_report.json")
 CHECKLIST_CSV = os.path.join(DOCS_DIR, "lamdong_v5_short_poi_checklist.csv")
+SUPPORTED_CSV = os.path.join(DATA_DIR, "lamdong_v5_supported_pois.csv")
+# Team decision 24/12/2026: long-tail POIs with < 10 clean photos are "not supported yet"
+MIN_KEPT_LONG_TAIL = 10
 ENV_PATH = os.path.join(ROOT_DIR, ".env")
 
 MAX_SIDE = 640
@@ -1062,15 +1065,42 @@ def coverage_report(manifest: Dict[str, Dict[str, Any]], pois: Sequence[Dict[str
     }
 
 
+def support_status(entry: Dict[str, Any], target: int = TARGET_PER_POI,
+                   min_long_tail: int = MIN_KEPT_LONG_TAIL) -> Tuple[str, str]:
+    """supported | supported_needs_photos | unsupported_few_photos (recomputed on every report,
+    so a POI becomes supported again as soon as the team adds enough photos)."""
+    k = int(entry["kept"])
+    if entry.get("fame_tier") == "long_tail" and k < min_long_tail:
+        return "unsupported_few_photos", f"long_tail with {k} < {min_long_tail} clean photos"
+    if k < target:
+        return "supported_needs_photos", f"{k} < {target} clean photos"
+    return "supported", ""
+
+
+def write_supported(report: Dict[str, Any], out_csv: str = SUPPORTED_CSV) -> Dict[str, int]:
+    counts: Dict[str, int] = {}
+    os.makedirs(os.path.dirname(out_csv), exist_ok=True)
+    with open(out_csv, "w", encoding="utf-8", newline="") as f:
+        w = csv.writer(f)
+        w.writerow(["poi_id", "venue_slug", "name", "category", "tier", "fame_tier", "kept", "support_status", "reason"])
+        for e in sorted(report["per_poi"], key=lambda x: x["venue_slug"]):
+            st, why = support_status(e)
+            e["support_status"] = st
+            counts[st] = counts.get(st, 0) + 1
+            w.writerow([e["poi_id"], e["venue_slug"], e["name"], e["category"], e["tier"], e["fame_tier"], e["kept"], st, why])
+    return counts
+
+
 def write_checklist(report: Dict[str, Any], out_csv: str = CHECKLIST_CSV, target: int = TARGET_PER_POI) -> int:
     short = [e for e in report["per_poi"] if e["kept"] < target]
     short.sort(key=lambda e: (0 if e["tier"] == "core" else 1, e["kept"], e["name"]))
     with open(out_csv, "w", encoding="utf-8", newline="") as f:
         w = csv.writer(f)
-        w.writerow(["venue_slug", "name", "category", "tier", "fame_tier", "kept_now", "need_more",
+        w.writerow(["venue_slug", "name", "category", "tier", "fame_tier", "support_status", "kept_now", "need_more",
                     "inbox_folder", "google_images_search"])
         for e in short:
-            w.writerow([e["venue_slug"], e["name"], e["category"], e["tier"], e["fame_tier"], e["kept"],
+            w.writerow([e["venue_slug"], e["name"], e["category"], e["tier"], e["fame_tier"],
+                        e.get("support_status") or support_status(e)[0], e["kept"],
                         target - e["kept"], f"eval_images/lamdong_reference_inbox/{e['venue_slug']}/",
                         "https://www.google.com/search?tbm=isch&q=" + urllib.parse.quote(e["name"] + " Đà Lạt")])
     return len(short)
@@ -1114,6 +1144,8 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
         res["t1_exported"] = export_t1(manifest, pois, cache_dir=args.cache_dir)
     else:
         rep = coverage_report(manifest, pois)
+        rep["support_status_counts"] = write_supported(rep)
+        rep["supported_pois"] = sum(v for k, v in rep["support_status_counts"].items() if k.startswith("supported"))
         with open(COVERAGE_JSON, "w", encoding="utf-8") as f:
             json.dump(rep, f, ensure_ascii=False, indent=2)
         rep_short = {k: v for k, v in rep.items() if k != "per_poi"}

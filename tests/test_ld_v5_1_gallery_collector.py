@@ -36,6 +36,7 @@ from tools.collect_poi_reference_images import (  # noqa: E402
     plan_serpapi,
     search_serpapi,
     serpapi_query_for,
+    support_status,
     text_matches_poi,
 )
 
@@ -232,6 +233,12 @@ class TestSplitsAndReport(unittest.TestCase):
         gal_creators = {r["creator"] for r in m.values() if r.get("split") == "gallery"}
         self.assertFalse(val_creators & gal_creators)
         self.assertEqual(s["gallery"] + s["val"] + s["t1_candidate"], 12)
+
+    def test_support_status_rule(self):
+        self.assertEqual(support_status({"kept": 9, "fame_tier": "long_tail"})[0], "unsupported_few_photos")
+        self.assertEqual(support_status({"kept": 10, "fame_tier": "long_tail"})[0], "supported_needs_photos")
+        self.assertEqual(support_status({"kept": 3, "fame_tier": "famous"})[0], "supported_needs_photos")
+        self.assertEqual(support_status({"kept": 15, "fame_tier": "long_tail"})[0], "supported")
 
     def test_coverage_report_counts(self):
         m = self._manifest()

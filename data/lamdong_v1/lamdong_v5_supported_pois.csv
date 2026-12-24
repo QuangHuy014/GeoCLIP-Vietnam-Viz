@@ -1,0 +1,236 @@
+poi_id,venue_slug,name,category,tier,fame_tier,kept,support_status,reason
+lamdong_osm_e1db05b0cfa3a635,3d_world,3D World,museum,core,long_tail,21,supported,
+curated_ana_mandara,ana_mandara_dalat,Ana Mandara Villas Dalat Resort,hotel_or_resort,core,long_tail,34,supported,
+lamdong_osm_d6a484051ef5c2a2,bao_loc_garden,Bảo Lộc Garden,park,core,long_tail,30,supported,
+lamdong_osm_50144c79335b724a,bao_tang_lam_dong,Bảo Tàng Lâm Đồng,museum,core,famous,39,supported,
+lamdong_osm_65db3113a4819536,bia_chien_thang_deo_bao_loc,Bia chiến thắng Đèo Bảo Lộc,landmark,core,famous,27,supported,
+lamdong_osm_9f1d352ee137511a,biet_thu_hang_nga,Biệt Thự Hằng Nga - Crazy House,museum,core,famous,65,supported,
+curated_binh_minh_oi,binh_minh_oi_cafe,Tiệm Cà Phê Bình Minh Ơi,cafe,core,long_tail,25,supported,
+lamdong_osm_1fb6e541ad510b85,bo_ho_dinh_van,Bờ hồ Đinh Văn,viewpoint,core,long_tail,9,unsupported_few_photos,long_tail with 9 < 10 clean photos
+lamdong_osm_5f10ff9871c29305,bung_binh_ha_giang,Bùng Binh Hà Giang,park,core,long_tail,5,unsupported_few_photos,long_tail with 5 < 10 clean photos
+lamdong_osm_ef5550874e0bfa1b,bung_binh_lam_ha,Bùng binh Lâm Hà,park,core,long_tail,2,unsupported_few_photos,long_tail with 2 < 10 clean photos
+curated_cao_dang_su_pham,cao_dang_su_pham,Trường Cao đẳng Sư phạm Đà Lạt,landmark,core,famous,43,supported,
+lamdong_osm_086a3aed1baa01ee,cau_ba_ho_chuc,Cầu Bá Hộ Chúc,landmark,candidate,long_tail,0,unsupported_few_photos,long_tail with 0 < 10 clean photos
+lamdong_osm_438182049367b85d,cau_bidoup,Cầu Biđoúp,landmark,candidate,long_tail,0,unsupported_few_photos,long_tail with 0 < 10 clean photos
+lamdong_osm_be1d53de6a346944,cau_cam_ly,Cầu Cam Ly,landmark,candidate,long_tail,0,unsupported_few_photos,long_tail with 0 < 10 clean photos
+lamdong_osm_400a51ff2a9c18c1,cau_can_xuan_huong,Cầu cạn Xuân Hương,landmark,candidate,long_tail,4,unsupported_few_photos,long_tail with 4 < 10 clean photos
+lamdong_osm_1f86512d97883933,cau_dai_nga,Cầu Đại Nga,landmark,core,famous,9,supported_needs_photos,9 < 15 clean photos
+curated_cau_dat_farm_cafe,cau_dat_farm_cafe,Cầu Đất Farm Cafe,cafe,core,long_tail,34,supported,
+lamdong_osm_1d8ca920cac4ef83,cau_datanla,Cầu Datanla,landmark,candidate,long_tail,1,unsupported_few_photos,long_tail with 1 < 10 clean photos
+lamdong_osm_c00bd61201f3bf53,cau_phuoc_thanh,Cầu Phước Thành,landmark,candidate,long_tail,17,supported,
+lamdong_osm_83cabbde985f8676,cau_suoi_vang,Cầu Suối Vàng,landmark,candidate,long_tail,0,unsupported_few_photos,long_tail with 0 < 10 clean photos
+lamdong_osm_6febdde7805e3019,cau_treo_da_nhim,Cầu treo Đa Nhim,landmark,candidate,long_tail,23,supported,
+lamdong_osm_725f40e45cdfa637,cau_treo_la_ba,Cầu treo La Bá,landmark,candidate,long_tail,23,supported,
+lamdong_osm_ac3ccd04c5e312c3,cau_van_kiep,Cầu Vạn Kiếp,landmark,candidate,long_tail,0,unsupported_few_photos,long_tail with 0 < 10 clean photos
+lamdong_osm_1f56ab1d7150ac7e,cay_thong_co_don,cây thông Cô Đơn,viewpoint,core,famous,31,supported,
+curated_cheo_veo,cheo_veo_cafe,Tiệm Cà Phê Cheo Veooo,cafe,core,long_tail,30,supported,
+lamdong_osm_0c82c2755212b840,cho_bao_loc,Chợ Bảo Lộc,market,core,famous,21,supported,
+lamdong_osm_e225ec1775e27147,cho_da_lat,Chợ Đà Lạt,market,core,famous,60,supported,
+lamdong_osm_9d21d0ad6b9bd7dd,chua_a_duc_vuong_thien_vien_truc_lam_tu_nguyen,Chùa A Dục Vương Thiền Viện Trúc Lâm Từ Nguyên,religious,candidate,long_tail,7,unsupported_few_photos,long_tail with 7 < 10 clean photos
+lamdong_osm_3114c8ac67337245,chua_giac_hoang,Chùa Giác Hoàng,religious,candidate,long_tail,0,unsupported_few_photos,long_tail with 0 < 10 clean photos
+lamdong_osm_d4c95b20ac77cfd6,chua_giac_tam,Chùa Giác Tâm,religious,candidate,long_tail,10,supported_needs_photos,10 < 15 clean photos
+lamdong_osm_d9431457bfdaec46,chua_giac_vien,Chùa Giác Viên,religious,candidate,long_tail,9,unsupported_few_photos,long_tail with 9 < 10 clean photos
+lamdong_osm_e61158f267c35fd0,chua_hoa_nghiem_bao_lam,Chùa Hoa Nghiêm - Bảo Lâm,religious,candidate,long_tail,23,supported,
+lamdong_osm_c9739d62da9d4996,chua_lam_son,Chùa Lam Sơn,religious,candidate,long_tail,6,unsupported_few_photos,long_tail with 6 < 10 clean photos
+lamdong_osm_5b92512046703dfd,chua_linh_bao,Chùa Linh Bảo,religious,candidate,long_tail,7,unsupported_few_photos,long_tail with 7 < 10 clean photos
+lamdong_osm_fb36c96f1274896c,chua_linh_giac,Chùa Linh Giác,religious,candidate,long_tail,5,unsupported_few_photos,long_tail with 5 < 10 clean photos
+lamdong_osm_0b94e099d2abcf94,chua_linh_phong,Chùa Linh Phong,religious,candidate,long_tail,26,supported,
+curated_chua_linh_phuoc,chua_linh_phuoc,Chùa Linh Phước (Chùa Ve Chai),religious,core,famous,32,supported,
+lamdong_osm_3226b3b4ed1019ed,chua_linh_quang,Chùa Linh Quang,religious,candidate,long_tail,38,supported,
+lamdong_osm_6348a33889381724,chua_linh_quang_2,chùa Linh Quang,religious,candidate,long_tail,0,unsupported_few_photos,long_tail with 0 < 10 clean photos
+curated_chua_linh_son,chua_linh_son,Chùa Linh Sơn,religious,core,famous,55,supported,
+lamdong_osm_3392edfe69367bd8,chua_loc_uyen,Chùa Lộc Uyển,religious,candidate,long_tail,36,supported,
+lamdong_osm_ba714ffd5cd41e66,chua_long_son,Chùa Long Sơn,religious,candidate,long_tail,9,unsupported_few_photos,long_tail with 9 < 10 clean photos
+lamdong_osm_d996e8cb5c016155,chua_ni_phuoc_hue,Chùa Ni Phước Huệ,religious,candidate,long_tail,0,unsupported_few_photos,long_tail with 0 < 10 clean photos
+lamdong_osm_d1138666a495af4e,chua_phap_an,chùa pháp ấn,religious,candidate,long_tail,0,unsupported_few_photos,long_tail with 0 < 10 clean photos
+lamdong_osm_700ec9d8d6967a1f,chua_phap_hoa,Chùa Pháp Hoa,religious,candidate,long_tail,7,unsupported_few_photos,long_tail with 7 < 10 clean photos
+lamdong_osm_43416545cbd20be5,chua_phu_hoi,Chùa Phú Hội,religious,candidate,long_tail,1,unsupported_few_photos,long_tail with 1 < 10 clean photos
+lamdong_osm_0e0f0f9e058d09ea,chua_phuoc_duc,Chùa Phước Đức,religious,candidate,long_tail,0,unsupported_few_photos,long_tail with 0 < 10 clean photos
+lamdong_osm_d1fab3690e9fbca8,chua_phuoc_hue,Chùa Phước Huệ,religious,candidate,long_tail,0,unsupported_few_photos,long_tail with 0 < 10 clean photos
+lamdong_osm_12d1740977070ca1,chua_tam_an,Chùa Tâm Ấn,religious,candidate,long_tail,18,supported,
+lamdong_osm_ee3da22d6191b7fa,chua_tau_thien_vuong_co_sat,Chùa Tàu (Thiên Vương Cổ Sát),religious,candidate,long_tail,32,supported,
+lamdong_osm_70e6e22beeb5b5f1,chua_tinh_quang,Chùa Tịnh Quang,religious,candidate,long_tail,3,unsupported_few_photos,long_tail with 3 < 10 clean photos
+lamdong_osm_3760e60801118314,chua_tra,Chùa Trà,landmark,candidate,long_tail,35,supported,
+lamdong_osm_da5d8bcd890cbc08,chua_tu_quang,Chùa Từ Quang,religious,candidate,long_tail,18,supported,
+lamdong_osm_cce5f72358fba6d0,chua_tu_thuyen,Chùa Từ Thuyên,religious,candidate,long_tail,23,supported,
+lamdong_osm_0768dfb856d0fcdc,chua_tuong_van,Chùa Tường Vân,religious,candidate,long_tail,3,unsupported_few_photos,long_tail with 3 < 10 clean photos
+lamdong_osm_928c5c882f78dc71,chua_van_duc,Chùa Vạn Dừc,religious,candidate,long_tail,21,supported,
+curated_clay_tunnel,clay_tunnel,Đường hầm Đất sét (Clay Tunnel),landmark,core,famous,45,supported,
+curated_colline_dalat,colline_dalat_hotel,Colline Dalat Hotel,hotel_or_resort,core,long_tail,34,supported,
+lamdong_osm_34b0f97e2cebbf0d,cong_truong_cong_hoa,Công trường Cộng Hòa,park,core,long_tail,21,supported,
+lamdong_osm_c4b3084a1750ed2a,cong_vien_alumin_tan_rai,Công Viên Alumin Tân Rai,park,core,long_tail,8,unsupported_few_photos,long_tail with 8 < 10 clean photos
+lamdong_osm_870dc35ee5f63463,cong_vien_anh_sang,Công viên Ánh Sáng,park,candidate,long_tail,28,supported,
+lamdong_osm_673277c43b73314b,cong_vien_bao_lam,Công viên Bảo Lâm,park,core,long_tail,31,supported,
+lamdong_osm_841d6449f6f4a9ea,cong_vien_bung_binh_dong_nai,Công Viên Bùng Binh Đồng Nai,park,core,long_tail,0,unsupported_few_photos,long_tail with 0 < 10 clean photos
+lamdong_osm_43bc102e7e88137e,cong_vien_golf_valley,Công viên Golf Valley,park,core,long_tail,0,unsupported_few_photos,long_tail with 0 < 10 clean photos
+lamdong_osm_eb66efa0b3958ae3,cong_vien_nguyen_luong_bang,Công viên Nguyễn Lương Bằng,park,core,long_tail,8,unsupported_few_photos,long_tail with 8 < 10 clean photos
+lamdong_osm_5ae1cb525af4436a,cong_vien_van_hoa_di_linh,Công Viên Văn Hóa Di Linh,park,core,long_tail,16,supported,
+lamdong_osm_edfe99da1dbbb252,cong_vien_yersin,Công viên Yersin,park,candidate,long_tail,32,supported,
+curated_dalat_palace,dalat_palace_hotel,Dalat Palace Heritage Hotel,hotel_or_resort,core,long_tail,68,supported,
+curated_dalat_view,dalat_view_hotel,Dalat View Hotel,hotel_or_resort,core,long_tail,34,supported,
+curated_dalat_wonder,dalat_wonder_resort,Dalat Wonder Resort,hotel_or_resort,core,long_tail,33,supported,
+lamdong_osm_d72ed930842761de,deo_bao_loc,Đèo Bảo Lộc,viewpoint,candidate,long_tail,1,unsupported_few_photos,long_tail with 1 < 10 clean photos
+lamdong_osm_04f293a97f2e3fd5,deo_d_ran,Đèo D'Ran,viewpoint,core,famous,27,supported,
+lamdong_osm_465bbdbfdb775171,deo_mimosa,Đèo Mimosa,viewpoint,core,famous,27,supported,
+lamdong_osm_17e6037217ead9bf,deo_prenn,Đèo Prenn,viewpoint,core,famous,36,supported,
+lamdong_osm_35a89684ccc68058,deo_sacom,Đèo Sacom,viewpoint,candidate,long_tail,0,unsupported_few_photos,long_tail with 0 < 10 clean photos
+lamdong_osm_733f175b2094f945,dinh_an_hoa,Đình An Hòa,religious,candidate,long_tail,0,unsupported_few_photos,long_tail with 0 < 10 clean photos
+lamdong_osm_35a29c4fa7af6545,dinh_bao_dai_1,Dinh Bao Dai 1,landmark,core,famous,50,supported,
+lamdong_osm_99d5174fa999dff0,dinh_bao_la,Đình Bao La,religious,candidate,long_tail,0,unsupported_few_photos,long_tail with 0 < 10 clean photos
+curated_dinh_iii_bao_dai,dinh_iii_bao_dai,Dinh III Bảo Đại,landmark,core,famous,25,supported,
+lamdong_osm_93c51c0c1211c4da,dinh_lang_da_thanh,Đình làng Đa Thành,religious,candidate,long_tail,0,unsupported_few_photos,long_tail with 0 < 10 clean photos
+lamdong_osm_0ae9e4bfd5bfc9b2,dinh_my_thanh,Đình Mỹ Thành,religious,candidate,long_tail,0,unsupported_few_photos,long_tail with 0 < 10 clean photos
+lamdong_osm_f278a98b0d3bf9bc,dinh_quang_lac,Đình Quảng Lạc,religious,candidate,long_tail,0,unsupported_few_photos,long_tail with 0 < 10 clean photos
+lamdong_osm_7725d635ee2ce4f4,dinh_thien_thanh,Đình Thiên Thành,religious,candidate,long_tail,0,unsupported_few_photos,long_tail with 0 < 10 clean photos
+lamdong_osm_27d6850aa053c212,dinh_toan_quyen,Dinh Toàn Quyền,landmark,core,famous,29,supported,
+curated_doi_che_cau_dat,doi_che_cau_dat,Đồi chè Cầu Đất,viewpoint,core,famous,26,supported,
+curated_doi_da_phu,doi_da_phu,Đồi Đa Phú (Săn mây),viewpoint,core,famous,34,supported,
+curated_doi_mot_nguoi,doi_mot_nguoi,Đợi Một Người Homestay & Cafe,homestay,core,long_tail,20,supported,
+lamdong_osm_2450b45eeda452ed,doi_tinh_truong,Đồi Tỉnh Trưởng,park,core,famous,37,supported,
+lamdong_osm_eaa07847f296e8c7,dong_men_thanh_gia_da_lat,Dòng Mến Thánh giá - Đà Lạt,religious,candidate,long_tail,23,supported,
+curated_du_parc,du_parc_hotel,Du Parc Hotel Dalat,hotel_or_resort,core,long_tail,49,supported,
+lamdong_osm_0da31cc87895c5d8,duong_ham_hoa_xa_da_lat,Đường Hầm Hỏa Xa Đà Lạt,landmark,core,famous,33,supported,
+curated_elephant_cafe,elephant_cafe,Elephant Café (Thác Voi),cafe,core,long_tail,25,supported,
+lamdong_osm_cfab57f342fa87f2,ga_da_lat,Ga Đà Lạt,landmark,core,famous,56,supported,
+lamdong_osm_ee49cce9341acaa4,ga_da_tho,Ga Đa Thọ,landmark,candidate,long_tail,31,supported,
+curated_ga_trai_mat,ga_trai_mat,Ga Trại Mát,landmark,core,famous,34,supported,
+lamdong_osm_9023b93e0f2ef758,ga_tram_hanh,Ga Trạm Hành,landmark,candidate,long_tail,17,supported,
+curated_golf_valley,golf_valley_hotel,Golf Valley Hotel,hotel_or_resort,core,long_tail,30,supported,
+lamdong_osm_bbc2dfcfea12fbf9,ha_dong,Hà Dông,religious,candidate,long_tail,19,supported,
+curated_he_maison,he_maison_cafe,Hé Maison Home & Cafe,cafe,core,long_tail,26,supported,
+lamdong_osm_3421f3c57e7d4d2f,ho_an_son,Hồ An Sơn,viewpoint,candidate,long_tail,25,supported,
+lamdong_osm_8e9b8f5e6a4f0f9f,ho_cam_ly_thuong,Hồ Cam Ly Thượng,viewpoint,candidate,long_tail,2,unsupported_few_photos,long_tail with 2 < 10 clean photos
+lamdong_osm_d52257bc608f2950,ho_chien_thang,Hồ Chiến Thắng,viewpoint,candidate,long_tail,15,supported,
+lamdong_osm_69666d4afb9a6ee5,ho_da_khai,Hồ Đa Khai,viewpoint,candidate,long_tail,6,unsupported_few_photos,long_tail with 6 < 10 clean photos
+lamdong_osm_180d39445ddb36aa,ho_da_thien,Hồ Đa Thiện,viewpoint,core,famous,15,supported,
+lamdong_osm_329b3ceb1b8c98c3,ho_dai_hoc,Hồ Đại Học,viewpoint,candidate,long_tail,11,supported_needs_photos,11 < 15 clean photos
+lamdong_osm_2bd0986d9f8409cc,ho_dambri,Hồ Dambri,viewpoint,core,famous,11,supported_needs_photos,11 < 15 clean photos
+lamdong_osm_b6425ac25966c910,ho_dan_kia,Hồ Đan Kia,viewpoint,candidate,long_tail,37,supported,
+lamdong_osm_d52c35305c1c4f7f,ho_don_duong,Hồ Đơn Dương,viewpoint,candidate,long_tail,28,supported,
+lamdong_osm_313bf0237e7b0ae3,ho_kim_thach,Hồ Kim Thạch,viewpoint,candidate,long_tail,5,unsupported_few_photos,long_tail with 5 < 10 clean photos
+lamdong_osm_5d436d98fc99cc94,ho_lang,Hồ Lắng,viewpoint,candidate,long_tail,24,supported,
+lamdong_osm_a9d61756d379977d,ho_luc_quan,Hồ Lục Quân,viewpoint,candidate,long_tail,0,unsupported_few_photos,long_tail with 0 < 10 clean photos
+lamdong_osm_b7bb904c7f77fbb7,ho_me_linh,Hồ Mê Linh,viewpoint,candidate,long_tail,22,supported,
+lamdong_osm_958026bad2ba25d2,ho_nam_phuong,Hồ Nam Phương,viewpoint,core,famous,35,supported,
+lamdong_osm_a526dae47d3653d5,ho_nha_may_nuoc,Hồ Nhà Máy Nước,viewpoint,candidate,long_tail,11,supported_needs_photos,11 < 15 clean photos
+lamdong_osm_837c831392787076,ho_suoi_vang,Hồ Suối Vàng,viewpoint,core,famous,38,supported,
+lamdong_osm_1f90763d7bce420a,ho_tap_doan_5_cam_ly,Hồ Tập Đoàn 5 Cam Ly,viewpoint,candidate,long_tail,0,unsupported_few_photos,long_tail with 0 < 10 clean photos
+lamdong_osm_4bb14681eac109a2,ho_thai_phien,Hồ Thái Phiên,viewpoint,candidate,long_tail,30,supported,
+curated_ho_than_tho,ho_than_tho,Hồ Than Thở,viewpoint,core,famous,41,supported,
+lamdong_osm_71f74bd9a06b9881,ho_tuyen_lam,Hồ Tuyền Lâm,viewpoint,core,famous,49,supported,
+lamdong_osm_5f9300ad857d7d0a,ho_xuan_huong,Hồ Xuân Hương,viewpoint,core,famous,70,supported,
+curated_hoa_do_homestay,hoa_do_homestay,Hoa Đỏ Homestay,homestay,core,long_tail,5,unsupported_few_photos,long_tail with 5 < 10 clean photos
+lamdong_osm_c17c36262d00fb89,hoi_dong_nu_da_minh_rosa_lima_tu_xa_catarina,Hội dòng nữ Đa Minh Rosa Lima - Tu xá Catarina,religious,candidate,long_tail,7,unsupported_few_photos,long_tail with 7 < 10 clean photos
+curated_horizon_cafe,horizon_cafe,Horizon Coffee Đà Lạt,cafe,core,long_tail,33,supported,
+lamdong_osm_22a254e615c7846f,infinity_lake,Infinity lake,landmark,candidate,long_tail,28,supported,
+lamdong_osm_ec466959b82f02ac,kdl_da_tien,KDL Đá Tiên,park,candidate,long_tail,0,unsupported_few_photos,long_tail with 0 < 10 clean photos
+lamdong_osm_d19cc6cb5cebda1b,kdl_sinh_thai_cao_nguyen_hoa_da_lat,KDL Sinh Thái Cao Nguyên Hoa Đà Lạt,park,candidate,long_tail,27,supported,
+lamdong_osm_c5dd8e0c0a7bdd7d,khu_du_lich_rung_thong_nui_voi,Khu Du Lịch Rừng Thông Núi Voi,park,candidate,long_tail,38,supported,
+lamdong_osm_86122d73e08f5436,khu_du_lich_thac_dambri,Khu du lịch Thác Dambri,landmark,candidate,long_tail,26,supported,
+lamdong_osm_55e679c7a792234a,khu_du_lich_vuon_thien_vi_dieu_thuc,Khu du Lịch Vườn Thiền Vi Diệu Thức,landmark,candidate,long_tail,2,unsupported_few_photos,long_tail with 2 < 10 clean photos
+curated_la_nha,la_nha_homestay,Là Nhà Homestay,homestay,core,long_tail,23,supported,
+lamdong_osm_750c0995fad62cba,lang_co_tich,Làng Cổ Tích,landmark,candidate,long_tail,20,supported,
+lamdong_osm_1812084f2f73c2e2,lang_cu_lan,Làng Cu Lần,park,core,famous,33,supported,
+lamdong_osm_93308c13f5599116,lang_dong_tru_langbiang,Làng Đồng trụ LangBiang,park,candidate,long_tail,0,unsupported_few_photos,long_tail with 0 < 10 clean photos
+curated_lang_hoa_van_thanh,lang_hoa_van_thanh,Làng hoa Vạn Thành,landmark,core,famous,37,supported,
+curated_linh_an_tu,linh_an_tu,Chùa Linh Ẩn (Linh Ẩn Tự),religious,core,famous,35,supported,
+curated_linh_quy_phap_an,linh_quy_phap_an,Chùa Linh Quy Pháp Ấn,religious,core,famous,38,supported,
+curated_lung_chung,lung_chung_cafe,Lưng Chừng Coffee,cafe,core,long_tail,27,supported,
+curated_me_linh_coffee,me_linh_coffee,Mê Linh Coffee Garden,cafe,core,long_tail,34,supported,
+curated_merperle_dalat,merperle_dalat_hotel,MerPerle Dalat Hotel,hotel_or_resort,core,long_tail,37,supported,
+curated_mongo_land,mongo_land,Mongo Land Đà Lạt,landmark,core,famous,57,supported,
+lamdong_osm_1aee0217750fcdd1,mung_chua_phuc_sinh,Mung Chua Phuc Sinh,religious,candidate,long_tail,0,unsupported_few_photos,long_tail with 0 < 10 clean photos
+lamdong_osm_7d9542c70e1e4070,nha_phap_gan_tu_vien_bo_hoang,Nhà Pháp gần tu viện bỏ hoang,museum,candidate,long_tail,6,unsupported_few_photos,long_tail with 6 < 10 clean photos
+lamdong_osm_b0b043185d056b4d,nha_tho_an_binh,Nhà thờ An Bình,religious,candidate,long_tail,12,supported_needs_photos,12 < 15 clean photos
+lamdong_osm_d2ab56508e81c6cf,nha_tho_cam_ly,Nhà thờ Cam Ly,religious,candidate,long_tail,23,supported,
+lamdong_osm_249727423,nha_tho_con_ga,Nhà thờ Chính tòa Đà Lạt,religious,core,famous,40,supported,
+lamdong_osm_3b742f88e8a8a414,nha_tho_domaine,Nhà thờ Domaine de Marie,religious,core,famous,72,supported,
+lamdong_osm_88e0890203abf8f8,nha_tho_giao_xu_bao_loc,Nhà thờ Giáo xứ Bảo Lộc,religious,candidate,long_tail,27,supported,
+lamdong_osm_d29588d430e4b91d,nha_tho_giao_xu_chi_lang,Nhà Thờ Giáo Xứ Chi Lăng,religious,candidate,long_tail,9,unsupported_few_photos,long_tail with 9 < 10 clean photos
+lamdong_osm_e07282c652a1dfc2,nha_tho_giao_xu_du_sinh,Nhà thờ Giáo xứ Du Sinh,religious,candidate,long_tail,10,supported_needs_photos,10 < 15 clean photos
+lamdong_osm_47bba8b004cf7b75,nha_tho_giao_xu_gan_reo,Nhà Thờ Giáo Xứ Gân Reo,religious,candidate,long_tail,6,unsupported_few_photos,long_tail with 6 < 10 clean photos
+lamdong_osm_6e62a5270e05c765,nha_tho_giao_xu_kim_phat,Nhà Thờ Giáo Xứ Kim Phát,religious,candidate,long_tail,5,unsupported_few_photos,long_tail with 5 < 10 clean photos
+lamdong_osm_bff883581e58fa3f,nha_tho_giao_xu_lac_hoa_ka_do,Nhà Thờ Giáo Xứ Lạc Hòa - Ka Đô,religious,candidate,long_tail,0,unsupported_few_photos,long_tail with 0 < 10 clean photos
+lamdong_osm_0c8e8e55d904af45,nha_tho_giao_xu_lac_vien,Nhà Thờ Giáo xứ Lạc Viên,religious,candidate,long_tail,0,unsupported_few_photos,long_tail with 0 < 10 clean photos
+lamdong_osm_53801404bdb217ee,nha_tho_giao_xu_suoi_mo,Nhà thờ Giáo xứ Suối Mơ,religious,candidate,long_tail,12,supported_needs_photos,12 < 15 clean photos
+lamdong_osm_0b562feb52ade1ae,nha_tho_giao_xu_tam_bo,Nhà thờ Giáo xứ Tam Bố,religious,candidate,long_tail,5,unsupported_few_photos,long_tail with 5 < 10 clean photos
+lamdong_osm_6ac84a0c5100a974,nha_tho_giao_xu_tan_ha,Nhà thờ giáo xứ Tân Hà,religious,candidate,long_tail,12,supported_needs_photos,12 < 15 clean photos
+lamdong_osm_e0114e8a6a5a7f24,nha_tho_giao_xu_thanh_binh,Nhà Thờ Giáo Xứ Thanh Bình,religious,candidate,long_tail,8,unsupported_few_photos,long_tail with 8 < 10 clean photos
+lamdong_osm_691be9b8b6bc5f2a,nha_tho_giao_xu_thanh_tam,Nhà thờ Giáo xứ Thanh Tâm,religious,candidate,long_tail,9,unsupported_few_photos,long_tail with 9 < 10 clean photos
+lamdong_osm_807b19313422f991,nha_tho_hoa_an,Nhà thờ Hóa An,religious,candidate,long_tail,1,unsupported_few_photos,long_tail with 1 < 10 clean photos
+lamdong_osm_19b92bbffb44634b,nha_tho_minh_rong,nhà thờ Minh Rồng,religious,candidate,long_tail,0,unsupported_few_photos,long_tail with 0 < 10 clean photos
+lamdong_osm_a5183d7a082a32c2,nha_tho_nam_ban,Nha Tho Nam Ban,religious,candidate,long_tail,2,unsupported_few_photos,long_tail with 2 < 10 clean photos
+lamdong_osm_f8bd6212fa71bf1b,nha_tho_thanh_giuse_tho_giao_xu_tao_tac,Nhà Thờ Thánh Giuse Thợ - Giáo xứ Tạo Tác,religious,candidate,long_tail,2,unsupported_few_photos,long_tail with 2 < 10 clean photos
+lamdong_osm_b5cd46ba142d7af5,nha_tho_thanh_tam,Nhà thờ Thánh Tâm,religious,candidate,long_tail,23,supported,
+lamdong_osm_568d349272f634c5,nha_tho_thien_lam,Nhà Thờ Thiện Lâm,religious,candidate,long_tail,9,unsupported_few_photos,long_tail with 9 < 10 clean photos
+lamdong_osm_615b42f9441e2919,nha_tho_tin_lanh_b_nor_c,Nhà Thờ Tin Lành B’Nơr C,religious,candidate,long_tail,2,unsupported_few_photos,long_tail with 2 < 10 clean photos
+lamdong_osm_551318d0cf57ec66,nha_tho_tin_lanh_chi_hoi_kram_don_duong,"Nhà Thờ Tin Lành Chi hội Kram, Đơn Dương",religious,candidate,long_tail,3,unsupported_few_photos,long_tail with 3 < 10 clean photos
+lamdong_osm_a7cd89976f4ed246,nui_b_nom_blan_rung,Núi B'Nom Blan Rung,viewpoint,candidate,long_tail,0,unsupported_few_photos,long_tail with 0 < 10 clean photos
+lamdong_osm_4329cce63c7fa557,nui_b_nom_da_m_lot,Núi B'Nom Đạ M'Lot,viewpoint,candidate,long_tail,2,unsupported_few_photos,long_tail with 2 < 10 clean photos
+lamdong_osm_fd9293520578da8a,nui_cho_pr_line,Núi Cho Pr Line,viewpoint,candidate,long_tail,0,unsupported_few_photos,long_tail with 0 < 10 clean photos
+lamdong_osm_38f239f26ba05621,nui_doro,Núi Đơrô,viewpoint,candidate,long_tail,0,unsupported_few_photos,long_tail with 0 < 10 clean photos
+lamdong_osm_98dc044e7dd04d18,nui_hang_bo,Núi Hang Bồ,viewpoint,candidate,long_tail,0,unsupported_few_photos,long_tail with 0 < 10 clean photos
+lamdong_osm_974fad85ce479b11,nui_khon,Núi Khôn,viewpoint,candidate,long_tail,0,unsupported_few_photos,long_tail with 0 < 10 clean photos
+curated_nui_langbiang,nui_langbiang,Núi Lang Biang,viewpoint,core,famous,53,supported,
+lamdong_osm_5dbc0f2a2e808792,nui_lap_be_nord,Núi Lap Bé Nord,viewpoint,candidate,long_tail,0,unsupported_few_photos,long_tail with 0 < 10 clean photos
+lamdong_osm_b81dd01e1566564d,nui_ong,Núi Ông,viewpoint,candidate,long_tail,3,unsupported_few_photos,long_tail with 3 < 10 clean photos
+lamdong_osm_6f861e82209c0e75,nui_pin_hatt,Núi Pin Hatt,viewpoint,candidate,long_tail,0,unsupported_few_photos,long_tail with 0 < 10 clean photos
+lamdong_osm_8dbc5b65a21940f9,nui_tan_ho,Núi Tan Hô,viewpoint,candidate,long_tail,0,unsupported_few_photos,long_tail with 0 < 10 clean photos
+lamdong_osm_5232a2cb31f182ab,nui_voi,Núi Voi,viewpoint,candidate,long_tail,23,supported,
+lamdong_osm_517360aa243a4378,nui_yen_darq,Núi Yen Darq,viewpoint,candidate,long_tail,0,unsupported_few_photos,long_tail with 0 < 10 clean photos
+lamdong_osm_ac38969d69f2057d,nui_yo_da_myut,Núi Yo Da Myut,viewpoint,candidate,long_tail,0,unsupported_few_photos,long_tail with 0 < 10 clean photos
+lamdong_osm_ed5a0ab266fed856,nui_yola_maun,Núi Yola Maun,viewpoint,candidate,long_tail,0,unsupported_few_photos,long_tail with 0 < 10 clean photos
+lamdong_osm_a176537ca067847e,nui_you_lou_rouet,Núi You Lou Rouet,viewpoint,candidate,long_tail,1,unsupported_few_photos,long_tail with 1 < 10 clean photos
+curated_puppy_farm_dalat,puppy_farm_da_lat,Nông Trại Cún Puppy Farm,park,core,famous,41,supported,
+lamdong_osm_9f10239acca268e2,quang_truong_lam_vien,Quảng trường Lâm Viên,public_space,core,famous,37,supported,
+curated_samten_hills,samten_hills,Samten Hills Dalat,landmark,core,famous,37,supported,
+curated_san_may_nha_go,san_may_nha_go,Săn Mây Nhà Gỗ Cầu Đất,cafe,core,long_tail,32,supported,
+curated_saphir_dalat,saphir_dalat_hotel,Saphir Dalat Hotel,hotel_or_resort,core,long_tail,31,supported,
+curated_still_cafe,still_cafe,Still Cafe Đà Lạt,cafe,core,long_tail,25,supported,
+curated_terracotta_dalat,terracotta_dalat,Terracotta Hotel & Resort Đà Lạt,hotel_or_resort,core,long_tail,36,supported,
+lamdong_osm_761e2ec591ee3205,thac_ankroet,Thác Ankroet,viewpoint,candidate,long_tail,2,unsupported_few_photos,long_tail with 2 < 10 clean photos
+lamdong_osm_a468c64c52c0fa69,thac_ba_tang_dai_lao,Thác Ba Tầng Đại Lào,viewpoint,candidate,long_tail,0,unsupported_few_photos,long_tail with 0 < 10 clean photos
+lamdong_osm_565c004f93b99b7f,thac_bao_dai,Thác Bảo Đại,landmark,core,famous,27,supported,
+lamdong_osm_1992792403e9fcd8,thac_bao_dai_lang_xi_trum,Thác bảo đại ; làng xì trum,viewpoint,candidate,long_tail,0,unsupported_few_photos,long_tail with 0 < 10 clean photos
+lamdong_osm_1c49201ff5e72af7,thac_bobla,Thác Bobla,viewpoint,core,famous,24,supported,
+lamdong_osm_59f5c7703bcae176,thac_cam_ly,Thác Cam Ly,viewpoint,candidate,long_tail,3,unsupported_few_photos,long_tail with 3 < 10 clean photos
+lamdong_osm_0af36f2e36899ca8,thac_cay_cau,Thác Cây Cau,viewpoint,candidate,long_tail,0,unsupported_few_photos,long_tail with 0 < 10 clean photos
+lamdong_osm_b55dde26f352937c,thac_da_hiong,Thác Da Hiong,viewpoint,candidate,long_tail,0,unsupported_few_photos,long_tail with 0 < 10 clean photos
+lamdong_osm_22518e9fdf883406,thac_da_sar,Thác Đạ Sar,viewpoint,core,famous,8,supported_needs_photos,8 < 15 clean photos
+lamdong_osm_d9b8c1952fee0e71,thac_dam_rong,Thác Đam Rông,viewpoint,candidate,long_tail,0,unsupported_few_photos,long_tail with 0 < 10 clean photos
+curated_thac_dambri,thac_dambri,Thác Đambri,viewpoint,core,famous,36,supported,
+lamdong_osm_ccec5256b71a83b6,thac_dasara,Thác Dasara,viewpoint,candidate,long_tail,0,unsupported_few_photos,long_tail with 0 < 10 clean photos
+lamdong_osm_1d4940dbedf23646,thac_datanla,Thác Datanla,landmark,core,famous,59,supported,
+lamdong_osm_70daf05c8fbf2175,thac_gougah,Thác Gougah,viewpoint,candidate,long_tail,7,unsupported_few_photos,long_tail with 7 < 10 clean photos
+curated_thac_hang_cop,thac_hang_cop,Thác Hang Cọp,viewpoint,core,famous,43,supported,
+lamdong_osm_59b0e547c51d707c,thac_lien_guich,Thác Liên Guich,viewpoint,candidate,long_tail,0,unsupported_few_photos,long_tail with 0 < 10 clean photos
+lamdong_osm_dfedf87dbaaf11e7,thac_lien_khuong,Thác Liên Khương,viewpoint,candidate,long_tail,4,unsupported_few_photos,long_tail with 4 < 10 clean photos
+lamdong_osm_8a1f6fc0a1645f59,thac_lieng_ai,Thác Liêng Ài,viewpoint,candidate,long_tail,0,unsupported_few_photos,long_tail with 0 < 10 clean photos
+lamdong_osm_fad36b952a69e797,thac_lo_man,Thác Lơ Man,viewpoint,candidate,long_tail,0,unsupported_few_photos,long_tail with 0 < 10 clean photos
+curated_thac_pongour,thac_pongour,Thác Pongour,viewpoint,core,famous,62,supported,
+lamdong_osm_e9dd3d115ed07779,thac_prenn,Thác Prenn,landmark,candidate,long_tail,23,supported,
+lamdong_osm_93d864702e785d56,thac_tam_hop,Thác Tam Hợp,viewpoint,candidate,long_tail,0,unsupported_few_photos,long_tail with 0 < 10 clean photos
+curated_thac_voi,thac_voi,Thác Voi (Elephant Waterfall),landmark,core,famous,69,supported,
+lamdong_osm_269c6d21ec0b6e68,thac_vong,Thác Vọng,viewpoint,candidate,long_tail,0,unsupported_few_photos,long_tail with 0 < 10 clean photos
+lamdong_osm_3c4b055200e801c1,thac_yavly,Thác Yavly,viewpoint,candidate,long_tail,0,unsupported_few_photos,long_tail with 0 < 10 clean photos
+curated_cloud_forest,the_cloud_forest_cafe,The Cloud Forest Đà Lạt,cafe,core,long_tail,0,unsupported_few_photos,long_tail with 0 < 10 clean photos
+curated_the_mountain_view,the_mountain_view_cafe,The Mountain View Cafe,cafe,core,long_tail,20,supported,
+vnp2_db66fbb5d7d1d76a,thien_vien_truc_lam,Thiền Viện Trúc Lâm,religious,core,famous,46,supported,
+curated_thien_vien_van_hanh,thien_vien_van_hanh,Thiền viện Vạn Hạnh,religious,core,famous,35,supported,
+curated_thung_lung_tinh_yeu,thung_lung_tinh_yeu,Thung lũng Tình Yêu,park,core,famous,45,supported,
+curated_thung_lung_vang,thung_lung_vang,Thung Lũng Vàng,landmark,core,famous,39,supported,
+curated_tiny_tigers,tiny_tigers_homestay,Tiny Tigers Hostel,homestay,core,long_tail,30,supported,
+lamdong_osm_e9909df066304d8b,to_dinh_sac_tu_giac_nguyen,Tổ Đình Sắc Tứ Giác Nguyên,religious,candidate,long_tail,0,unsupported_few_photos,long_tail with 0 < 10 clean photos
+curated_ttc_ngoc_lan,ttc_ngoc_lan_hotel,TTC Hotel Ngọc Lan,hotel_or_resort,core,long_tail,34,supported,
+curated_tui_mo_to,tui_mo_to_cafe,Tiệm Cà Phê Túi Mơ To,cafe,core,long_tail,30,supported,
+curated_tuyet_tinh_coc,tuyet_tinh_coc,Tuyệt Tình Cốc Đà Lạt,landmark,core,famous,42,supported,
+lamdong_osm_12b4f4a4e305b468,vuon_dau_88,Vườn dâu 88,landmark,candidate,long_tail,0,unsupported_few_photos,long_tail with 0 < 10 clean photos
+lamdong_osm_477b63f5612f852d,vuon_dau_cong_nghe_cao_binh_yen,Vườn dâu Công nghệ cao Bình Yên,landmark,candidate,long_tail,0,unsupported_few_photos,long_tail with 0 < 10 clean photos
+lamdong_osm_4fdab780893dec06,vuon_hoa_anh_sang,Vườn hoa Ánh Sáng,park,candidate,long_tail,0,unsupported_few_photos,long_tail with 0 < 10 clean photos
+lamdong_osm_ca3483d07f1ee8b3,vuon_hoa_cam_tu_cau,Vườn Hoa Cẩm Tú Cầu,viewpoint,candidate,long_tail,0,unsupported_few_photos,long_tail with 0 < 10 clean photos
+lamdong_osm_03a1af759be9fd13,vuon_hoa_dao10_loi,Vườn hoa đào10 lời,landmark,candidate,long_tail,0,unsupported_few_photos,long_tail with 0 < 10 clean photos
+lamdong_osm_a59afaaad966f91d,vuon_hoa_tam_giac_mach_hoa_cai,"Vườn Hoa Tam Giác Mạch, Hoa Cải",landmark,candidate,long_tail,0,unsupported_few_photos,long_tail with 0 < 10 clean photos
+curated_vuon_hoa_da_lat,vuon_hoa_thanh_pho,Vườn hoa thành phố Đà Lạt,park,core,famous,30,supported,
+lamdong_osm_1760caac8e2f5c28,vuon_hoa_tran_hung_dao,Vườn hoa Trần Hưng Đạo,park,core,famous,0,supported_needs_photos,0 < 15 clean photos
+lamdong_osm_1aace85d2f58c293,xq_da_lat_historical_village,XQ Da Lat Historical Village,museum,core,famous,15,supported,
+curated_zoodoo_dalat,zoodoo_da_lat,ZooDoo Đà Lạt (Vườn thú & Cafe),park,core,famous,55,supported,

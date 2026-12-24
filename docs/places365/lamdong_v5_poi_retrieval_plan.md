@@ -142,7 +142,8 @@ Mỗi ảnh test có `fame_tier` của POI: `famous` (địa danh nổi tiếng)
 | Độ phủ | **POI lõi: 85/98 (87%) đạt ≥ 15 ảnh**; toàn bộ 235 POI có tọa độ: 121 (51%). Phân bố: 0 ảnh: 60 · 1–4: 20 · 5–9: 26 · 10–14: 8 · 15–29: 49 · 30+: 72. Danh sách POI thiếu: `docs/places365/lamdong_v5_short_poi_checklist.csv` (114 dòng) |
 | Tách tập | gallery 3.763 · VAL 388 (theo nguồn/tác giả) · **T1 ứng viên 228** (1–2 ảnh/POI, 100 famous / 128 long_tail, 213 từ web) — kiểm tra rò rỉ dHash + CLIP cosine ≥ 0,97 đã đưa 8 ảnh về gallery. Ảnh T1 ở `..\eval_images\lamdong_v5_test_inbox\`, manifest `docs/places365/eval_manifest_lamdong_v5_t1.csv` (`label_confidence = needs_confirmation`) |
 | Bản quyền | 3.353 ảnh web (`unknown_copyright_research_only`) chỉ dùng nội bộ nghiên cứu; 1.026 ảnh CC/Public domain, trong đó 341 có điều khoản NC |
-| Gate 1 | **Chưa qua**: (1) 80% chỉ đạt ở POI lõi, chưa đạt trên toàn danh sách → đề xuất đưa POI long-tail < 10 ảnh vào trạng thái "chưa hỗ trợ"; (2) nhãn T1 chưa được nhóm xác nhận; (3) baseline V4-4 trên T1 chạy sau khi nhãn được xác nhận |
+| POI được hỗ trợ | **Anh duyệt 24/12/2026: POI `long_tail` có < 10 ảnh sạch = "chưa hỗ trợ"** (tự tính lại mỗi lần `report`, POI đủ ảnh sau này tự được hỗ trợ). Kết quả: **132 POI được hỗ trợ** (121 đạt ≥ 15 ảnh, 11 `supported_needs_photos`), 103 `unsupported_few_photos`. Danh sách: `data/lamdong_v1/lamdong_v5_supported_pois.csv`. Ảnh test của POI chưa hỗ trợ sẽ dùng làm tập T4 (phải trả "chưa nhận diện được") |
+| Gate 1 | (1) **ĐẠT** trên danh sách được hỗ trợ: 121/132 = 91,7% ≥ 80%; (2) **chờ nhóm** xác nhận nhãn 228 ảnh T1 (tất cả thuộc POI được hỗ trợ); (3) baseline V4-4 trên T1 chạy sau khi nhãn được xác nhận |
 
 ### GĐ 2 — Benchmark backbone & Kho tra cứu theo POI (2–3 ngày) — **mốc quyết định**
 

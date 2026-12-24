@@ -1,0 +1,2088 @@
+{
+ "engine": "LamDongPOIV5Engine",
+ "ocr": true,
+ "queries": 80,
+ "created": "2026-12-25 00:51",
+ "predictions": {
+  "Q001": {
+   "top5": [
+    "lamdong_osm_e1db05b0cfa3a635",
+    "lamdong_osm_750c0995fad62cba",
+    "lamdong_osm_9f1d352ee137511a",
+    "lamdong_osm_3226b3b4ed1019ed",
+    "lamdong_osm_870dc35ee5f63463"
+   ],
+   "top5_names": [
+    "3D World",
+    "Làng Cổ Tích",
+    "Biệt Thự Hằng Nga - Crazy House",
+    "Chùa Linh Quang",
+    "Công viên Ánh Sáng"
+   ],
+   "confidence_pct": [
+    9,
+    8,
+    2,
+    1,
+    1
+   ],
+   "level": "LOW",
+   "p_top1": 0.0885,
+   "latency_ms": 4340.6
+  },
+  "Q002": {
+   "top5": [
+    "lamdong_osm_4bb14681eac109a2",
+    "lamdong_osm_bbc2dfcfea12fbf9",
+    "curated_lang_hoa_van_thanh",
+    "lamdong_osm_65db3113a4819536",
+    "lamdong_osm_e225ec1775e27147"
+   ],
+   "top5_names": [
+    "Hồ Thái Phiên",
+    "Hà Dông",
+    "Làng hoa Vạn Thành",
+    "Bia chiến thắng Đèo Bảo Lộc",
+    "Chợ Đà Lạt"
+   ],
+   "confidence_pct": [
+    22,
+    20,
+    4,
+    1,
+    1
+   ],
+   "level": "MEDIUM",
+   "p_top1": 0.2194,
+   "latency_ms": 1332.2
+  },
+  "Q003": {
+   "top5": [
+    "curated_me_linh_coffee",
+    "lamdong_osm_b7bb904c7f77fbb7",
+    "lamdong_osm_d6a484051ef5c2a2",
+    "lamdong_osm_2bd0986d9f8409cc",
+    "curated_mongo_land"
+   ],
+   "top5_names": [
+    "Mê Linh Coffee Garden",
+    "Hồ Mê Linh",
+    "Bảo Lộc Garden",
+    "Hồ Dambri",
+    "Mongo Land Đà Lạt"
+   ],
+   "confidence_pct": [
+    53,
+    5,
+    1,
+    1,
+    1
+   ],
+   "level": "MEDIUM",
+   "p_top1": 0.5281,
+   "latency_ms": 1601.8
+  },
+  "Q004": {
+   "top5": [
+    "curated_doi_da_phu",
+    "lamdong_osm_22518e9fdf883406",
+    "curated_thung_lung_vang",
+    "curated_nui_langbiang",
+    "lamdong_osm_837c831392787076"
+   ],
+   "top5_names": [
+    "Đồi Đa Phú (Săn mây)",
+    "Thác Đạ Sar",
+    "Thung Lũng Vàng",
+    "Núi Lang Biang",
+    "Hồ Suối Vàng"
+   ],
+   "confidence_pct": [
+    85,
+    3,
+    2,
+    1,
+    0
+   ],
+   "level": "HIGH",
+   "p_top1": 0.848,
+   "latency_ms": 1804.8
+  },
+  "Q005": {
+   "top5": [
+    "curated_horizon_cafe",
+    "curated_binh_minh_oi",
+    "lamdong_osm_d19cc6cb5cebda1b",
+    "curated_cheo_veo",
+    "curated_he_maison"
+   ],
+   "top5_names": [
+    "Horizon Coffee Đà Lạt",
+    "Tiệm Cà Phê Bình Minh Ơi",
+    "KDL Sinh Thái Cao Nguyên Hoa Đà Lạt",
+    "Tiệm Cà Phê Cheo Veooo",
+    "Hé Maison Home & Cafe"
+   ],
+   "confidence_pct": [
+    93,
+    1,
+    1,
+    1,
+    0
+   ],
+   "level": "HIGH",
+   "p_top1": 0.926,
+   "latency_ms": 1742.4
+  },
+  "Q006": {
+   "top5": [
+    "curated_san_may_nha_go",
+    "curated_doi_che_cau_dat",
+    "curated_cheo_veo",
+    "curated_nui_langbiang",
+    "curated_doi_da_phu"
+   ],
+   "top5_names": [
+    "Săn Mây Nhà Gỗ Cầu Đất",
+    "Đồi chè Cầu Đất",
+    "Tiệm Cà Phê Cheo Veooo",
+    "Núi Lang Biang",
+    "Đồi Đa Phú (Săn mây)"
+   ],
+   "confidence_pct": [
+    95,
+    1,
+    0,
+    0,
+    0
+   ],
+   "level": "HIGH",
+   "p_top1": 0.9515,
+   "latency_ms": 1552.5
+  },
+  "Q007": {
+   "top5": [
+    "lamdong_osm_34b0f97e2cebbf0d",
+    "curated_vuon_hoa_da_lat",
+    "lamdong_osm_edfe99da1dbbb252",
+    "lamdong_osm_9f10239acca268e2",
+    "lamdong_osm_e225ec1775e27147"
+   ],
+   "top5_names": [
+    "Công trường Cộng Hòa",
+    "Vườn hoa thành phố Đà Lạt",
+    "Công viên Yersin",
+    "Quảng trường Lâm Viên",
+    "Chợ Đà Lạt"
+   ],
+   "confidence_pct": [
+    55,
+    30,
+    1,
+    1,
+    0
+   ],
+   "level": "MEDIUM",
+   "p_top1": 0.5451,
+   "latency_ms": 1652.4
+  },
+  "Q008": {
+   "top5": [
+    "lamdong_osm_35a29c4fa7af6545",
+    "curated_dalat_palace",
+    "lamdong_osm_2450b45eeda452ed",
+    "lamdong_osm_27d6850aa053c212",
+    "curated_dalat_view"
+   ],
+   "top5_names": [
+    "Dinh Bao Dai 1",
+    "Dalat Palace Heritage Hotel",
+    "Đồi Tỉnh Trưởng",
+    "Dinh Toàn Quyền",
+    "Dalat View Hotel"
+   ],
+   "confidence_pct": [
+    90,
+    1,
+    1,
+    1,
+    0
+   ],
+   "level": "HIGH",
+   "p_top1": 0.9015,
+   "latency_ms": 1475.3
+  },
+  "Q009": {
+   "top5": [
+    "curated_cheo_veo",
+    "curated_binh_minh_oi",
+    "curated_the_mountain_view",
+    "curated_tui_mo_to",
+    "curated_san_may_nha_go"
+   ],
+   "top5_names": [
+    "Tiệm Cà Phê Cheo Veooo",
+    "Tiệm Cà Phê Bình Minh Ơi",
+    "The Mountain View Cafe",
+    "Tiệm Cà Phê Túi Mơ To",
+    "Săn Mây Nhà Gỗ Cầu Đất"
+   ],
+   "confidence_pct": [
+    89,
+    1,
+    1,
+    1,
+    1
+   ],
+   "level": "HIGH",
+   "p_top1": 0.8925,
+   "latency_ms": 1609.1
+  },
+  "Q010": {
+   "top5": [
+    "lamdong_osm_6ac84a0c5100a974",
+    "lamdong_osm_249727423",
+    "lamdong_osm_b5cd46ba142d7af5",
+    "lamdong_osm_88e0890203abf8f8",
+    "lamdong_osm_ee49cce9341acaa4"
+   ],
+   "top5_names": [
+    "Nhà thờ giáo xứ Tân Hà",
+    "Nhà thờ Chính tòa Đà Lạt",
+    "Nhà thờ Thánh Tâm",
+    "Nhà thờ Giáo xứ Bảo Lộc",
+    "Ga Đa Thọ"
+   ],
+   "confidence_pct": [
+    82,
+    3,
+    2,
+    2,
+    1
+   ],
+   "level": "HIGH",
+   "p_top1": 0.8207,
+   "latency_ms": 1816.2
+  },
+  "Q011": {
+   "top5": [
+    "curated_chua_linh_son",
+    "lamdong_osm_0b94e099d2abcf94",
+    "lamdong_osm_3226b3b4ed1019ed",
+    "vnp2_db66fbb5d7d1d76a",
+    "curated_thien_vien_van_hanh"
+   ],
+   "top5_names": [
+    "Chùa Linh Sơn",
+    "Chùa Linh Phong",
+    "Chùa Linh Quang",
+    "Thiền Viện Trúc Lâm",
+    "Thiền viện Vạn Hạnh"
+   ],
+   "confidence_pct": [
+    10,
+    3,
+    3,
+    1,
+    1
+   ],
+   "level": "LOW",
+   "p_top1": 0.0976,
+   "latency_ms": 858.3
+  },
+  "Q012": {
+   "top5": [
+    "curated_dalat_palace",
+    "curated_du_parc",
+    "lamdong_osm_27d6850aa053c212",
+    "lamdong_osm_edfe99da1dbbb252",
+    "lamdong_osm_35a29c4fa7af6545"
+   ],
+   "top5_names": [
+    "Dalat Palace Heritage Hotel",
+    "Du Parc Hotel Dalat",
+    "Dinh Toàn Quyền",
+    "Công viên Yersin",
+    "Dinh Bao Dai 1"
+   ],
+   "confidence_pct": [
+    85,
+    1,
+    1,
+    1,
+    1
+   ],
+   "level": "HIGH",
+   "p_top1": 0.8501,
+   "latency_ms": 1507.0
+  },
+  "Q013": {
+   "top5": [
+    "curated_binh_minh_oi",
+    "curated_tui_mo_to",
+    "lamdong_osm_d19cc6cb5cebda1b",
+    "lamdong_osm_d6a484051ef5c2a2",
+    "curated_lung_chung"
+   ],
+   "top5_names": [
+    "Tiệm Cà Phê Bình Minh Ơi",
+    "Tiệm Cà Phê Túi Mơ To",
+    "KDL Sinh Thái Cao Nguyên Hoa Đà Lạt",
+    "Bảo Lộc Garden",
+    "Lưng Chừng Coffee"
+   ],
+   "confidence_pct": [
+    99,
+    0,
+    0,
+    0,
+    0
+   ],
+   "level": "HIGH",
+   "p_top1": 0.992,
+   "latency_ms": 1700.1
+  },
+  "Q014": {
+   "top5": [
+    "curated_the_mountain_view",
+    "curated_cheo_veo",
+    "curated_horizon_cafe",
+    "curated_lung_chung",
+    "curated_san_may_nha_go"
+   ],
+   "top5_names": [
+    "The Mountain View Cafe",
+    "Tiệm Cà Phê Cheo Veooo",
+    "Horizon Coffee Đà Lạt",
+    "Lưng Chừng Coffee",
+    "Săn Mây Nhà Gỗ Cầu Đất"
+   ],
+   "confidence_pct": [
+    61,
+    9,
+    4,
+    1,
+    1
+   ],
+   "level": "HIGH",
+   "p_top1": 0.6122,
+   "latency_ms": 1654.3
+  },
+  "Q015": {
+   "top5": [
+    "lamdong_osm_2450b45eeda452ed",
+    "lamdong_osm_35a29c4fa7af6545",
+    "curated_ana_mandara",
+    "lamdong_osm_50144c79335b724a",
+    "lamdong_osm_0b94e099d2abcf94"
+   ],
+   "top5_names": [
+    "Đồi Tỉnh Trưởng",
+    "Dinh Bao Dai 1",
+    "Ana Mandara Villas Dalat Resort",
+    "Bảo Tàng Lâm Đồng",
+    "Chùa Linh Phong"
+   ],
+   "confidence_pct": [
+    95,
+    2,
+    1,
+    1,
+    0
+   ],
+   "level": "HIGH",
+   "p_top1": 0.9496,
+   "latency_ms": 1526.0
+  },
+  "Q016": {
+   "top5": [
+    "lamdong_osm_d2ab56508e81c6cf",
+    "lamdong_osm_1812084f2f73c2e2",
+    "curated_dalat_view",
+    "curated_dalat_wonder",
+    "lamdong_osm_53801404bdb217ee"
+   ],
+   "top5_names": [
+    "Nhà thờ Cam Ly",
+    "Làng Cu Lần",
+    "Dalat View Hotel",
+    "Dalat Wonder Resort",
+    "Nhà thờ Giáo xứ Suối Mơ"
+   ],
+   "confidence_pct": [
+    94,
+    1,
+    1,
+    0,
+    0
+   ],
+   "level": "HIGH",
+   "p_top1": 0.9367,
+   "latency_ms": 1359.9
+  },
+  "Q017": {
+   "top5": [
+    "curated_ga_trai_mat",
+    "lamdong_osm_cfab57f342fa87f2",
+    "lamdong_osm_bbc2dfcfea12fbf9",
+    "lamdong_osm_0c82c2755212b840",
+    "curated_la_nha"
+   ],
+   "top5_names": [
+    "Ga Trại Mát",
+    "Ga Đà Lạt",
+    "Hà Dông",
+    "Chợ Bảo Lộc",
+    "Là Nhà Homestay"
+   ],
+   "confidence_pct": [
+    71,
+    5,
+    3,
+    1,
+    1
+   ],
+   "level": "HIGH",
+   "p_top1": 0.7063,
+   "latency_ms": 1393.8
+  },
+  "Q018": {
+   "top5": [
+    "lamdong_osm_b0b043185d056b4d",
+    "lamdong_osm_d6a484051ef5c2a2",
+    "lamdong_osm_3392edfe69367bd8",
+    "vnp2_db66fbb5d7d1d76a",
+    "lamdong_osm_bbc2dfcfea12fbf9"
+   ],
+   "top5_names": [
+    "Nhà thờ An Bình",
+    "Bảo Lộc Garden",
+    "Chùa Lộc Uyển",
+    "Thiền Viện Trúc Lâm",
+    "Hà Dông"
+   ],
+   "confidence_pct": [
+    12,
+    4,
+    3,
+    2,
+    1
+   ],
+   "level": "LOW",
+   "p_top1": 0.1158,
+   "latency_ms": 1093.6
+  },
+  "Q019": {
+   "top5": [
+    "lamdong_osm_1812084f2f73c2e2",
+    "lamdong_osm_d52c35305c1c4f7f",
+    "lamdong_osm_837c831392787076",
+    "curated_dalat_wonder",
+    "lamdong_osm_673277c43b73314b"
+   ],
+   "top5_names": [
+    "Làng Cu Lần",
+    "Hồ Đơn Dương",
+    "Hồ Suối Vàng",
+    "Dalat Wonder Resort",
+    "Công viên Bảo Lâm"
+   ],
+   "confidence_pct": [
+    49,
+    3,
+    2,
+    2,
+    2
+   ],
+   "level": "MEDIUM",
+   "p_top1": 0.4876,
+   "latency_ms": 1584.2
+  },
+  "Q020": {
+   "top5": [
+    "curated_linh_an_tu",
+    "curated_thac_voi",
+    "lamdong_osm_bbc2dfcfea12fbf9",
+    "lamdong_osm_928c5c882f78dc71",
+    "lamdong_osm_0b94e099d2abcf94"
+   ],
+   "top5_names": [
+    "Chùa Linh Ẩn (Linh Ẩn Tự)",
+    "Thác Voi (Elephant Waterfall)",
+    "Hà Dông",
+    "Chùa Vạn Dừc",
+    "Chùa Linh Phong"
+   ],
+   "confidence_pct": [
+    97,
+    0,
+    0,
+    0,
+    0
+   ],
+   "level": "HIGH",
+   "p_top1": 0.9704,
+   "latency_ms": 1640.4
+  },
+  "Q021": {
+   "top5": [
+    "curated_colline_dalat",
+    "curated_dalat_view",
+    "curated_golf_valley",
+    "curated_merperle_dalat",
+    "curated_tiny_tigers"
+   ],
+   "top5_names": [
+    "Colline Dalat Hotel",
+    "Dalat View Hotel",
+    "Golf Valley Hotel",
+    "MerPerle Dalat Hotel",
+    "Tiny Tigers Hostel"
+   ],
+   "confidence_pct": [
+    69,
+    3,
+    2,
+    2,
+    1
+   ],
+   "level": "HIGH",
+   "p_top1": 0.6876,
+   "latency_ms": 1621.9
+  },
+  "Q022": {
+   "top5": [
+    "lamdong_osm_17e6037217ead9bf",
+    "lamdong_osm_465bbdbfdb775171",
+    "lamdong_osm_65db3113a4819536",
+    "lamdong_osm_04f293a97f2e3fd5",
+    "lamdong_osm_d52c35305c1c4f7f"
+   ],
+   "top5_names": [
+    "Đèo Prenn",
+    "Đèo Mimosa",
+    "Bia chiến thắng Đèo Bảo Lộc",
+    "Đèo D'Ran",
+    "Hồ Đơn Dương"
+   ],
+   "confidence_pct": [
+    33,
+    12,
+    4,
+    3,
+    2
+   ],
+   "level": "MEDIUM",
+   "p_top1": 0.3291,
+   "latency_ms": 1762.0
+  },
+  "Q023": {
+   "top5": [
+    "lamdong_osm_edfe99da1dbbb252",
+    "lamdong_osm_673277c43b73314b",
+    "lamdong_osm_d6a484051ef5c2a2",
+    "lamdong_osm_c00bd61201f3bf53",
+    "lamdong_osm_4bb14681eac109a2"
+   ],
+   "top5_names": [
+    "Công viên Yersin",
+    "Công viên Bảo Lâm",
+    "Bảo Lộc Garden",
+    "Cầu Phước Thành",
+    "Hồ Thái Phiên"
+   ],
+   "confidence_pct": [
+    13,
+    7,
+    6,
+    3,
+    2
+   ],
+   "level": "LOW",
+   "p_top1": 0.1318,
+   "latency_ms": 2245.8
+  },
+  "Q024": {
+   "top5": [
+    "lamdong_osm_da5d8bcd890cbc08",
+    "lamdong_osm_cce5f72358fba6d0",
+    "vnp2_db66fbb5d7d1d76a",
+    "lamdong_osm_12d1740977070ca1",
+    "lamdong_osm_3226b3b4ed1019ed"
+   ],
+   "top5_names": [
+    "Chùa Từ Quang",
+    "Chùa Từ Thuyên",
+    "Thiền Viện Trúc Lâm",
+    "Chùa Tâm Ấn",
+    "Chùa Linh Quang"
+   ],
+   "confidence_pct": [
+    56,
+    5,
+    4,
+    3,
+    2
+   ],
+   "level": "MEDIUM",
+   "p_top1": 0.5568,
+   "latency_ms": 1619.6
+  },
+  "Q025": {
+   "top5": [
+    "lamdong_osm_673277c43b73314b",
+    "lamdong_osm_edfe99da1dbbb252",
+    "lamdong_osm_d52c35305c1c4f7f",
+    "lamdong_osm_bbc2dfcfea12fbf9",
+    "lamdong_osm_5f9300ad857d7d0a"
+   ],
+   "top5_names": [
+    "Công viên Bảo Lâm",
+    "Công viên Yersin",
+    "Hồ Đơn Dương",
+    "Hà Dông",
+    "Hồ Xuân Hương"
+   ],
+   "confidence_pct": [
+    39,
+    15,
+    10,
+    10,
+    3
+   ],
+   "level": "MEDIUM",
+   "p_top1": 0.3935,
+   "latency_ms": 1331.3
+  },
+  "Q026": {
+   "top5": [
+    "lamdong_osm_9f1d352ee137511a",
+    "lamdong_osm_750c0995fad62cba",
+    "curated_clay_tunnel",
+    "lamdong_osm_3226b3b4ed1019ed",
+    "lamdong_osm_3421f3c57e7d4d2f"
+   ],
+   "top5_names": [
+    "Biệt Thự Hằng Nga - Crazy House",
+    "Làng Cổ Tích",
+    "Đường hầm Đất sét (Clay Tunnel)",
+    "Chùa Linh Quang",
+    "Hồ An Sơn"
+   ],
+   "confidence_pct": [
+    74,
+    1,
+    1,
+    1,
+    0
+   ],
+   "level": "HIGH",
+   "p_top1": 0.7423,
+   "latency_ms": 1522.0
+  },
+  "Q027": {
+   "top5": [
+    "curated_ga_trai_mat",
+    "lamdong_osm_cfab57f342fa87f2",
+    "lamdong_osm_ee49cce9341acaa4",
+    "curated_du_parc",
+    "lamdong_osm_bbc2dfcfea12fbf9"
+   ],
+   "top5_names": [
+    "Ga Trại Mát",
+    "Ga Đà Lạt",
+    "Ga Đa Thọ",
+    "Du Parc Hotel Dalat",
+    "Hà Dông"
+   ],
+   "confidence_pct": [
+    81,
+    14,
+    1,
+    1,
+    0
+   ],
+   "level": "HIGH",
+   "p_top1": 0.8149,
+   "latency_ms": 1435.5
+  },
+  "Q028": {
+   "top5": [
+    "lamdong_osm_837c831392787076",
+    "lamdong_osm_d52c35305c1c4f7f",
+    "lamdong_osm_71f74bd9a06b9881",
+    "curated_thung_lung_vang",
+    "curated_ho_than_tho"
+   ],
+   "top5_names": [
+    "Hồ Suối Vàng",
+    "Hồ Đơn Dương",
+    "Hồ Tuyền Lâm",
+    "Thung Lũng Vàng",
+    "Hồ Than Thở"
+   ],
+   "confidence_pct": [
+    37,
+    20,
+    9,
+    8,
+    6
+   ],
+   "level": "MEDIUM",
+   "p_top1": 0.3653,
+   "latency_ms": 1443.2
+  },
+  "Q029": {
+   "top5": [
+    "lamdong_osm_725f40e45cdfa637",
+    "lamdong_osm_6febdde7805e3019",
+    "curated_thac_hang_cop",
+    "lamdong_osm_837c831392787076",
+    "lamdong_osm_c5dd8e0c0a7bdd7d"
+   ],
+   "top5_names": [
+    "Cầu treo La Bá",
+    "Cầu treo Đa Nhim",
+    "Thác Hang Cọp",
+    "Hồ Suối Vàng",
+    "Khu Du Lịch Rừng Thông Núi Voi"
+   ],
+   "confidence_pct": [
+    62,
+    14,
+    1,
+    1,
+    1
+   ],
+   "level": "HIGH",
+   "p_top1": 0.6179,
+   "latency_ms": 1579.7
+  },
+  "Q030": {
+   "top5": [
+    "lamdong_osm_1d4940dbedf23646",
+    "curated_thac_hang_cop",
+    "lamdong_osm_22518e9fdf883406",
+    "lamdong_osm_d52c35305c1c4f7f",
+    "curated_thac_voi"
+   ],
+   "top5_names": [
+    "Thác Datanla",
+    "Thác Hang Cọp",
+    "Thác Đạ Sar",
+    "Hồ Đơn Dương",
+    "Thác Voi (Elephant Waterfall)"
+   ],
+   "confidence_pct": [
+    81,
+    4,
+    2,
+    1,
+    1
+   ],
+   "level": "HIGH",
+   "p_top1": 0.8115,
+   "latency_ms": 1635.0
+  },
+  "Q031": {
+   "top5": [
+    "lamdong_osm_3760e60801118314",
+    "curated_cau_dat_farm_cafe",
+    "curated_me_linh_coffee",
+    "lamdong_osm_b7bb904c7f77fbb7",
+    "curated_doi_che_cau_dat"
+   ],
+   "top5_names": [
+    "Chùa Trà",
+    "Cầu Đất Farm Cafe",
+    "Mê Linh Coffee Garden",
+    "Hồ Mê Linh",
+    "Đồi chè Cầu Đất"
+   ],
+   "confidence_pct": [
+    96,
+    1,
+    0,
+    0,
+    0
+   ],
+   "level": "HIGH",
+   "p_top1": 0.9623,
+   "latency_ms": 1570.4
+  },
+  "Q032": {
+   "top5": [
+    "lamdong_osm_d2ab56508e81c6cf",
+    "lamdong_osm_d6a484051ef5c2a2",
+    "lamdong_osm_180d39445ddb36aa",
+    "lamdong_osm_750c0995fad62cba",
+    "curated_dalat_wonder"
+   ],
+   "top5_names": [
+    "Nhà thờ Cam Ly",
+    "Bảo Lộc Garden",
+    "Hồ Đa Thiện",
+    "Làng Cổ Tích",
+    "Dalat Wonder Resort"
+   ],
+   "confidence_pct": [
+    4,
+    2,
+    1,
+    1,
+    1
+   ],
+   "level": "LOW",
+   "p_top1": 0.0394,
+   "latency_ms": 1433.0
+  },
+  "Q033": {
+   "top5": [
+    "lamdong_osm_e225ec1775e27147",
+    "lamdong_osm_22a254e615c7846f",
+    "lamdong_osm_0c82c2755212b840",
+    "curated_colline_dalat",
+    "curated_dalat_view"
+   ],
+   "top5_names": [
+    "Chợ Đà Lạt",
+    "Infinity lake",
+    "Chợ Bảo Lộc",
+    "Colline Dalat Hotel",
+    "Dalat View Hotel"
+   ],
+   "confidence_pct": [
+    81,
+    1,
+    1,
+    1,
+    1
+   ],
+   "level": "HIGH",
+   "p_top1": 0.8084,
+   "latency_ms": 1687.1
+  },
+  "Q034": {
+   "top5": [
+    "curated_thac_pongour",
+    "curated_thac_voi",
+    "lamdong_osm_bbc2dfcfea12fbf9",
+    "lamdong_osm_565c004f93b99b7f",
+    "curated_tuyet_tinh_coc"
+   ],
+   "top5_names": [
+    "Thác Pongour",
+    "Thác Voi (Elephant Waterfall)",
+    "Hà Dông",
+    "Thác Bảo Đại",
+    "Tuyệt Tình Cốc Đà Lạt"
+   ],
+   "confidence_pct": [
+    95,
+    2,
+    1,
+    0,
+    0
+   ],
+   "level": "HIGH",
+   "p_top1": 0.9506,
+   "latency_ms": 1477.3
+  },
+  "Q035": {
+   "top5": [
+    "lamdong_osm_5f9300ad857d7d0a",
+    "lamdong_osm_673277c43b73314b",
+    "curated_ho_than_tho",
+    "curated_vuon_hoa_da_lat",
+    "lamdong_osm_edfe99da1dbbb252"
+   ],
+   "top5_names": [
+    "Hồ Xuân Hương",
+    "Công viên Bảo Lâm",
+    "Hồ Than Thở",
+    "Vườn hoa thành phố Đà Lạt",
+    "Công viên Yersin"
+   ],
+   "confidence_pct": [
+    29,
+    22,
+    3,
+    2,
+    2
+   ],
+   "level": "MEDIUM",
+   "p_top1": 0.2888,
+   "latency_ms": 1458.9
+  },
+  "Q036": {
+   "top5": [
+    "lamdong_osm_958026bad2ba25d2",
+    "curated_ho_than_tho",
+    "lamdong_osm_5f9300ad857d7d0a",
+    "lamdong_osm_673277c43b73314b",
+    "lamdong_osm_5d436d98fc99cc94"
+   ],
+   "top5_names": [
+    "Hồ Nam Phương",
+    "Hồ Than Thở",
+    "Hồ Xuân Hương",
+    "Công viên Bảo Lâm",
+    "Hồ Lắng"
+   ],
+   "confidence_pct": [
+    65,
+    4,
+    3,
+    3,
+    1
+   ],
+   "level": "HIGH",
+   "p_top1": 0.6512,
+   "latency_ms": 1495.1
+  },
+  "Q037": {
+   "top5": [
+    "curated_cao_dang_su_pham",
+    "lamdong_osm_bbc2dfcfea12fbf9",
+    "lamdong_osm_249727423",
+    "lamdong_osm_ee49cce9341acaa4",
+    "lamdong_osm_35a29c4fa7af6545"
+   ],
+   "top5_names": [
+    "Trường Cao đẳng Sư phạm Đà Lạt",
+    "Hà Dông",
+    "Nhà thờ Chính tòa Đà Lạt",
+    "Ga Đa Thọ",
+    "Dinh Bao Dai 1"
+   ],
+   "confidence_pct": [
+    96,
+    1,
+    0,
+    0,
+    0
+   ],
+   "level": "HIGH",
+   "p_top1": 0.9612,
+   "latency_ms": 1520.5
+  },
+  "Q038": {
+   "top5": [
+    "lamdong_osm_1aace85d2f58c293",
+    "vnp2_db66fbb5d7d1d76a",
+    "lamdong_osm_9f1d352ee137511a",
+    "lamdong_osm_e1db05b0cfa3a635",
+    "lamdong_osm_35a29c4fa7af6545"
+   ],
+   "top5_names": [
+    "XQ Da Lat Historical Village",
+    "Thiền Viện Trúc Lâm",
+    "Biệt Thự Hằng Nga - Crazy House",
+    "3D World",
+    "Dinh Bao Dai 1"
+   ],
+   "confidence_pct": [
+    12,
+    3,
+    3,
+    1,
+    1
+   ],
+   "level": "LOW",
+   "p_top1": 0.1199,
+   "latency_ms": 878.8
+  },
+  "Q039": {
+   "top5": [
+    "curated_dinh_iii_bao_dai",
+    "lamdong_osm_35a29c4fa7af6545",
+    "lamdong_osm_27d6850aa053c212",
+    "curated_ana_mandara",
+    "curated_tiny_tigers"
+   ],
+   "top5_names": [
+    "Dinh III Bảo Đại",
+    "Dinh Bao Dai 1",
+    "Dinh Toàn Quyền",
+    "Ana Mandara Villas Dalat Resort",
+    "Tiny Tigers Hostel"
+   ],
+   "confidence_pct": [
+    88,
+    3,
+    3,
+    1,
+    1
+   ],
+   "level": "HIGH",
+   "p_top1": 0.8826,
+   "latency_ms": 1606.0
+  },
+  "Q040": {
+   "top5": [
+    "lamdong_osm_d52c35305c1c4f7f",
+    "lamdong_osm_04f293a97f2e3fd5",
+    "lamdong_osm_17e6037217ead9bf",
+    "lamdong_osm_465bbdbfdb775171",
+    "lamdong_osm_65db3113a4819536"
+   ],
+   "top5_names": [
+    "Hồ Đơn Dương",
+    "Đèo D'Ran",
+    "Đèo Prenn",
+    "Đèo Mimosa",
+    "Bia chiến thắng Đèo Bảo Lộc"
+   ],
+   "confidence_pct": [
+    56,
+    29,
+    6,
+    4,
+    1
+   ],
+   "level": "MEDIUM",
+   "p_top1": 0.5619,
+   "latency_ms": 1487.7
+  },
+  "Q041": {
+   "top5": [
+    "curated_thac_hang_cop",
+    "lamdong_osm_d52c35305c1c4f7f",
+    "lamdong_osm_1d4940dbedf23646",
+    "lamdong_osm_5ae1cb525af4436a",
+    "lamdong_osm_22518e9fdf883406"
+   ],
+   "top5_names": [
+    "Thác Hang Cọp",
+    "Hồ Đơn Dương",
+    "Thác Datanla",
+    "Công Viên Văn Hóa Di Linh",
+    "Thác Đạ Sar"
+   ],
+   "confidence_pct": [
+    85,
+    4,
+    2,
+    1,
+    1
+   ],
+   "level": "HIGH",
+   "p_top1": 0.8454,
+   "latency_ms": 921.7
+  },
+  "Q042": {
+   "top5": [
+    "lamdong_osm_837c831392787076",
+    "lamdong_osm_1f56ab1d7150ac7e",
+    "lamdong_osm_d52c35305c1c4f7f",
+    "lamdong_osm_b6425ac25966c910",
+    "lamdong_osm_71f74bd9a06b9881"
+   ],
+   "top5_names": [
+    "Hồ Suối Vàng",
+    "cây thông Cô Đơn",
+    "Hồ Đơn Dương",
+    "Hồ Đan Kia",
+    "Hồ Tuyền Lâm"
+   ],
+   "confidence_pct": [
+    17,
+    12,
+    5,
+    5,
+    3
+   ],
+   "level": "LOW",
+   "p_top1": 0.1745,
+   "latency_ms": 1486.7
+  },
+  "Q043": {
+   "top5": [
+    "lamdong_osm_673277c43b73314b",
+    "lamdong_osm_d6a484051ef5c2a2",
+    "curated_dalat_wonder",
+    "lamdong_osm_86122d73e08f5436",
+    "curated_terracotta_dalat"
+   ],
+   "top5_names": [
+    "Công viên Bảo Lâm",
+    "Bảo Lộc Garden",
+    "Dalat Wonder Resort",
+    "Khu du lịch Thác Dambri",
+    "Terracotta Hotel & Resort Đà Lạt"
+   ],
+   "confidence_pct": [
+    3,
+    2,
+    2,
+    1,
+    1
+   ],
+   "level": "LOW",
+   "p_top1": 0.0253,
+   "latency_ms": 1439.7
+  },
+  "Q044": {
+   "top5": [
+    "lamdong_osm_3421f3c57e7d4d2f",
+    "lamdong_osm_1812084f2f73c2e2",
+    "lamdong_osm_d6a484051ef5c2a2",
+    "lamdong_osm_180d39445ddb36aa",
+    "lamdong_osm_c5dd8e0c0a7bdd7d"
+   ],
+   "top5_names": [
+    "Hồ An Sơn",
+    "Làng Cu Lần",
+    "Bảo Lộc Garden",
+    "Hồ Đa Thiện",
+    "Khu Du Lịch Rừng Thông Núi Voi"
+   ],
+   "confidence_pct": [
+    91,
+    1,
+    1,
+    1,
+    0
+   ],
+   "level": "HIGH",
+   "p_top1": 0.9143,
+   "latency_ms": 1605.4
+  },
+  "Q045": {
+   "top5": [
+    "lamdong_osm_b5cd46ba142d7af5",
+    "lamdong_osm_3b742f88e8a8a414",
+    "lamdong_osm_88e0890203abf8f8",
+    "lamdong_osm_ee49cce9341acaa4",
+    "lamdong_osm_bbc2dfcfea12fbf9"
+   ],
+   "top5_names": [
+    "Nhà thờ Thánh Tâm",
+    "Nhà thờ Domaine de Marie",
+    "Nhà thờ Giáo xứ Bảo Lộc",
+    "Ga Đa Thọ",
+    "Hà Dông"
+   ],
+   "confidence_pct": [
+    85,
+    2,
+    2,
+    1,
+    1
+   ],
+   "level": "HIGH",
+   "p_top1": 0.8467,
+   "latency_ms": 2001.8
+  },
+  "Q046": {
+   "top5": [
+    "curated_chua_linh_phuoc",
+    "lamdong_osm_3226b3b4ed1019ed",
+    "curated_chua_linh_son",
+    "lamdong_osm_da5d8bcd890cbc08",
+    "curated_thien_vien_van_hanh"
+   ],
+   "top5_names": [
+    "Chùa Linh Phước (Chùa Ve Chai)",
+    "Chùa Linh Quang",
+    "Chùa Linh Sơn",
+    "Chùa Từ Quang",
+    "Thiền viện Vạn Hạnh"
+   ],
+   "confidence_pct": [
+    92,
+    2,
+    1,
+    0,
+    0
+   ],
+   "level": "HIGH",
+   "p_top1": 0.9228,
+   "latency_ms": 1329.1
+  },
+  "Q047": {
+   "top5": [
+    "lamdong_osm_0da31cc87895c5d8",
+    "lamdong_osm_5232a2cb31f182ab",
+    "lamdong_osm_17e6037217ead9bf",
+    "lamdong_osm_d52c35305c1c4f7f",
+    "lamdong_osm_e9dd3d115ed07779"
+   ],
+   "top5_names": [
+    "Đường Hầm Hỏa Xa Đà Lạt",
+    "Núi Voi",
+    "Đèo Prenn",
+    "Hồ Đơn Dương",
+    "Thác Prenn"
+   ],
+   "confidence_pct": [
+    97,
+    0,
+    0,
+    0,
+    0
+   ],
+   "level": "HIGH",
+   "p_top1": 0.972,
+   "latency_ms": 1605.6
+  },
+  "Q048": {
+   "top5": [
+    "lamdong_osm_565c004f93b99b7f",
+    "curated_thac_dambri",
+    "curated_thac_voi",
+    "lamdong_osm_86122d73e08f5436",
+    "curated_thac_pongour"
+   ],
+   "top5_names": [
+    "Thác Bảo Đại",
+    "Thác Đambri",
+    "Thác Voi (Elephant Waterfall)",
+    "Khu du lịch Thác Dambri",
+    "Thác Pongour"
+   ],
+   "confidence_pct": [
+    86,
+    3,
+    2,
+    1,
+    1
+   ],
+   "level": "HIGH",
+   "p_top1": 0.8575,
+   "latency_ms": 1454.5
+  },
+  "Q049": {
+   "top5": [
+    "curated_mongo_land",
+    "curated_nui_langbiang",
+    "lamdong_osm_b0b043185d056b4d",
+    "curated_dalat_wonder",
+    "lamdong_osm_88e0890203abf8f8"
+   ],
+   "top5_names": [
+    "Mongo Land Đà Lạt",
+    "Núi Lang Biang",
+    "Nhà thờ An Bình",
+    "Dalat Wonder Resort",
+    "Nhà thờ Giáo xứ Bảo Lộc"
+   ],
+   "confidence_pct": [
+    92,
+    2,
+    1,
+    1,
+    0
+   ],
+   "level": "HIGH",
+   "p_top1": 0.9212,
+   "latency_ms": 1535.7
+  },
+  "Q050": {
+   "top5": [
+    "curated_nui_langbiang",
+    "lamdong_osm_5232a2cb31f182ab",
+    "lamdong_osm_b6425ac25966c910",
+    "lamdong_osm_d52c35305c1c4f7f",
+    "curated_doi_che_cau_dat"
+   ],
+   "top5_names": [
+    "Núi Lang Biang",
+    "Núi Voi",
+    "Hồ Đan Kia",
+    "Hồ Đơn Dương",
+    "Đồi chè Cầu Đất"
+   ],
+   "confidence_pct": [
+    76,
+    2,
+    2,
+    2,
+    1
+   ],
+   "level": "HIGH",
+   "p_top1": 0.7598,
+   "latency_ms": 1500.1
+  },
+  "Q051": {
+   "top5": [
+    "curated_ga_trai_mat",
+    "lamdong_osm_cfab57f342fa87f2",
+    "lamdong_osm_ee49cce9341acaa4",
+    "lamdong_osm_0c82c2755212b840",
+    "lamdong_osm_bbc2dfcfea12fbf9"
+   ],
+   "top5_names": [
+    "Ga Trại Mát",
+    "Ga Đà Lạt",
+    "Ga Đa Thọ",
+    "Chợ Bảo Lộc",
+    "Hà Dông"
+   ],
+   "confidence_pct": [
+    84,
+    11,
+    1,
+    1,
+    1
+   ],
+   "level": "HIGH",
+   "p_top1": 0.8354,
+   "latency_ms": 1449.4
+  },
+  "Q052": {
+   "top5": [
+    "lamdong_osm_d4c95b20ac77cfd6",
+    "lamdong_osm_cce5f72358fba6d0",
+    "lamdong_osm_12d1740977070ca1",
+    "lamdong_osm_5ae1cb525af4436a",
+    "lamdong_osm_da5d8bcd890cbc08"
+   ],
+   "top5_names": [
+    "Chùa Giác Tâm",
+    "Chùa Từ Thuyên",
+    "Chùa Tâm Ấn",
+    "Công Viên Văn Hóa Di Linh",
+    "Chùa Từ Quang"
+   ],
+   "confidence_pct": [
+    19,
+    4,
+    3,
+    2,
+    2
+   ],
+   "level": "LOW",
+   "p_top1": 0.1899,
+   "latency_ms": 1600.6
+  },
+  "Q053": {
+   "top5": [
+    "curated_cao_dang_su_pham",
+    "lamdong_osm_bbc2dfcfea12fbf9",
+    "lamdong_osm_ee49cce9341acaa4",
+    "lamdong_osm_249727423",
+    "lamdong_osm_0c82c2755212b840"
+   ],
+   "top5_names": [
+    "Trường Cao đẳng Sư phạm Đà Lạt",
+    "Hà Dông",
+    "Ga Đa Thọ",
+    "Nhà thờ Chính tòa Đà Lạt",
+    "Chợ Bảo Lộc"
+   ],
+   "confidence_pct": [
+    96,
+    1,
+    0,
+    0,
+    0
+   ],
+   "level": "HIGH",
+   "p_top1": 0.96,
+   "latency_ms": 1549.3
+  },
+  "Q054": {
+   "top5": [
+    "curated_ana_mandara",
+    "lamdong_osm_35a29c4fa7af6545",
+    "lamdong_osm_2450b45eeda452ed",
+    "curated_dalat_view",
+    "curated_dinh_iii_bao_dai"
+   ],
+   "top5_names": [
+    "Ana Mandara Villas Dalat Resort",
+    "Dinh Bao Dai 1",
+    "Đồi Tỉnh Trưởng",
+    "Dalat View Hotel",
+    "Dinh III Bảo Đại"
+   ],
+   "confidence_pct": [
+    93,
+    1,
+    1,
+    0,
+    0
+   ],
+   "level": "HIGH",
+   "p_top1": 0.9334,
+   "latency_ms": 1634.1
+  },
+  "Q055": {
+   "top5": [
+    "lamdong_osm_e61158f267c35fd0",
+    "lamdong_osm_673277c43b73314b",
+    "curated_linh_an_tu",
+    "lamdong_osm_5ae1cb525af4436a",
+    "curated_chua_linh_son"
+   ],
+   "top5_names": [
+    "Chùa Hoa Nghiêm - Bảo Lâm",
+    "Công viên Bảo Lâm",
+    "Chùa Linh Ẩn (Linh Ẩn Tự)",
+    "Công Viên Văn Hóa Di Linh",
+    "Chùa Linh Sơn"
+   ],
+   "confidence_pct": [
+    88,
+    3,
+    1,
+    1,
+    0
+   ],
+   "level": "HIGH",
+   "p_top1": 0.8792,
+   "latency_ms": 1685.7
+  },
+  "Q056": {
+   "top5": [
+    "curated_merperle_dalat",
+    "curated_dalat_view",
+    "curated_du_parc",
+    "curated_ttc_ngoc_lan",
+    "curated_golf_valley"
+   ],
+   "top5_names": [
+    "MerPerle Dalat Hotel",
+    "Dalat View Hotel",
+    "Du Parc Hotel Dalat",
+    "TTC Hotel Ngọc Lan",
+    "Golf Valley Hotel"
+   ],
+   "confidence_pct": [
+    94,
+    1,
+    1,
+    1,
+    0
+   ],
+   "level": "HIGH",
+   "p_top1": 0.9435,
+   "latency_ms": 1533.4
+  },
+  "Q057": {
+   "top5": [
+    "lamdong_osm_1c49201ff5e72af7",
+    "lamdong_osm_5ae1cb525af4436a",
+    "curated_thac_hang_cop",
+    "curated_thac_dambri",
+    "lamdong_osm_1d4940dbedf23646"
+   ],
+   "top5_names": [
+    "Thác Bobla",
+    "Công Viên Văn Hóa Di Linh",
+    "Thác Hang Cọp",
+    "Thác Đambri",
+    "Thác Datanla"
+   ],
+   "confidence_pct": [
+    82,
+    9,
+    1,
+    1,
+    1
+   ],
+   "level": "HIGH",
+   "p_top1": 0.8176,
+   "latency_ms": 1541.3
+  },
+  "Q058": {
+   "top5": [
+    "lamdong_osm_3226b3b4ed1019ed",
+    "lamdong_osm_da5d8bcd890cbc08",
+    "curated_thien_vien_van_hanh",
+    "lamdong_osm_0b94e099d2abcf94",
+    "lamdong_osm_12d1740977070ca1"
+   ],
+   "top5_names": [
+    "Chùa Linh Quang",
+    "Chùa Từ Quang",
+    "Thiền viện Vạn Hạnh",
+    "Chùa Linh Phong",
+    "Chùa Tâm Ấn"
+   ],
+   "confidence_pct": [
+    75,
+    16,
+    1,
+    1,
+    1
+   ],
+   "level": "HIGH",
+   "p_top1": 0.7541,
+   "latency_ms": 1708.1
+  },
+  "Q059": {
+   "top5": [
+    "lamdong_osm_ee3da22d6191b7fa",
+    "vnp2_db66fbb5d7d1d76a",
+    "curated_chua_linh_son",
+    "lamdong_osm_0b94e099d2abcf94",
+    "curated_thien_vien_van_hanh"
+   ],
+   "top5_names": [
+    "Chùa Tàu (Thiên Vương Cổ Sát)",
+    "Thiền Viện Trúc Lâm",
+    "Chùa Linh Sơn",
+    "Chùa Linh Phong",
+    "Thiền viện Vạn Hạnh"
+   ],
+   "confidence_pct": [
+    95,
+    1,
+    1,
+    0,
+    0
+   ],
+   "level": "HIGH",
+   "p_top1": 0.9524,
+   "latency_ms": 1250.9
+  },
+  "Q060": {
+   "top5": [
+    "lamdong_osm_17e6037217ead9bf",
+    "lamdong_osm_04f293a97f2e3fd5",
+    "lamdong_osm_465bbdbfdb775171",
+    "lamdong_osm_d52c35305c1c4f7f",
+    "lamdong_osm_1f86512d97883933"
+   ],
+   "top5_names": [
+    "Đèo Prenn",
+    "Đèo D'Ran",
+    "Đèo Mimosa",
+    "Hồ Đơn Dương",
+    "Cầu Đại Nga"
+   ],
+   "confidence_pct": [
+    70,
+    9,
+    9,
+    5,
+    1
+   ],
+   "level": "HIGH",
+   "p_top1": 0.6987,
+   "latency_ms": 1396.0
+  },
+  "Q061": {
+   "top5": [
+    "curated_tuyet_tinh_coc",
+    "lamdong_osm_5232a2cb31f182ab",
+    "curated_thac_voi",
+    "lamdong_osm_22a254e615c7846f",
+    "curated_thac_pongour"
+   ],
+   "top5_names": [
+    "Tuyệt Tình Cốc Đà Lạt",
+    "Núi Voi",
+    "Thác Voi (Elephant Waterfall)",
+    "Infinity lake",
+    "Thác Pongour"
+   ],
+   "confidence_pct": [
+    49,
+    4,
+    2,
+    1,
+    1
+   ],
+   "level": "MEDIUM",
+   "p_top1": 0.4878,
+   "latency_ms": 1440.1
+  },
+  "Q062": {
+   "top5": [
+    "lamdong_osm_71f74bd9a06b9881",
+    "lamdong_osm_5232a2cb31f182ab",
+    "lamdong_osm_d52c35305c1c4f7f",
+    "lamdong_osm_b6425ac25966c910",
+    "lamdong_osm_a526dae47d3653d5"
+   ],
+   "top5_names": [
+    "Hồ Tuyền Lâm",
+    "Núi Voi",
+    "Hồ Đơn Dương",
+    "Hồ Đan Kia",
+    "Hồ Nhà Máy Nước"
+   ],
+   "confidence_pct": [
+    60,
+    8,
+    3,
+    2,
+    2
+   ],
+   "level": "HIGH",
+   "p_top1": 0.6043,
+   "latency_ms": 1499.6
+  },
+  "Q063": {
+   "top5": [
+    "lamdong_osm_0c82c2755212b840",
+    "lamdong_osm_cfab57f342fa87f2",
+    "curated_ga_trai_mat",
+    "curated_dalat_wonder",
+    "lamdong_osm_d6a484051ef5c2a2"
+   ],
+   "top5_names": [
+    "Chợ Bảo Lộc",
+    "Ga Đà Lạt",
+    "Ga Trại Mát",
+    "Dalat Wonder Resort",
+    "Bảo Lộc Garden"
+   ],
+   "confidence_pct": [
+    96,
+    0,
+    0,
+    0,
+    0
+   ],
+   "level": "HIGH",
+   "p_top1": 0.9587,
+   "latency_ms": 1697.8
+  },
+  "Q064": {
+   "top5": [
+    "vnp2_db66fbb5d7d1d76a",
+    "curated_linh_quy_phap_an",
+    "lamdong_osm_0b94e099d2abcf94",
+    "lamdong_osm_928c5c882f78dc71",
+    "curated_chua_linh_son"
+   ],
+   "top5_names": [
+    "Thiền Viện Trúc Lâm",
+    "Chùa Linh Quy Pháp Ấn",
+    "Chùa Linh Phong",
+    "Chùa Vạn Dừc",
+    "Chùa Linh Sơn"
+   ],
+   "confidence_pct": [
+    4,
+    4,
+    3,
+    3,
+    1
+   ],
+   "level": "LOW",
+   "p_top1": 0.0384,
+   "latency_ms": 1397.9
+  },
+  "Q065": {
+   "top5": [
+    "curated_saphir_dalat",
+    "curated_ana_mandara",
+    "curated_dalat_view",
+    "curated_la_nha",
+    "curated_dalat_palace"
+   ],
+   "top5_names": [
+    "Saphir Dalat Hotel",
+    "Ana Mandara Villas Dalat Resort",
+    "Dalat View Hotel",
+    "Là Nhà Homestay",
+    "Dalat Palace Heritage Hotel"
+   ],
+   "confidence_pct": [
+    98,
+    0,
+    0,
+    0,
+    0
+   ],
+   "level": "HIGH",
+   "p_top1": 0.9788,
+   "latency_ms": 1450.9
+  },
+  "Q066": {
+   "top5": [
+    "curated_thien_vien_van_hanh",
+    "curated_chua_linh_son",
+    "lamdong_osm_3226b3b4ed1019ed",
+    "lamdong_osm_da5d8bcd890cbc08",
+    "vnp2_db66fbb5d7d1d76a"
+   ],
+   "top5_names": [
+    "Thiền viện Vạn Hạnh",
+    "Chùa Linh Sơn",
+    "Chùa Linh Quang",
+    "Chùa Từ Quang",
+    "Thiền Viện Trúc Lâm"
+   ],
+   "confidence_pct": [
+    83,
+    3,
+    2,
+    2,
+    1
+   ],
+   "level": "HIGH",
+   "p_top1": 0.8348,
+   "latency_ms": 1635.0
+  },
+  "Q067": {
+   "top5": [
+    "curated_dalat_view",
+    "curated_dalat_wonder",
+    "lamdong_osm_d6a484051ef5c2a2",
+    "curated_terracotta_dalat",
+    "curated_ttc_ngoc_lan"
+   ],
+   "top5_names": [
+    "Dalat View Hotel",
+    "Dalat Wonder Resort",
+    "Bảo Lộc Garden",
+    "Terracotta Hotel & Resort Đà Lạt",
+    "TTC Hotel Ngọc Lan"
+   ],
+   "confidence_pct": [
+    87,
+    8,
+    2,
+    1,
+    1
+   ],
+   "level": "HIGH",
+   "p_top1": 0.8708,
+   "latency_ms": 1617.2
+  },
+  "Q068": {
+   "top5": [
+    "lamdong_osm_50144c79335b724a",
+    "lamdong_osm_3b742f88e8a8a414",
+    "lamdong_osm_35a29c4fa7af6545",
+    "curated_dalat_view",
+    "lamdong_osm_27d6850aa053c212"
+   ],
+   "top5_names": [
+    "Bảo Tàng Lâm Đồng",
+    "Nhà thờ Domaine de Marie",
+    "Dinh Bao Dai 1",
+    "Dalat View Hotel",
+    "Dinh Toàn Quyền"
+   ],
+   "confidence_pct": [
+    94,
+    1,
+    1,
+    0,
+    0
+   ],
+   "level": "HIGH",
+   "p_top1": 0.9447,
+   "latency_ms": 1410.4
+  },
+  "Q069": {
+   "top5": [
+    "curated_thac_dambri",
+    "lamdong_osm_86122d73e08f5436",
+    "lamdong_osm_2bd0986d9f8409cc",
+    "lamdong_osm_673277c43b73314b",
+    "curated_thac_hang_cop"
+   ],
+   "top5_names": [
+    "Thác Đambri",
+    "Khu du lịch Thác Dambri",
+    "Hồ Dambri",
+    "Công viên Bảo Lâm",
+    "Thác Hang Cọp"
+   ],
+   "confidence_pct": [
+    78,
+    6,
+    4,
+    2,
+    1
+   ],
+   "level": "HIGH",
+   "p_top1": 0.7836,
+   "latency_ms": 1977.9
+  },
+  "Q070": {
+   "top5": [
+    "curated_he_maison",
+    "curated_still_cafe",
+    "curated_doi_mot_nguoi",
+    "curated_la_nha",
+    "lamdong_osm_d6a484051ef5c2a2"
+   ],
+   "top5_names": [
+    "Hé Maison Home & Cafe",
+    "Still Cafe Đà Lạt",
+    "Đợi Một Người Homestay & Cafe",
+    "Là Nhà Homestay",
+    "Bảo Lộc Garden"
+   ],
+   "confidence_pct": [
+    54,
+    8,
+    5,
+    2,
+    2
+   ],
+   "level": "MEDIUM",
+   "p_top1": 0.5371,
+   "latency_ms": 2036.0
+  },
+  "Q071": {
+   "top5": [
+    "curated_golf_valley",
+    "curated_colline_dalat",
+    "curated_merperle_dalat",
+    "curated_dalat_view",
+    "curated_ttc_ngoc_lan"
+   ],
+   "top5_names": [
+    "Golf Valley Hotel",
+    "Colline Dalat Hotel",
+    "MerPerle Dalat Hotel",
+    "Dalat View Hotel",
+    "TTC Hotel Ngọc Lan"
+   ],
+   "confidence_pct": [
+    82,
+    3,
+    1,
+    1,
+    1
+   ],
+   "level": "HIGH",
+   "p_top1": 0.8226,
+   "latency_ms": 1513.7
+  },
+  "Q072": {
+   "top5": [
+    "lamdong_osm_870dc35ee5f63463",
+    "lamdong_osm_5f9300ad857d7d0a",
+    "curated_thung_lung_vang",
+    "lamdong_osm_34b0f97e2cebbf0d",
+    "curated_thung_lung_tinh_yeu"
+   ],
+   "top5_names": [
+    "Công viên Ánh Sáng",
+    "Hồ Xuân Hương",
+    "Thung Lũng Vàng",
+    "Công trường Cộng Hòa",
+    "Thung lũng Tình Yêu"
+   ],
+   "confidence_pct": [
+    28,
+    6,
+    3,
+    3,
+    1
+   ],
+   "level": "MEDIUM",
+   "p_top1": 0.284,
+   "latency_ms": 1423.6
+  },
+  "Q073": {
+   "top5": [
+    "curated_tiny_tigers",
+    "lamdong_osm_329b3ceb1b8c98c3",
+    "lamdong_osm_edfe99da1dbbb252",
+    "curated_cao_dang_su_pham",
+    "lamdong_osm_673277c43b73314b"
+   ],
+   "top5_names": [
+    "Tiny Tigers Hostel",
+    "Hồ Đại Học",
+    "Công viên Yersin",
+    "Trường Cao đẳng Sư phạm Đà Lạt",
+    "Công viên Bảo Lâm"
+   ],
+   "confidence_pct": [
+    20,
+    8,
+    7,
+    6,
+    6
+   ],
+   "level": "LOW",
+   "p_top1": 0.1955,
+   "latency_ms": 1383.1
+  },
+  "Q074": {
+   "top5": [
+    "curated_tuyet_tinh_coc",
+    "lamdong_osm_2bd0986d9f8409cc",
+    "curated_thac_pongour",
+    "lamdong_osm_d52c35305c1c4f7f",
+    "curated_thung_lung_vang"
+   ],
+   "top5_names": [
+    "Tuyệt Tình Cốc Đà Lạt",
+    "Hồ Dambri",
+    "Thác Pongour",
+    "Hồ Đơn Dương",
+    "Thung Lũng Vàng"
+   ],
+   "confidence_pct": [
+    97,
+    0,
+    0,
+    0,
+    0
+   ],
+   "level": "HIGH",
+   "p_top1": 0.9676,
+   "latency_ms": 1601.4
+  },
+  "Q075": {
+   "top5": [
+    "curated_doi_che_cau_dat",
+    "curated_san_may_nha_go",
+    "curated_cau_dat_farm_cafe",
+    "lamdong_osm_673277c43b73314b",
+    "lamdong_osm_22518e9fdf883406"
+   ],
+   "top5_names": [
+    "Đồi chè Cầu Đất",
+    "Săn Mây Nhà Gỗ Cầu Đất",
+    "Cầu Đất Farm Cafe",
+    "Công viên Bảo Lâm",
+    "Thác Đạ Sar"
+   ],
+   "confidence_pct": [
+    93,
+    3,
+    1,
+    1,
+    0
+   ],
+   "level": "HIGH",
+   "p_top1": 0.9327,
+   "latency_ms": 1999.4
+  },
+  "Q076": {
+   "top5": [
+    "lamdong_osm_1f86512d97883933",
+    "lamdong_osm_17e6037217ead9bf",
+    "lamdong_osm_465bbdbfdb775171",
+    "lamdong_osm_65db3113a4819536",
+    "lamdong_osm_04f293a97f2e3fd5"
+   ],
+   "top5_names": [
+    "Cầu Đại Nga",
+    "Đèo Prenn",
+    "Đèo Mimosa",
+    "Bia chiến thắng Đèo Bảo Lộc",
+    "Đèo D'Ran"
+   ],
+   "confidence_pct": [
+    85,
+    5,
+    3,
+    2,
+    1
+   ],
+   "level": "HIGH",
+   "p_top1": 0.8525,
+   "latency_ms": 1597.1
+  },
+  "Q077": {
+   "top5": [
+    "curated_thac_voi",
+    "curated_elephant_cafe",
+    "lamdong_osm_86122d73e08f5436",
+    "lamdong_osm_565c004f93b99b7f",
+    "curated_thac_dambri"
+   ],
+   "top5_names": [
+    "Thác Voi (Elephant Waterfall)",
+    "Elephant Café (Thác Voi)",
+    "Khu du lịch Thác Dambri",
+    "Thác Bảo Đại",
+    "Thác Đambri"
+   ],
+   "confidence_pct": [
+    91,
+    1,
+    1,
+    1,
+    1
+   ],
+   "level": "HIGH",
+   "p_top1": 0.9073,
+   "latency_ms": 1071.9
+  },
+  "Q078": {
+   "top5": [
+    "curated_puppy_farm_dalat",
+    "curated_zoodoo_dalat",
+    "curated_mongo_land",
+    "curated_me_linh_coffee",
+    "lamdong_osm_d19cc6cb5cebda1b"
+   ],
+   "top5_names": [
+    "Nông Trại Cún Puppy Farm",
+    "ZooDoo Đà Lạt (Vườn thú & Cafe)",
+    "Mongo Land Đà Lạt",
+    "Mê Linh Coffee Garden",
+    "KDL Sinh Thái Cao Nguyên Hoa Đà Lạt"
+   ],
+   "confidence_pct": [
+    86,
+    2,
+    1,
+    1,
+    0
+   ],
+   "level": "HIGH",
+   "p_top1": 0.8576,
+   "latency_ms": 1724.8
+  },
+  "Q079": {
+   "top5": [
+    "curated_zoodoo_dalat",
+    "curated_puppy_farm_dalat",
+    "curated_mongo_land",
+    "curated_nui_langbiang",
+    "curated_ho_than_tho"
+   ],
+   "top5_names": [
+    "ZooDoo Đà Lạt (Vườn thú & Cafe)",
+    "Nông Trại Cún Puppy Farm",
+    "Mongo Land Đà Lạt",
+    "Núi Lang Biang",
+    "Hồ Than Thở"
+   ],
+   "confidence_pct": [
+    95,
+    1,
+    1,
+    0,
+    0
+   ],
+   "level": "HIGH",
+   "p_top1": 0.9502,
+   "latency_ms": 1593.3
+  },
+  "Q080": {
+   "top5": [
+    "lamdong_osm_249727423",
+    "lamdong_osm_ee49cce9341acaa4",
+    "lamdong_osm_6ac84a0c5100a974",
+    "lamdong_osm_88e0890203abf8f8",
+    "lamdong_osm_b5cd46ba142d7af5"
+   ],
+   "top5_names": [
+    "Nhà thờ Chính tòa Đà Lạt",
+    "Ga Đa Thọ",
+    "Nhà thờ giáo xứ Tân Hà",
+    "Nhà thờ Giáo xứ Bảo Lộc",
+    "Nhà thờ Thánh Tâm"
+   ],
+   "confidence_pct": [
+    70,
+    18,
+    1,
+    1,
+    1
+   ],
+   "level": "HIGH",
+   "p_top1": 0.6988,
+   "latency_ms": 1590.0
+  }
+ }
+}

@@ -33,6 +33,9 @@ class RecognizeResponse(BaseModel):
     confidence_level: Optional[Literal["HIGH", "MEDIUM", "LOW"]] = Field(
         None, description="V5 (Lâm Đồng) 3-tier label: HIGH >= 60 %, MEDIUM >= 20 %, LOW otherwise (5 suggestions still returned)")
     confidence_label: Optional[str] = Field(None, examples=["Khớp cao"])
+    area_hint: Optional[str] = Field(
+        None, examples=["Xã Xuân Trường, TP. Đà Lạt"],
+        description="V5 (Lâm Đồng): area whose name was read on a sign in the photo; candidates of that area come first")
     candidates: List[PublicCandidate]
 
 

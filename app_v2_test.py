@@ -636,6 +636,9 @@ def main() -> None:
             else:
                 st.info(public_result["status_message"])
 
+            if public_result.get("area_hint"):
+                st.caption(f"🪧 Khu vực đọc được trên biển chữ trong ảnh: **{public_result['area_hint']}** "
+                           "(gợi ý không có % là địa điểm thuộc khu vực này, ảnh chưa khớp trực tiếp)")
             if public_result.get("estimated_radius_text"):
                 st.caption(f"📍 Phạm vi ước tính: **{public_result['estimated_radius_text']}**")
 

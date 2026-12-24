@@ -19,6 +19,8 @@ PUBLIC_ROOT_KEYS = (
 )
 # Present only when the V5 engine (Lâm Đồng) answered: additive, nullable for BE/FE
 OPTIONAL_PUBLIC_ROOT_KEYS = ("confidence_level", "confidence_label")
+# V5 only when the signboard text names a known area ("Xã Xuân Trường, TP. Đà Lạt"): additive string
+AREA_HINT_PUBLIC_KEY = "area_hint"
 
 PUBLIC_CANDIDATE_KEYS = (
     "rank",
@@ -179,6 +181,9 @@ def sanitize_public_response(
     if conf and clean_cands and conf.get("level") in ("HIGH", "MEDIUM", "LOW"):
         out["confidence_level"] = conf["level"]
         out["confidence_label"] = str(conf.get("label") or conf["level"])
+    hint = raw_result.get("area_hint")
+    if isinstance(hint, dict) and hint.get("label") and clean_cands:
+        out[AREA_HINT_PUBLIC_KEY] = str(hint["label"])
     return out
 
 

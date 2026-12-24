@@ -162,7 +162,8 @@ Khi vùng được trả lời là **Lâm Đồng** (engine `poi_retrieval_v5`),
 |---|---|---|
 | `confidence_level` | `HIGH` \| `MEDIUM` \| `LOW` | `HIGH` ≥ 60% → *Khớp cao*; `MEDIUM` ≥ 20% → *Gợi ý*; `LOW` → *Không chắc chắn — có thể địa điểm chưa có trong hệ thống* (**vẫn trả 5 gợi ý**) |
 | `confidence_label` | string | Nhãn tiếng Việt để hiển thị (`Khớp cao` / `Gợi ý` / `Không chắc chắn`) |
-| `candidates[].confidence_pct` | int 0–100 | % tin cậy đã hiệu chỉnh (ECE ≈ 0,06 trên tập test T1) |
+| `candidates[].confidence_pct` | int 0–100 | % tin cậy đã hiệu chỉnh (ECE ≈ 0,06 trên tập test T1). **Có thể vắng** ở gợi ý được thêm theo khu vực (xem `area_hint`) |
+| `area_hint` | string | *(bổ sung 25/12/2026)* Chỉ có khi OCR đọc được tên một khu vực đã biết trên biển chữ trong ảnh, ví dụ `"Xã Xuân Trường, TP. Đà Lạt"`. Khi đó các gợi ý thuộc khu vực này được xếp lên trước; gợi ý không có `confidence_pct` là POI của khu vực đó mà ảnh chưa khớp trực tiếp |
 
 - `status_code` **giữ nguyên tập giá trị**: `HIGH` → `MATCHED`, `MEDIUM`/`LOW` → `SUGGESTIONS`.
 - Với TP.HCM (engine V3) ba trường này **không xuất hiện** (không phải `null`) — response giữ y hệt contract cũ (`response_model_exclude_unset`).

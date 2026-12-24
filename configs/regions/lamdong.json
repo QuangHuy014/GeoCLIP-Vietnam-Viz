@@ -348,5 +348,27 @@
   },
   "engine": "poi_retrieval_v5",
   "v5_weights_dir": "weights/lamdong_v5",
-  "v5_auto_routing_pack": "v3"
+  "v5_auto_routing_pack": "v3",
+  "area_hints": [
+    {
+      "name": "Phường Xuân Trường - Đà Lạt",
+      "parent": "",
+      "aliases": [
+        "xuan truong",
+        "xuan truong da lat",
+        "phuong xuan truong",
+        "trai mat",
+        "cau dat",
+        "truong xuan"
+      ],
+      "lat": 11.8977,
+      "lon": 108.5395,
+      "radius_km": 10.0,
+      "source": "OSM relation 17012710 'Phường Xuân Trường - Đà Lạt' (tâm; bbox 11.808–11.987 / 108.471–108.595), gồm Trại Mát, Xuân Thọ, Xuân Trường, Cầu Đất"
+    }
+  ],
+  "area_hints_from_admin_units": true,
+  "area_hint_skip_units": [
+    "TP. Đà Lạt"
+  ]
 }

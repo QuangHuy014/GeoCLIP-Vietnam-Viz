@@ -416,8 +416,9 @@ class TestApiKeyAndOpenApi(unittest.TestCase):
         self.assertEqual(set(props), {"rank", "poi_id", "name", "category_label", "address", "district",
                                       "province", "lat", "lon", "map_url", "confidence_pct"})
         root = spec["components"]["schemas"]["RecognizeResponse"]["properties"]
+        # area_hint: optional V5 field (25/12/2026), only when a sign in the photo names a known area
         self.assertEqual(set(root), {"request_id", "status_code", "status_message", "estimated_radius_text",
-                                     "confidence_level", "confidence_label", "candidates"})
+                                     "confidence_level", "confidence_label", "area_hint", "candidates"})
         self.assertEqual(find_forbidden_keys(spec["components"]["schemas"]), [])
 
 

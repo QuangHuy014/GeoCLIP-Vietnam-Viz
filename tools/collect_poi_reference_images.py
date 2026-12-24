@@ -27,6 +27,13 @@
 #   python tools/collect_poi_reference_images.py search --sources serpapi --max-serpapi 200
 #   python tools/collect_poi_reference_images.py split
 #   python tools/collect_poi_reference_images.py report
+#   Add ONE new POI without touching the others (no re-split, T1 kept as is):
+#   python tools/collect_poi_reference_images.py search --poi-ids <poi_id>
+#   python tools/collect_poi_reference_images.py download --poi-ids <poi_id>
+#   python tools/collect_poi_reference_images.py clean --poi-ids <poi_id>
+#   python tools/collect_poi_reference_images.py assign-gallery --poi-ids <poi_id>
+#   Team photos saved by hand in ..\eval_images\lamdong_reference_inbox\<venue_slug>\ :
+#   python tools/collect_poi_reference_images.py ingest-inbox --poi-ids <poi_id>   (then clean / assign-gallery)
 # ==============================================================================
 
 import argparse
@@ -61,6 +68,8 @@ MASTER_CSV = os.path.join(DATA_DIR, "lamdong_poi_master.csv")
 MANIFEST_JSONL = os.path.join(DATA_DIR, "poi_gallery_manifest.jsonl")
 CACHE_DIR = os.path.join(PARENT_DIR, "poi_gallery_cache")
 T1_INBOX = os.path.join(PARENT_DIR, "eval_images", "lamdong_v5_test_inbox")
+REFERENCE_INBOX = os.path.join(PARENT_DIR, "eval_images", "lamdong_reference_inbox")
+_INBOX_EXT = (".jpg", ".jpeg", ".png", ".webp")
 T1_MANIFEST = os.path.join(DOCS_DIR, "eval_manifest_lamdong_v5_t1.csv")
 COVERAGE_JSON = os.path.join(DOCS_DIR, "lamdong_v5_coverage_report.json")
 CHECKLIST_CSV = os.path.join(DOCS_DIR, "lamdong_v5_short_poi_checklist.csv")
@@ -680,10 +689,12 @@ def _fetch_bytes(url: str, ua: str, timeout: int = 25) -> bytes:
 
 
 def download_all(manifest: Dict[str, Dict[str, Any]], env: Dict[str, str], cache_dir: str = CACHE_DIR,
-                 workers: int = 6, fetch: Optional[Callable[[str], bytes]] = None) -> Dict[str, int]:
+                 workers: int = 6, fetch: Optional[Callable[[str], bytes]] = None,
+                 only_pois: Optional[set] = None) -> Dict[str, int]:
     ua = env.get("WIKIMEDIA_USER_AGENT") or ""
     fetch = fetch or (lambda u: _fetch_bytes(u, ua))
-    todo = [r for r in manifest.values() if r.get("status") == "candidate" and not r.get("file")]
+    todo = [r for r in manifest.values() if r.get("status") == "candidate" and not r.get("file")
+            and (only_pois is None or r["poi_id"] in only_pois)]
     img_root = os.path.join(cache_dir, "images")
     stats = {"todo": len(todo), "ok": 0, "failed": 0, "too_small": 0}
     lock = threading.Lock()
@@ -805,7 +816,10 @@ class ClipScorer:
 
 
 def clean_all(manifest: Dict[str, Dict[str, Any]], pois: Sequence[Dict[str, Any]], cache_dir: str = CACHE_DIR,
-              scorer: Optional[Any] = None, min_text_sim: float = 0.13) -> Dict[str, Any]:
+              scorer: Optional[Any] = None, min_text_sim: float = 0.13,
+              only_pois: Optional[set] = None) -> Dict[str, Any]:
+    """only_pois: clean just these POIs (adding a POI later). Their photos that duplicate a photo
+    already KEPT for another POI are rejected as cross_poi_dup; other POIs are not touched."""
     import numpy as np
     from PIL import Image
     from tools.ingest_tourism_reference_bank import build_quality_prompts, passes_quality_gate
@@ -821,6 +835,11 @@ def clean_all(manifest: Dict[str, Dict[str, Any]], pois: Sequence[Dict[str, Any]
             if r.get("file"):
                 by_poi.setdefault(r["poi_id"], []).append(r)
     poi_by_id = {p["poi_id"]: p for p in pois}
+    other_kept: List[Dict[str, Any]] = []
+    if only_pois is not None:
+        other_kept = [r for pid, rows in by_poi.items() if pid not in only_pois for r in rows if r.get("status") == "kept"]
+        by_poi = {pid: rows for pid, rows in by_poi.items() if pid in only_pois}
+    other_sha = {r["sha256"] for r in other_kept}
 
     # Same file under several POIs: give it to the POI it names most specifically
     # (more matched tokens, place type written in the title); a tie drops it everywhere.
@@ -850,6 +869,10 @@ def clean_all(manifest: Dict[str, Dict[str, Any]], pois: Sequence[Dict[str, Any]
                 r["status"], r["reject_reason"] = "rejected", "geo_only_unnamed"
                 stats["geo_only"] = stats.get("geo_only", 0) + 1
             elif r["sha256"] in sha_owner and sha_owner[r["sha256"]] != pid:
+                r["status"], r["reject_reason"] = "rejected", "cross_poi_dup"
+                stats["cross_poi_dup"] += 1
+            elif other_kept and (r["sha256"] in other_sha or any(
+                    hamming(r["dhash"], k["dhash"]) <= 4 for k in other_kept)):
                 r["status"], r["reject_reason"] = "rejected", "cross_poi_dup"
                 stats["cross_poi_dup"] += 1
             else:
@@ -943,6 +966,79 @@ def assign_splits(manifest: Dict[str, Dict[str, Any]], min_gallery_for_holdout: 
             if not r["split"]:
                 r["split"] = "gallery"
                 stats["gallery"] += 1
+    return stats
+
+
+def ingest_inbox(manifest: Dict[str, Dict[str, Any]], pois: Sequence[Dict[str, Any]], inbox: str = REFERENCE_INBOX,
+                 cache_dir: str = CACHE_DIR, only_pois: Optional[set] = None) -> Dict[str, Any]:
+    """Photos the team saved by hand into <inbox>/<venue_slug>/ become 'downloaded' candidates
+    of that POI (label given by the folder; source = inbox, research use only). Re-running is a
+    no-op for files already ingested (same SHA-256 under the same POI). An optional
+    <folder>/_sources.csv (file, url, landing_url, title) keeps where each photo came from."""
+    by_slug = {p["venue_slug"]: p for p in pois if only_pois is None or p["poi_id"] in only_pois}
+    stats: Dict[str, Any] = {"folders": 0, "files": 0, "added": 0, "already": 0, "rejected": 0, "unknown_folders": []}
+    if not os.path.isdir(inbox):
+        return stats
+    have = {(r["poi_id"], r.get("sha256")) for r in manifest.values() if r.get("source") == "inbox"}
+    img_root = os.path.join(cache_dir, "images")
+    for slug in sorted(os.listdir(inbox)):
+        folder = os.path.join(inbox, slug)
+        if not os.path.isdir(folder):
+            continue
+        poi = by_slug.get(slug)
+        if poi is None:
+            if only_pois is None:
+                stats["unknown_folders"].append(slug)
+            continue
+        stats["folders"] += 1
+        prov: Dict[str, Dict[str, str]] = {}
+        if os.path.exists(os.path.join(folder, "_sources.csv")):
+            with open(os.path.join(folder, "_sources.csv"), "r", encoding="utf-8-sig", newline="") as f:
+                prov = {r["file"]: r for r in csv.DictReader(f) if r.get("file")}
+        for fn in sorted(os.listdir(folder)):
+            if not fn.lower().endswith(_INBOX_EXT):
+                continue
+            stats["files"] += 1
+            with open(os.path.join(folder, fn), "rb") as f:
+                jpg, im, why = normalize_image_bytes(f.read())
+            if jpg is None:
+                stats["rejected"] += 1
+                print(f"  [inbox] {slug}/{fn}: {why}", flush=True)
+                continue
+            sha = hashlib.sha256(jpg).hexdigest()
+            if (poi["poi_id"], sha) in have:
+                stats["already"] += 1
+                continue
+            url = f"inbox://{slug}/{fn}"
+            cid = cand_id_for(poi["poi_id"], url + "|" + sha)
+            src = prov.get(fn, {})
+            rel = f"{slug}/{cid}.jpg"
+            os.makedirs(os.path.join(img_root, slug), exist_ok=True)
+            with open(os.path.join(img_root, rel), "wb") as f:
+                f.write(jpg)
+            manifest[cid] = {"cand_id": cid, "poi_id": poi["poi_id"], "venue_slug": slug, "source": "inbox",
+                             "query": "team_inbox", "url": src.get("url") or url, "landing_url": src.get("landing_url", ""),
+                             "title": src.get("title") or poi["name"], "creator": f"inbox:{fn}",
+                             "license": "unknown_copyright_research_only" if src.get("url") else "team_supplied_research_only",
+                             "width": im.size[0], "height": im.size[1], "match": "text", "status": "downloaded",
+                             "reject_reason": "", "file": rel, "sha256": sha, "dhash": compute_dhash(im), "split": ""}
+            have.add((poi["poi_id"], sha))
+            stats["added"] += 1
+    save_manifest(manifest)
+    return stats
+
+
+def assign_gallery_only(manifest: Dict[str, Dict[str, Any]], only_pois: set) -> Dict[str, int]:
+    """A POI added after the T1 test set was frozen: every kept photo goes to the gallery
+    (no T1 / VAL hold-out, so T1 numbering and the team's confirmations stay unchanged)."""
+    stats = {"gallery": 0}
+    for r in manifest.values():
+        if r["poi_id"] in only_pois:
+            if r.get("status") == "kept":
+                r["split"] = "gallery"
+                stats["gallery"] += 1
+            else:
+                r["split"] = ""
     return stats
 
 
@@ -1112,7 +1208,8 @@ def write_checklist(report: Dict[str, Any], out_csv: str = CHECKLIST_CSV, target
 # ------------------------------------------------------------------------------
 def main(argv: Optional[Sequence[str]] = None) -> int:
     ap = argparse.ArgumentParser(description="Lam Dong V5 POI reference gallery collector")
-    ap.add_argument("cmd", choices=["search", "download", "clean", "split", "report"])
+    ap.add_argument("cmd", choices=["search", "download", "clean", "split", "report", "assign-gallery", "ingest-inbox"])
+    ap.add_argument("--poi-ids", default="", help="comma list: search / download / clean / assign-gallery only these POIs")
     ap.add_argument("--sources", default="openverse,wikimedia")
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--max-serpapi", type=int, default=0)
@@ -1125,6 +1222,14 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     all_pois = list(pois)
     if args.limit_pois:
         pois = pois[: args.limit_pois]
+    only = {p.strip() for p in args.poi_ids.split(",") if p.strip()} or None
+    if only:
+        unknown = only - {p["poi_id"] for p in all_pois}
+        if unknown:
+            raise SystemExit(f"unknown poi_id(s): {sorted(unknown)}")
+        pois = [p for p in pois if p["poi_id"] in only]
+        if args.cmd == "split":
+            raise SystemExit("split re-assigns every POI (and renumbers T1): use assign-gallery with --poi-ids")
     manifest = load_manifest()
     t0 = time.time()
 
@@ -1135,9 +1240,16 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
         else:
             res = search_free_sources(pois, manifest, srcs, env, cache_dir=args.cache_dir, all_pois=all_pois)
     elif args.cmd == "download":
-        res = download_all(manifest, env, cache_dir=args.cache_dir)
+        res = download_all(manifest, env, cache_dir=args.cache_dir, only_pois=only)
     elif args.cmd == "clean":
-        res = clean_all(manifest, pois, cache_dir=args.cache_dir)
+        res = clean_all(manifest, all_pois if only else pois, cache_dir=args.cache_dir, only_pois=only)
+    elif args.cmd == "ingest-inbox":
+        res = ingest_inbox(manifest, all_pois, cache_dir=args.cache_dir, only_pois=only)
+    elif args.cmd == "assign-gallery":
+        if not only:
+            raise SystemExit("assign-gallery needs --poi-ids")
+        res = assign_gallery_only(manifest, only)
+        save_manifest(manifest)
     elif args.cmd == "split":
         res = assign_splits(manifest)
         res["leak_check"] = t1_leak_check(manifest, cache_dir=args.cache_dir)

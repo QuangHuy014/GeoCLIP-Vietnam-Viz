@@ -70,8 +70,13 @@ def _addresses() -> Dict[str, Dict[str, str]]:
 
 def build() -> Dict[str, Any]:
     sets = load_sets()
-    emb = {k: v.astype(np.float32) for k, v in np.load(os.path.join(CACHE_DIR, "emb", f"{BACKBONE}.npz")).items()}
     g = sets["gallery"]
+    emb_path = os.path.join(CACHE_DIR, "emb", f"{BACKBONE}.npz")
+    emb = {k: v.astype(np.float32) for k, v in np.load(emb_path).items()} if os.path.exists(emb_path) else {}
+    if any(r["cand_id"] not in emb for r in g):  # a POI added later: embed its photos with the team LoRA (CPU ok)
+        from tools.bench_poi_retrieval import embed_rows
+        os.environ.setdefault("V5_MEGALOC_LORA", os.path.join(OUT_DIR, "megaloc_lora_poi.pt"))
+        emb, _ = embed_rows(g, BACKBONE, os.path.join(CACHE_DIR, "images"), CACHE_DIR)
     index = PoiGalleryIndex(np.stack([emb[r["cand_id"]] for r in g]), [r["poi_id"] for r in g],
                             [r["cand_id"] for r in g], backbone=BACKBONE)
     index.save(OUT_DIR, name="poi_gallery")

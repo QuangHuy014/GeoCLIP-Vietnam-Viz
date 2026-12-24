@@ -21,7 +21,13 @@ from src.core.social_image_adapter import adapt_social_image
 from src.retrieval.hcmc_v3_engine import compute_vpr_consensus
 from src.retrieval.image_to_poi import compute_full_catalog_scores
 from src.retrieval.poi_v2_service import VietnamPOIRetrievalService
-from src.retrieval.region_config import list_configured_regions, load_region_config, resolve_region_paths
+from src.retrieval.region_config import (
+    V5_ENGINE,
+    list_configured_regions,
+    load_region_config,
+    region_engine_kind,
+    resolve_region_paths,
+)
 from src.retrieval.regional_localizer import RegionalLocalizer
 from src.retrieval.regional_v3_engine import RegionalV3Engine
 from tools.build_hcmc_osm_pois import normalize_vn_text
@@ -43,6 +49,30 @@ DEFAULT_REGION_OCR_KEYWORDS: Dict[str, Tuple[str, ...]] = {
         "pho di bo nguyen hue", "le loi", "dong khoi",
     ),
 }
+
+# Auto-routing with a V5 region pack (Lâm Đồng): a HIGH-confidence V5 answer is returned at
+# once; a MEDIUM one wins whenever the V3 packs only have a weak composite score.
+AUTO_V5_ACCEPT_P = 0.6     # POI confidence for an immediate V5 answer
+AUTO_V5_OVER_WEAK_P = 0.2  # POI confidence for V5 to beat a V3 pack chosen only by the weak composite
+AUTO_V5_REGION_P = 0.5     # default region-probability gate (artifacts carry a threshold fitted on training data)
+_V3_STRONG_REASONS = ("OCR_REGION_MATCH", "VISUAL_ANCHOR_REGION_MATCH", "VPR_CONVERGED_REGION_MATCH")
+
+
+def _is_v5(eng: Any) -> bool:
+    return getattr(eng, "engine_kind", "") == V5_ENGINE
+
+
+def _v5_region_p(res: Dict[str, Any]) -> float:
+    """Region probability of a V5 answer (falls back to the POI confidence for older artifacts)."""
+    c = res.get("confidence") or {}
+    return float(c["p_region"] if c.get("p_region") is not None else c.get("p_top1", 0.0))
+
+
+def _v5_in_region(res: Dict[str, Any]) -> bool:
+    c = res.get("confidence") or {}
+    thr = c.get("region_threshold")
+    return _v5_region_p(res) >= float(thr if thr is not None else AUTO_V5_REGION_P)
+
 
 _HCMC_NUMERIC_DIST_RE = re.compile(r"\b(?:quan|q)\s*(?:1[0-2]|[1-9])\b")
 
@@ -137,7 +167,7 @@ class MultiRegionRouter:
         target_ids = (
             list(region_ids)
             if region_ids is not None
-            else [r["region_id"] for r in list_configured_regions(root) if r["geoclip_ready"] and r["v3_ready"]]
+            else [r["region_id"] for r in list_configured_regions(root) if r.get("ready", r["geoclip_ready"] and r["v3_ready"])]
         )
         if self.enable_ocr and self.ocr_extractor is None:
             self.ocr_extractor = SignboardOCRExtractor(backend="easyocr", lazy_init=True)
@@ -154,6 +184,15 @@ class MultiRegionRouter:
                 cfg = load_region_config(rid_l, root_dir=root)
             except FileNotFoundError:
                 continue
+            v5_eng = None
+            if region_engine_kind(cfg) == V5_ENGINE:
+                from src.retrieval.poi_v5_engine import LamDongPOIV5Engine
+                v5_eng = LamDongPOIV5Engine(root_dir=root, region_config=cfg, verify_checksums=self.verify_checksums,
+                                            enable_ocr=self.enable_ocr, ocr_extractor=self.ocr_extractor)
+                self.regions[rid_l] = v5_eng
+                self.region_configs[rid_l] = cfg
+                if cfg.get("v5_auto_routing_pack") != "v3":
+                    continue
             rpaths = resolve_region_paths(root, cfg)
             af = rpaths.get("artifacts_filenames") or {}
             geo_man = os.path.join(rpaths["geoclip_weights_dir"], af.get("geoclip_manifest", "model_manifest.json"))
@@ -177,6 +216,9 @@ class MultiRegionRouter:
                 enable_ocr=self.enable_ocr,
                 ocr_extractor=self.ocr_extractor,
             )
+            if v5_eng is not None:  # V3 pack kept only to score this region in auto mode
+                v5_eng.routing_engine = eng
+                continue
             self.regions[rid_l] = eng
             self.region_configs[rid_l] = cfg
 
@@ -320,6 +362,35 @@ class MultiRegionRouter:
             ocr_lines = self.ocr_extractor.extract_lines_detailed(sv["full_image"], max_side=ocr_max_side, min_conf=0.45)
         ocr_norm_text = normalize_vn_text(" ".join(str(x.get("text") or "") for x in ocr_lines))
 
+        # ------------------------------------------------------------------
+        # Auto-Routing Stage 1b: V5 region packs answer first (calibrated %)
+        # ------------------------------------------------------------------
+        v5_engines = {rid: e for rid, e in self.regions.items() if _is_v5(e)}
+        v3_engines = {rid: e for rid, e in self.regions.items() if not _is_v5(e)}
+        # V5 packs that carry their old V3 pack take part in the V3 region scoring (answer still from V5)
+        scoring_engines = dict(v3_engines)
+        scoring_engines.update({rid: e.routing_engine for rid, e in v5_engines.items()
+                                if getattr(e, "routing_engine", None) is not None})
+        v5_best: Optional[Tuple[str, Dict[str, Any]]] = None
+        for rid, eng in v5_engines.items():
+            r5 = eng.predict_pil(img_raw, top_k=top_k, use_ocr=run_ocr, category_filter=category_filter,
+                                 precomputed_ocr_lines=ocr_lines if run_ocr else None)
+            if v5_best is None or _v5_region_p(r5) > _v5_region_p(v5_best[1]):
+                v5_best = (rid, r5)
+        if v5_best is not None:
+            p_best = float(v5_best[1]["confidence"]["p_top1"])
+            p_reg = _v5_region_p(v5_best[1])
+            confident = p_best >= AUTO_V5_ACCEPT_P and _v5_in_region(v5_best[1])
+            if not v3_engines or confident:
+                res = v5_best[1]
+                res["routing"] = {
+                    "requested_region": "auto", "selected_region": v5_best[0],
+                    "routing_reason": "V5_CONFIDENT_MATCH" if confident else "ONLY_V5_REGION_PACKS",
+                    "fallback_national": False,
+                    "region_scores": {v5_best[0]: {"v5_p_top1": round(p_best, 4), "v5_p_region": round(p_reg, 4)}},
+                }
+                return res
+
         pixel_clip = self.service.image_encoder.preprocess_image(img)
         with torch.inference_mode():
             clip_proj = self.service.image_encoder._extract_clip_projected(pixel_clip)
@@ -338,7 +409,7 @@ class MultiRegionRouter:
         # Auto-Routing Stage 2: Score every loaded Region Pack in <20ms
         # ------------------------------------------------------------------
         region_signals: Dict[str, Dict[str, Any]] = {}
-        for rid, eng in self.regions.items():
+        for rid, eng in scoring_engines.items():
             ocr_kw_score = _score_ocr_for_region(rid, ocr_norm_text, self.region_configs.get(rid))
             ocr_poi_strong = False
             if run_ocr and getattr(eng.localizer, "ocr_matcher", None) is not None and ocr_lines:
@@ -443,6 +514,37 @@ class MultiRegionRouter:
         else:
             selected_region = ranked_comp[0][0]
             routing_reason = "COMPOSITE_REGION_SCORE"
+
+        # The region chosen by the V3 scoring is a V5 pack -> answer with the V5 engine
+        if not fallback_national and selected_region in v5_engines and v5_best is not None:
+            res = v5_best[1] if v5_best[0] == selected_region else v5_engines[selected_region].predict_pil(
+                img_raw, top_k=top_k, use_ocr=run_ocr, category_filter=category_filter,
+                precomputed_ocr_lines=ocr_lines if run_ocr else None)
+            res["routing"] = {
+                "requested_region": "auto", "selected_region": selected_region,
+                "routing_reason": f"{routing_reason}+V5_ANSWER", "fallback_national": False,
+                "outside_regions_prior": round(outside_score, 4), "top1_global_catalog": top1_global,
+                "region_scores": region_signals,
+            }
+            return res
+
+        # Without a V3 routing pack, the V5 pack wins over a V3 pack chosen only by the weak composite
+        # score when the photo looks like the V5 province and its POI confidence is at least MEDIUM
+        if (v5_best is not None and v5_best[0] not in scoring_engines and routing_reason not in _V3_STRONG_REASONS
+                and float(v5_best[1]["confidence"]["p_top1"]) >= AUTO_V5_OVER_WEAK_P and _v5_in_region(v5_best[1])):
+            res = v5_best[1]
+            region_signals[v5_best[0]] = {"v5_p_top1": round(float(res["confidence"]["p_top1"]), 4),
+                                          "v5_p_region": round(_v5_region_p(res), 4)}
+            res["routing"] = {
+                "requested_region": "auto", "selected_region": v5_best[0],
+                "routing_reason": "V5_REGION_OVER_WEAK_V3", "fallback_national": False,
+                "outside_regions_prior": round(outside_score, 4), "top1_global_catalog": top1_global,
+                "region_scores": region_signals,
+            }
+            return res
+        if v5_best is not None:
+            region_signals[v5_best[0]] = {"v5_p_top1": round(float(v5_best[1]["confidence"]["p_top1"]), 4),
+                                          "v5_p_region": round(_v5_region_p(v5_best[1]), 4)}
 
         if fallback_national:
             res = self.service.predict_pil(img, top_k=top_k, variant=national_variant, include_diagnostics=False)

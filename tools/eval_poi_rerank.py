@@ -73,6 +73,91 @@ NULL_BY_ABLATION = {"retrieval": (0, 1, 2), "retrieval+poi_z": (0, 1, 2, 5, 6),
                     "all": (0, 1, 2, 3, 4, 5, 6)}
 
 
+PARENT_DIR = os.path.dirname(ROOT_DIR)
+EVAL_DIR = os.path.join(PARENT_DIR, "eval_images")
+OOR_EMB = os.path.join(CACHE_DIR, "emb", f"{BACKBONE}_oor.npz")
+OOR_POI = "__OUT_OF_REGION__"
+
+
+def oor_rows() -> List[Dict[str, Any]]:
+    """Photos that are NOT in Lâm Đồng: training negatives (oor_train) and the routing test set
+    hcmc_hard20 (oor_test, never used for fitting). Photos without a resolved location are skipped
+    (they could be anywhere, including Lâm Đồng)."""
+    with open(os.path.join(ROOT_DIR, "configs", "regions", "lamdong.json"), "r", encoding="utf-8") as f:
+        b = json.load(f)["bounds"]
+
+    def _in_ld(r: Dict[str, str]) -> Optional[bool]:
+        try:
+            la, lo = float(r["gt_lat"]), float(r["gt_lon"])
+        except (KeyError, TypeError, ValueError):
+            return None
+        return b["lat_min"] <= la <= b["lat_max"] and b["lon_min"] <= lo <= b["lon_max"]
+
+    out: List[Dict[str, Any]] = []
+    docs = os.path.join(ROOT_DIR, "docs", "places365")
+    for man, d in (("eval_manifest_dev.csv", "v1_wikimedia"), ("eval_manifest_test.csv", "v1_wikimedia"),
+                   ("eval_manifest_p6_holdout.csv", "p6_holdout_wikimedia")):
+        with open(os.path.join(docs, man), "r", encoding="utf-8-sig", newline="") as f:
+            for r in csv.DictReader(f):
+                inside = _in_ld(r)
+                region = str(r.get("gt_region") or "")
+                keep = inside is False or (inside is None and region in ("FOREIGN", "NON_PLACE"))
+                if keep and region != "Lâm Đồng":
+                    out.append({"cand_id": f"oor:{d}/{r['file_reference']}", "path": os.path.join(EVAL_DIR, d, r["file_reference"]),
+                                "split": "oor_train", "poi_id": OOR_POI, "fame_tier": "", "group": ""})
+    st4 = os.path.join(EVAL_DIR, "hcmc_stage4_holdout", "images")
+    for fn in sorted(os.listdir(st4)) if os.path.isdir(st4) else []:
+        out.append({"cand_id": f"oor:hcmc_stage4_holdout/images/{fn}", "path": os.path.join(st4, fn),
+                    "split": "oor_train", "poi_id": OOR_POI, "fame_tier": "", "group": ""})
+    with open(os.path.join(docs, "eval_manifest_hcmc_hard20.csv"), "r", encoding="utf-8-sig", newline="") as f:
+        for r in csv.DictReader(f):
+            out.append({"cand_id": f"oor:hcmc_hard20_eval/{r['file_reference']}",
+                        "path": os.path.join(EVAL_DIR, "hcmc_hard20_eval", r["file_reference"]),
+                        "split": "oor_test", "poi_id": OOR_POI, "fame_tier": "", "group": ""})
+    seen, uniq = set(), []
+    for r in out:
+        if r["cand_id"] not in seen and os.path.exists(r["path"]):
+            seen.add(r["cand_id"])
+            uniq.append(r)
+    return uniq
+
+
+def prepare_oor() -> Dict[str, Any]:
+    """LoRA embeddings + OCR lines for the out-of-region photos (cached)."""
+    from PIL import Image
+
+    rows = oor_rows()
+    emb = {k: v for k, v in np.load(OOR_EMB).items()} if os.path.exists(OOR_EMB) else {}
+    need = [r for r in rows if r["cand_id"] not in emb]
+    if need:
+        os.environ.setdefault("V5_MEGALOC_LORA", os.path.join(ROOT_DIR, "weights", "lamdong_v5", "megaloc_lora_poi.pt"))
+        from src.core.place_encoder import PlaceEncoder
+        enc = PlaceEncoder(BACKBONE)
+        for i in range(0, len(need), 16):
+            chunk = need[i:i + 16]
+            for r, v in zip(chunk, enc.embed([Image.open(r["path"]).convert("RGB") for r in chunk])):
+                emb[r["cand_id"]] = v.astype(np.float16)
+        np.savez(OOR_EMB, **emb)
+    ocr = {}
+    if os.path.exists(OCR_CACHE):
+        with open(OCR_CACHE, "r", encoding="utf-8") as f:
+            ocr = json.load(f)
+    todo = [r for r in rows if r["cand_id"] not in ocr]
+    if todo:
+        from src.core.ocr_extractor import SignboardOCRExtractor
+        ex = SignboardOCRExtractor(backend="easyocr", lazy_init=True)
+        for r in todo:
+            try:
+                lines = ex.extract_lines_detailed(Image.open(r["path"]).convert("RGB"))
+            except Exception:
+                lines = []
+            ocr[r["cand_id"]] = [{k: l.get(k) for k in ("text", "confidence", "bbox_area_ratio")} for l in lines]
+        with open(OCR_CACHE, "w", encoding="utf-8") as f:
+            json.dump(ocr, f, ensure_ascii=False)
+    return {"oor_rows": len(rows), "oor_train": sum(r["split"] == "oor_train" for r in rows),
+            "oor_test": sum(r["split"] == "oor_test" for r in rows), "embedded_new": len(need), "ocr_new": len(todo)}
+
+
 def _in_cal_half(poi_id: str) -> bool:
     return int(hashlib.sha1(poi_id.encode("utf-8")).hexdigest(), 16) % 2 == 0
 
@@ -89,9 +174,15 @@ def build_features() -> Dict[str, Any]:
     g = sets["gallery"]
     index = PoiGalleryIndex(np.stack([emb[r["cand_id"]] for r in g]), [r["poi_id"] for r in g],
                             [r["cand_id"] for r in g], backbone=BACKBONE)
-    file_of = {r["cand_id"]: r["file"] for s in ("gallery", "val", "t1", "t4") for r in sets[s]}
+    file_of = {r["cand_id"]: os.path.join(CACHE_DIR, "images", r["file"]) for s in ("gallery", "val", "t1", "t4") for r in sets[s]}
     poi_stats = poi_similarity_stats(index)
-    verifier = SiftVerifier(lambda cid: Image.open(os.path.join(CACHE_DIR, "images", file_of[cid])))
+    oor = oor_rows()
+    if os.path.exists(OOR_EMB):
+        emb.update({k: v.astype(np.float32) for k, v in np.load(OOR_EMB).items()})
+        file_of.update({r["cand_id"]: r["path"] for r in oor})
+        sets = dict(sets, oor_train=[r for r in oor if r["split"] == "oor_train" and r["cand_id"] in emb],
+                    oor_test=[r for r in oor if r["split"] == "oor_test" and r["cand_id"] in emb])
+    verifier = SiftVerifier(lambda cid: Image.open(file_of[cid]))
 
     with open(MASTER_CSV, "r", encoding="utf-8-sig", newline="") as f:
         supported = set(sets["supported_pois"])
@@ -109,8 +200,8 @@ def build_features() -> Dict[str, Any]:
             cache = json.load(f)
     t0 = time.time()
     n_new = 0
-    for split in ("val", "t1", "t4"):
-        for r in sets[split]:
+    for split in ("val", "t1", "t4", "oor_train", "oor_test"):
+        for r in sets.get(split, []):
             key = f"{split}|{r['cand_id']}"
             have = cache.get(key)
             if have and have.get("feat_version") == FEAT_VERSION and (have.get("ocr_available") or r["cand_id"] not in ocr_lines):
@@ -148,8 +239,11 @@ def _save(cache: Dict[str, Any]) -> None:
 # ------------------------------------------------------------------------------
 # Fit / evaluate
 # ------------------------------------------------------------------------------
+OOD_SPLITS = ("t4", "oor_train", "oor_test")
+
+
 def _label(q: Dict[str, Any]) -> int:
-    if q["split"] == "t4":
+    if q["split"] in OOD_SPLITS:
         return len(q["cands"])
     ids = [c["poi_id"] for c in q["cands"]]
     return ids.index(q["poi_id"]) if q["poi_id"] in ids else len(ids)
@@ -172,8 +266,8 @@ def _predict(model: NullSoftmaxScorer, qs, feats, null_idx):
 
 
 def _metrics(preds: Sequence[Dict[str, Any]], theta: Optional[float]) -> Dict[str, Any]:
-    inl = [p for p in preds if p["q"]["split"] != "t4"]
-    ood = [p for p in preds if p["q"]["split"] == "t4"]
+    inl = [p for p in preds if p["q"]["split"] not in OOD_SPLITS]
+    ood = [p for p in preds if p["q"]["split"] in OOD_SPLITS]
 
     def _rec(ps, k):
         return round(100.0 * float(np.mean([p["q"]["poi_id"] in p["ranked"][:k] for p in ps])), 2) if ps else None
@@ -223,11 +317,14 @@ def fit_all() -> Dict[str, Any]:
     with open(FEAT_CACHE, "r", encoding="utf-8") as f:
         cache = json.load(f)
     qs = list(cache.values())
-    train = [q for q in qs if q["split"] == "val" or (q["split"] == "t4" and _in_cal_half(q["poi_id"]))]
+    train = [q for q in qs if q["split"] in ("val", "oor_train") or (q["split"] == "t4" and _in_cal_half(q["poi_id"]))]
     test = [q for q in qs if q["split"] == "t1" or (q["split"] == "t4" and not _in_cal_half(q["poi_id"]))]
+    test_oor = [q for q in qs if q["split"] == "oor_test"]
     report: Dict[str, Any] = {
         "backbone": BACKBONE, "top_k": TOP_K,
-        "train": {"val": sum(q["split"] == "val" for q in train), "t4_cal": sum(q["split"] == "t4" for q in train)},
+        "train": {"val": sum(q["split"] == "val" for q in train), "t4_cal": sum(q["split"] == "t4" for q in train),
+                  "out_of_region": sum(q["split"] == "oor_train" for q in train)},
+        "test_out_of_region_hcmc_hard20": len(test_oor),
         "test": {"t1": sum(q["split"] == "t1" for q in test), "t4_test": sum(q["split"] == "t4" for q in test)},
         "ocr_available_pct": round(100.0 * float(np.mean([q.get("ocr_available", False) for q in qs])), 1),
         "rule": f"threshold on p_top1 chosen on out-of-fold training predictions so that <= {int(MAX_FALSE_REJECT * 100)} % "
@@ -239,7 +336,7 @@ def fit_all() -> Dict[str, Any]:
     def _ref(sel):
         return [{"q": q, "ranked": [c["poi_id"] for c in q["cands"]], "p_top1": q["cands"][0]["vote_share"]} for q in sel]
     tr_ref = _ref([q for q in train])
-    theta_ref = float(np.quantile([p["p_top1"] for p in tr_ref if p["q"]["split"] != "t4"], MAX_FALSE_REJECT))
+    theta_ref = float(np.quantile([p["p_top1"] for p in tr_ref if p["q"]["split"] not in OOD_SPLITS], MAX_FALSE_REJECT))
     report["ablations"]["no_learning_vote_share"] = {"test": _metrics(_ref(test), theta_ref)}
 
     best_name, best_key = None, None
@@ -264,8 +361,13 @@ def fit_all() -> Dict[str, Any]:
         oof_preds = []
         for q, m in oof:
             oof_preds.extend(_predict(m, [q], feats, null_idx))
-        theta = float(np.quantile([p["p_top1"] for p in oof_preds if p["q"]["split"] != "t4"], MAX_FALSE_REJECT))
+        theta = float(np.quantile([p["p_top1"] for p in oof_preds if p["q"]["split"] not in OOD_SPLITS], MAX_FALSE_REJECT))
         test_m = _metrics(_predict(model, test, feats, null_idx), theta)
+        if test_oor:
+            po = [p["p_top1"] for p in _predict(model, test_oor, feats, null_idx)]
+            test_m["hcmc_hard20_p_top1_median"] = round(float(np.median(po)), 4)
+            test_m["hcmc_hard20_ge_0.2_pct"] = round(100.0 * float(np.mean([x >= 0.2 for x in po])), 2)
+            test_m["hcmc_hard20_ge_0.6_pct"] = round(100.0 * float(np.mean([x >= 0.6 for x in po])), 2)
         report["ablations"][name] = {"features": list(feats), "temperature": round(model.temperature, 3),
                                      "train_oof": _metrics(oof_preds, theta), "test": test_m}
         models[name] = (model, feats, null_idx, theta)
@@ -278,25 +380,90 @@ def fit_all() -> Dict[str, Any]:
               f"rej T4 {test_m.get('out_of_list_rejected_pct')} false-rej {test_m.get('in_list_false_reject_pct')}", flush=True)
 
     report["chosen_by_train_oof"] = best_name
-    model, feats, null_idx, theta = models[best_name]
+    # Runtime keeps no gallery photos, so geometry features cannot be computed in production:
+    # ship the best model (by training OOF) among the ablations that do not use them.
+    runtime = [n for n, f in ABLATIONS.items() if "log_inliers" not in f and "inliers_ge15" not in f]
+    runtime_name = max(runtime, key=lambda n: (report["ablations"][n]["train_oof"]["recall@5"],
+                                               report["ablations"][n]["train_oof"]["recall@1"],
+                                               report["ablations"][n]["train_oof"].get("out_of_list_rejected_pct") or 0))
+    report["runtime_model"] = runtime_name
+    model, feats, null_idx, theta = models[runtime_name]
+    region = fit_region_model(train, test + test_oor)
+    report["region_model"] = region["report"]
     os.makedirs(os.path.dirname(MODEL_JSON), exist_ok=True)
     with open(MODEL_JSON, "w", encoding="utf-8") as f:
-        json.dump(dict(model.to_dict(), cand_features=list(feats), null_feature_idx=list(null_idx),
-                       threshold_p_top1=theta, backbone=BACKBONE, top_k=TOP_K, ablation=best_name), f, indent=2)
+        json.dump(dict(model.to_dict(), cand_features=list(feats), null_feature_idx=list(null_idx), region_model=region["model"],
+                       threshold_p_top1=theta, backbone=BACKBONE, top_k=TOP_K, ablation=runtime_name,
+                       confidence_tiers={"high": 0.6, "medium": 0.2}), f, indent=2)
     with open(REPORT_JSON, "w", encoding="utf-8") as f:
         json.dump(report, f, ensure_ascii=False, indent=2)
     return report
 
 
+def _logistic_fit(X: np.ndarray, y: np.ndarray, l2: float = 1.0) -> Dict[str, Any]:
+    from scipy.optimize import minimize
+    mu, sd = X.mean(axis=0), X.std(axis=0) + 1e-6
+    Z = (X - mu) / sd
+
+    def f(th):
+        w, b = th[:-1], th[-1]
+        p = 1.0 / (1.0 + np.exp(-(Z @ w + b)))
+        eps = 1e-12
+        loss = -np.mean(y * np.log(p + eps) + (1 - y) * np.log(1 - p + eps)) + 0.5 * l2 * (w @ w) / len(y)
+        g = Z.T @ (p - y) / len(y) + l2 * w / len(y)
+        return loss, np.append(g, np.mean(p - y))
+
+    th = minimize(f, np.zeros(Z.shape[1] + 1), jac=True, method="L-BFGS-B").x
+    return {"w": th[:-1].tolist(), "b": float(th[-1]), "mu": mu.tolist(), "sd": sd.tolist()}
+
+
+def region_probability(model: Dict[str, Any], qf: np.ndarray) -> float:
+    z = ((np.asarray(qf, float) - np.asarray(model["mu"])) / np.asarray(model["sd"])) @ np.asarray(model["w"]) + model["b"]
+    return float(1.0 / (1.0 + np.exp(-z)))
+
+
+def fit_region_model(train: Sequence[Dict[str, Any]], test: Sequence[Dict[str, Any]]) -> Dict[str, Any]:
+    """P(photo is in Lâm Đồng) from the V5 query features: Lâm Đồng photos (VAL + T4-cal, in or not in
+    the POI list) vs out-of-region photos. Used by the auto router instead of the POI confidence."""
+    def _xy(qs):
+        X = np.stack([query_features(q["cands"]) for q in qs])
+        y = np.array([0.0 if q["split"] in ("oor_train", "oor_test") else 1.0 for q in qs])
+        return X, y
+    if not any(q["split"] == "oor_train" for q in train):
+        return {"model": None, "report": {"skipped": "no out-of-region training photos"}}
+    Xtr, ytr = _xy(train)
+    m = _logistic_fit(Xtr, ytr)
+    # threshold chosen on the TRAINING side: only 10 % of out-of-region training photos pass it
+    p_tr = np.array([region_probability(m, x) for x in Xtr])
+    m["threshold"] = float(np.quantile(p_tr[ytr == 0], 0.90))
+    Xte, yte = _xy(test)
+    p = np.array([region_probability(m, x) for x in Xte])
+    pos, neg = p[yte == 1], p[yte == 0]
+    thr = m["threshold"]
+    auroc = float((pos[:, None] > neg[None, :]).mean() + 0.5 * (pos[:, None] == neg[None, :]).mean()) if len(neg) else None
+    rep = {"features": "query_features() (7)", "train_lamdong": int(ytr.sum()), "train_out_of_region": int((1 - ytr).sum()),
+           "test_lamdong": int(yte.sum()), "test_hcmc_hard20": int((1 - yte).sum()),
+           "auroc": round(auroc, 4) if auroc is not None else None,
+           "lamdong_ge_0.5_pct": round(100.0 * float(np.mean(pos >= 0.5)), 2),
+           "hcmc_hard20_ge_0.5_pct": round(100.0 * float(np.mean(neg >= 0.5)), 2) if len(neg) else None,
+           "threshold_from_train": round(thr, 4),
+           "lamdong_ge_threshold_pct": round(100.0 * float(np.mean(pos >= thr)), 2),
+           "hcmc_hard20_ge_threshold_pct": round(100.0 * float(np.mean(neg >= thr)), 2) if len(neg) else None}
+    return {"model": m, "report": rep}
+
+
 def main(argv: Optional[Sequence[str]] = None) -> int:
     ap = argparse.ArgumentParser(description="V5-4 re-ranking / calibration / open-set experiment")
-    ap.add_argument("cmd", choices=["features", "fit"])
+    ap.add_argument("cmd", choices=["oor", "features", "fit"])
     args = ap.parse_args(argv)
-    if args.cmd == "features":
+    if args.cmd == "oor":
+        print(json.dumps(prepare_oor(), ensure_ascii=False, indent=2))
+    elif args.cmd == "features":
         print(json.dumps(build_features(), ensure_ascii=False, indent=2))
     else:
         rep = fit_all()
-        print(json.dumps({"chosen": rep["chosen_by_train_oof"], "test": rep["ablations"][rep["chosen_by_train_oof"]]["test"],
+        print(json.dumps({"chosen": rep["chosen_by_train_oof"], "runtime_model": rep["runtime_model"],
+                          "test_runtime": rep["ablations"][rep["runtime_model"]]["test"],
                           "no_learning": rep["ablations"]["no_learning_vote_share"]["test"]}, ensure_ascii=False, indent=2))
     return 0
 

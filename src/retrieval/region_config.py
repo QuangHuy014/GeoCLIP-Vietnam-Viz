@@ -59,6 +59,19 @@ def resolve_region_paths(root_dir: str, region_cfg: Dict[str, Any]) -> Dict[str,
     return out
 
 
+V5_ENGINE = "poi_retrieval_v5"
+
+
+def region_engine_kind(cfg: Dict[str, Any]) -> str:
+    """'poi_retrieval_v5' (Lâm Đồng V5 POI retrieval) or 'v3' (RegionalV3Engine, default)."""
+    return str((cfg or {}).get("engine") or "v3")
+
+
+def v5_weights_dir(root_dir: str, cfg: Dict[str, Any]) -> str:
+    rel = (cfg or {}).get("v5_weights_dir") or os.path.join("weights", f"{cfg.get('region_id', 'region')}_v5")
+    return rel if os.path.isabs(rel) else os.path.join(root_dir, rel)
+
+
 def list_configured_regions(root_dir: str) -> List[Dict[str, Any]]:
     """Return metadata & readiness status for every region pack in configs/regions/."""
     reg_dir = os.path.join(root_dir, "configs", "regions")
@@ -75,12 +88,17 @@ def list_configured_regions(root_dir: str) -> List[Dict[str, Any]]:
         v3_dir = paths.get("v3_weights_dir") or ""
         geoclip_ready = bool(gc_dir and os.path.exists(os.path.join(gc_dir, af.get("geoclip_manifest", "model_manifest.json"))))
         v3_ready = bool(v3_dir and os.path.exists(os.path.join(v3_dir, af.get("v3_manifest", "megaloc_v3_manifest.json"))))
+        engine = region_engine_kind(cfg)
+        v5_ready = bool(engine == V5_ENGINE and os.path.exists(os.path.join(v5_weights_dir(root_dir, cfg), "v5_runtime_manifest.json")))
         out.append({
             "region_id": cfg["region_id"],
             "region_name": cfg.get("region_name") or cfg["region_id"],
             "province_name": cfg.get("province_name") or "",
+            "engine": engine,
             "geoclip_ready": geoclip_ready,
             "v3_ready": v3_ready,
+            "v5_ready": v5_ready,
+            "ready": v5_ready if engine == V5_ENGINE else bool(geoclip_ready and v3_ready),
             "config": cfg,
             "paths": paths,
         })

@@ -1,0 +1,82 @@
+{
+  "available_regions": [
+    "hcmc",
+    "lamdong"
+  ],
+  "cross_region_auto_routing": {
+    "lamdong_total": 39,
+    "lamdong_correct": 37,
+    "lamdong_acc_pct": 94.87,
+    "hcmc_total": 40,
+    "hcmc_correct": 36,
+    "hcmc_acc_pct": 90.0,
+    "overall_acc_pct": 92.41,
+    "median_auto_latency_ms": 3931.2,
+    "hcmc_auto_median_error_km": 1.316,
+    "misrouted_cases": [
+      {
+        "eval_id": "LD20_027",
+        "gt_region": "lamdong",
+        "routed": "hcmc",
+        "reason": "COMPOSITE_REGION_SCORE"
+      },
+      {
+        "eval_id": "LD20_037",
+        "gt_region": "lamdong",
+        "routed": "hcmc",
+        "reason": "COMPOSITE_REGION_SCORE"
+      },
+      {
+        "eval_id": "H20_001",
+        "gt_region": "hcmc",
+        "routed": "lamdong",
+        "reason": "COMPOSITE_REGION_SCORE+V5_ANSWER"
+      },
+      {
+        "eval_id": "H20_016",
+        "gt_region": "hcmc",
+        "routed": "lamdong",
+        "reason": "COMPOSITE_REGION_SCORE+V5_ANSWER"
+      },
+      {
+        "eval_id": "H20_022",
+        "gt_region": "hcmc",
+        "routed": "lamdong",
+        "reason": "COMPOSITE_REGION_SCORE+V5_ANSWER"
+      },
+      {
+        "eval_id": "H20_030",
+        "gt_region": "hcmc",
+        "routed": "lamdong",
+        "reason": "COMPOSITE_REGION_SCORE+V5_ANSWER"
+      }
+    ]
+  },
+  "memory_mb": {
+    "rss_mb": 4851.0,
+    "peak_rss_mb": 5213.4
+  },
+  "comparison": {
+    "before_source": "lamdong_v3_eval_results_before_v4_4.json",
+    "set_c": {
+      "lamdong_acc_pct": {
+        "before": 94.87,
+        "after": 94.87
+      },
+      "hcmc_acc_pct": {
+        "before": 90.0,
+        "after": 90.0
+      },
+      "overall_acc_pct": {
+        "before": 92.41,
+        "after": 92.41
+      },
+      "hcmc_new_regressions": [],
+      "hcmc_fixed": []
+    }
+  },
+  "gates": {
+    "C_overall_ge_92": true,
+    "C_hcmc_zero_regression": true
+  }
+}

@@ -140,6 +140,8 @@ def create_app(settings: Optional[ApiSettings] = None, manager: Optional[RegionP
     @app.post(
         f"{API_PREFIX}/places/recognize",
         response_model=RecognizeResponse,
+        # V5 confidence fields are additive: absent (not null) when the V3 path answered
+        response_model_exclude_unset=True,
         responses=_ERROR_RESPONSES,
         tags=["places"],
     )

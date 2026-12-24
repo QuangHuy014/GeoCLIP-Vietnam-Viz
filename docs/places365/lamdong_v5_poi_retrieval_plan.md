@@ -1,7 +1,7 @@
 # Kế hoạch V5 — Nhận diện Địa điểm Lâm Đồng bằng Kho ảnh POI & Model Nhóm Tự Train
 
 - **Ngày lập:** 24/12/2026
-- **Trạng thái:** `GĐ 0–4 XONG phần đo — chờ anh chọn cách xử lý ảnh độ tin cậy thấp trước GĐ 5`
+- **Trạng thái:** `GĐ 0–5 XONG — Lâm Đồng chạy engine V5 trong API/UI; còn GĐ 6 (so sánh ChatGPT, báo cáo)`
 - **Phạm vi:** Chỉ Lâm Đồng. TP.HCM giữ nguyên `HCMCV3Engine` (0 hồi quy) cho tới Giai đoạn 6.
 - **Bỏ:** toàn bộ hướng FB-Real (ảnh chụp màn hình Facebook / check-in).
 - **Kế thừa từ:** [`lamdong_v4_report.md`](./lamdong_v4_report.md) (số liệu sạch V4-4 là baseline).
@@ -281,6 +281,21 @@ Ai: Claude viết script/notebook; **nhóm chạy trên Colab GPU** và tải ar
 | 5.5 | Test mới: kho tra cứu, fusion, contract engine, anti-leak keys; gỡ test V3/V4 Lâm Đồng lỗi thời; toàn bộ suite PASS | `tests/test_ld_v5_*.py` |
 
 **Gate 5:** toàn bộ test PASS; test API contract & anti-leak PASS; HCMC 0 hồi quy; độ trễ đạt mục 5; RAM không vượt mức hiện tại.
+
+**Kết quả GĐ 5 (24/12/2026)** — anh chọn **gắn nhãn 3 mức** (không chặn cứng).
+
+| Hạng mục | Kết quả |
+|---|---|
+| Engine | `src/retrieval/poi_v5_engine.py` `LamDongPOIV5Engine`: MegaLoc + LoRA → Top-10 POI → OCR (tùy chọn) → bộ chấm điểm runtime `retrieval+poi_z+ocr` (không cần ảnh kho) → Top-5 + `confidence_pct` + nhãn `HIGH ≥ 0,6 / MEDIUM ≥ 0,2 / LOW` (LOW vẫn trả 5 gợi ý). Kiểm tra SHA-256 mọi artifact khi nạp |
+| Artifact | `tools/build_poi_v5_runtime.py` → `weights/lamdong_v5/` (kho 3.552 vector × 8448-D fp16 = 60 MB — PCA làm mất ~1 điểm Top-5 nên giữ bản đầy đủ; `poi_meta.json` 131 POI + nhãn loại hình tiếng Việt + địa chỉ; `v5_runtime_manifest.json`) |
+| Cấu hình | `configs/regions/lamdong.json`: `"engine": "poi_retrieval_v5"`, `"v5_auto_routing_pack": "v3"`; `region_config.list_configured_regions()` có `engine` / `v5_ready` / `ready` |
+| API | `region_manager` dựng engine theo cấu hình; contract **chỉ thêm** `confidence_level`, `confidence_label`, `candidates[].confidence_pct` (tùy chọn); `status_code` giữ nguyên tập giá trị; response TP.HCM giữ y hệt (`response_model_exclude_unset`); trường nội bộ `v5_evidence`, `p_not_in_list`, `p_region`, `region_threshold` bị lọc. Tài liệu BE: mục 5.2b `production_api_and_be_integration_guide.md` |
+| Router `auto` | Lần đầu nối V5 làm định tuyến tụt (TP.HCM 90 → 65%) vì % tin cậy V5 chưa từng thấy ảnh ngoài Lâm Đồng → train thêm 141 ảnh ngoài vùng vào lựa chọn "không có trong danh sách" + bộ phân loại vùng (ngưỡng chọn trên train) → còn thiếu tín hiệu vùng Lâm Đồng (LĐ 74%) → **giải pháp cuối: gói V3 Lâm Đồng cũ chỉ dùng để chấm vùng, câu trả lời Lâm Đồng luôn do V5; V5 tự tin (≥ 0,6 + đúng vùng) trả ngay**. Set C: **92,41% (LĐ 94,87%, TP.HCM 90%), 0 hồi quy TP.HCM** — bằng baseline (`docs/places365/lamdong_v5_auto_routing_setc.json`) |
+| Bộ chấm điểm sau khi thêm ảnh ngoài vùng | T1 Top-1 71,05 · Top-5 89,91 · ECE 0,067; ảnh hcmc_hard20: trung vị % tin cậy 0,11, không ảnh nào ≥ 0,6 |
+| UI | `app_v2_test.py`: Lâm Đồng dùng V5 (cả chế độ 1 vùng và auto), nhãn 🟢/🟡/🟠, `% tin cậy` trên thẻ, debug hiển thị P(Top-1), P(không có trong danh sách) |
+| Độ trễ / RAM (CPU laptop) | V5 riêng: 0,48 s (tắt OCR), 1–1,8 s (bật OCR), nạp 11 s, RAM ~1,9 GB; auto (V5 + TP.HCM V3 + gói định tuyến LĐ) median ~3,9 s, RSS ~4,9 GB (đỉnh 5,2 GB); API thật: `/recognize` lamdong & auto trả `MATCHED / HIGH`, `/health` 3 vùng `VERIFIED` |
+| Test | `tests/test_ld_v5_5_engine.py` (7) + cập nhật contract test; **247 test PASS** |
+| Chưa làm / khác plan | Không gỡ gói V3 Lâm Đồng khỏi runtime (giữ để định tuyến); chưa đo Streamlit bằng trình duyệt; T2 chưa dựng; luật "4 gợi ý sau cùng khu vực" chưa làm |
 
 ### GĐ 6 — So sánh ChatGPT, Báo cáo & Nhân rộng TP.HCM (2–3 ngày + tùy chọn)
 

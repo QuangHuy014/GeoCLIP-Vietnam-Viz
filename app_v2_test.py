@@ -129,8 +129,37 @@ def get_megaloc_encoder() -> MegaLocEncoder:
     return MegaLocEncoder(root_dir=str(ROOT_DIR), offline=True)
 
 
+@st.cache_resource(show_spinner="Đang nạp Lâm Đồng V5 (MegaLoc + LoRA nhóm train + kho ảnh POI)...")
+def get_lamdong_v5_engine(enable_ocr: bool) -> Any:
+    from src.retrieval.poi_v5_engine import LamDongPOIV5Engine
+    from src.retrieval.region_config import load_region_config
+
+    return LamDongPOIV5Engine(
+        root_dir=str(ROOT_DIR), region_config=load_region_config("lamdong", root_dir=str(ROOT_DIR)), verify_checksums=True,
+        enable_ocr=enable_ocr, ocr_extractor=get_ocr_extractor() if enable_ocr else None,
+    )
+
+
+def _region_uses_v5(region_id: str) -> bool:
+    from src.retrieval.region_config import V5_ENGINE, load_region_config, region_engine_kind, v5_weights_dir
+
+    try:
+        cfg = load_region_config(region_id, root_dir=str(ROOT_DIR))
+    except FileNotFoundError:
+        return False
+    return region_engine_kind(cfg) == V5_ENGINE and os.path.exists(
+        os.path.join(v5_weights_dir(str(ROOT_DIR), cfg), "v5_runtime_manifest.json"))
+
+
 @st.cache_resource(show_spinner="Đang nạp Region Pack V3...")
 def get_region_engine(region_id: str, enable_ood_guard_2a: bool, enable_ocr: bool) -> RegionalV3Engine:
+    if _region_uses_v5(region_id):  # Lâm Đồng runs the V5 POI-retrieval engine
+        return get_lamdong_v5_engine(enable_ocr)
+    return get_v3_region_engine(region_id, enable_ood_guard_2a, enable_ocr)
+
+
+@st.cache_resource(show_spinner="Đang nạp Region Pack V3...")
+def get_v3_region_engine(region_id: str, enable_ood_guard_2a: bool, enable_ocr: bool) -> RegionalV3Engine:
     svc = get_base_service(enable_ood_guard_2a)
     ocr_ext = get_ocr_extractor() if enable_ocr else None
     megaloc_enc = get_megaloc_encoder()
@@ -162,6 +191,9 @@ def get_multi_region_router(enable_ood_guard_2a: bool, enable_ocr: bool) -> Mult
         engines["hcmc"] = get_region_engine("hcmc", enable_ood_guard_2a, enable_ocr)
     if has_lamdong_weights():
         engines["lamdong"] = get_region_engine("lamdong", enable_ood_guard_2a, enable_ocr)
+        if getattr(engines["lamdong"], "engine_kind", "") == "poi_retrieval_v5":
+            # the old V3 pack only scores the region in auto mode; the V5 engine answers
+            engines["lamdong"].routing_engine = get_v3_region_engine("lamdong", enable_ood_guard_2a, enable_ocr)
     return MultiRegionRouter(
         shared_service=svc,
         region_engines=engines,
@@ -590,8 +622,15 @@ def main() -> None:
         # ==================================================================
         if not debug_mode:
             pub_status = public_result["status_code"]
+            tier = public_result.get("confidence_level")
             if pub_status == "NOT_FOUND":
                 st.error(public_result["status_message"])
+            elif tier == "HIGH":
+                st.success(f"🟢 **{public_result.get('confidence_label', 'Khớp cao')}** — {public_result['status_message']}")
+            elif tier == "MEDIUM":
+                st.info(f"🟡 **{public_result.get('confidence_label', 'Gợi ý')}** — {public_result['status_message']}")
+            elif tier == "LOW":
+                st.warning(f"🟠 **{public_result.get('confidence_label', 'Không chắc chắn')}** — {public_result['status_message']}")
             elif pub_status == "MATCHED":
                 st.success(public_result["status_message"])
             else:
@@ -644,7 +683,8 @@ def main() -> None:
                             if gt_coords is not None:
                                 d_gt = haversine_distance(gt_coords, (float(c["lat"]), float(c["lon"])))
                                 dist_gt_txt = f" · 📏 Cách vị trí thực tế: **`{format_err_dist(d_gt)}`**"
-                            st.caption(f"Loại hình: **{c['category_label']}**{dist_gt_txt}")
+                            conf_txt = f" · 🎯 Độ tin cậy: **{c['confidence_pct']}%**" if c.get("confidence_pct") is not None else ""
+                            st.caption(f"Loại hình: **{c['category_label']}**{conf_txt}{dist_gt_txt}")
                             st.write(f"📍 **Địa chỉ:** {c['address']}")
                         with lcol:
                             _render_select_buttons(c, is_sel, img_hash, public_result["request_id"])
@@ -741,7 +781,12 @@ def main() -> None:
                 f"(`{routing_info.get('routing_reason')}`)"
             )
 
-        if str(result.get("scope") or "").endswith("_v3"):
+        if result.get("engine") == "poi_retrieval_v5":
+            conf = result.get("confidence") or {}
+            st.info(f"🌲 **Lâm Đồng V5** — mức `{conf.get('level')}` · P(Top-1) = `{conf.get('p_top1')}` · "
+                    f"P(không có trong danh sách) = `{conf.get('p_not_in_list')}`")
+            st.json(result.get("v5_evidence") or {})
+        elif str(result.get("scope") or "").endswith("_v3"):
             _render_v3_evidence_inspector(result)
         else:
             hcmc_pred = result.get("hcmc_prediction")

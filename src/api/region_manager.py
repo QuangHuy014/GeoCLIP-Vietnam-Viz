@@ -101,6 +101,15 @@ def _default_engine_factory(region_id: str, settings: ApiSettings, service: Any,
     from src.retrieval.region_config import load_region_config
 
     cfg = load_region_config(region_id, root_dir=settings.root_dir)
+    from src.retrieval.region_config import V5_ENGINE, region_engine_kind
+    v5_eng = None
+    if region_engine_kind(cfg) == V5_ENGINE:  # Lâm Đồng V5 POI retrieval (own LoRA encoder, shared OCR)
+        from src.retrieval.poi_v5_engine import LamDongPOIV5Engine
+        v5_eng = LamDongPOIV5Engine(root_dir=settings.root_dir, region_config=cfg,
+                                    verify_checksums=settings.verify_checksums,
+                                    enable_ocr=settings.enable_ocr, ocr_extractor=ocr)
+        if cfg.get("v5_auto_routing_pack") != "v3":
+            return v5_eng
     loc = RegionalLocalizer(
         shared_service=service,
         region_config=cfg,
@@ -109,7 +118,7 @@ def _default_engine_factory(region_id: str, settings: ApiSettings, service: Any,
         enable_ocr=settings.enable_ocr,
         ocr_extractor=ocr,
     )
-    return RegionalV3Engine(
+    v3 = RegionalV3Engine(
         localizer=loc,
         region_config=cfg,
         megaloc_encoder=megaloc,
@@ -117,6 +126,10 @@ def _default_engine_factory(region_id: str, settings: ApiSettings, service: Any,
         enable_ocr=settings.enable_ocr,
         ocr_extractor=ocr,
     )
+    if v5_eng is not None:  # old V3 pack only scores the region in auto mode; V5 answers
+        v5_eng.routing_engine = v3
+        return v5_eng
+    return v3
 
 
 def _default_router_factory(service: Any, engines: Dict[str, Any], ocr: Any, megaloc: Any, enable_ocr: bool) -> Any:
@@ -135,7 +148,7 @@ def _default_region_catalog(settings: ApiSettings) -> List[Dict[str, Any]]:
     from src.retrieval.region_config import list_configured_regions
 
     return [
-        {"region_id": r["region_id"], "ready": bool(r["geoclip_ready"] and r["v3_ready"])}
+        {"region_id": r["region_id"], "ready": bool(r.get("ready", r["geoclip_ready"] and r["v3_ready"]))}
         for r in list_configured_regions(settings.root_dir)
     ]
 

@@ -261,6 +261,14 @@ class NullSoftmaxScorer:
         return m
 
 
+def region_probability(model: Optional[Dict[str, Any]], qf: np.ndarray) -> Optional[float]:
+    """P(photo is in the region pack's province) from query_features() (logistic, GĐ 5)."""
+    if not model:
+        return None
+    z = ((np.asarray(qf, float) - np.asarray(model["mu"])) / np.asarray(model["sd"])) @ np.asarray(model["w"]) + model["b"]
+    return float(1.0 / (1.0 + np.exp(-z)))
+
+
 # ------------------------------------------------------------------------------
 # 4) Calibration metric
 # ------------------------------------------------------------------------------

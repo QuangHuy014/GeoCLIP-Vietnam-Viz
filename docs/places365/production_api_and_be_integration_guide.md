@@ -154,6 +154,20 @@ Response `200`:
 
 `status_code`: `MATCHED` (khớp chắc chắn bằng OCR/VPR/khu vực) | `SUGGESTIONS` (gợi ý Top-K) | `NOT_FOUND` (OOD Guard chặn hoặc không có ứng viên, `candidates = []`).
 
+### 5.2b. Trường mới của Lâm Đồng V5 (bổ sung 24/12/2026 — tùy chọn, không đổi trường cũ)
+
+Khi vùng được trả lời là **Lâm Đồng** (engine `poi_retrieval_v5`), response có thêm:
+
+| Trường | Kiểu | Ý nghĩa |
+|---|---|---|
+| `confidence_level` | `HIGH` \| `MEDIUM` \| `LOW` | `HIGH` ≥ 60% → *Khớp cao*; `MEDIUM` ≥ 20% → *Gợi ý*; `LOW` → *Không chắc chắn — có thể địa điểm chưa có trong hệ thống* (**vẫn trả 5 gợi ý**) |
+| `confidence_label` | string | Nhãn tiếng Việt để hiển thị (`Khớp cao` / `Gợi ý` / `Không chắc chắn`) |
+| `candidates[].confidence_pct` | int 0–100 | % tin cậy đã hiệu chỉnh (ECE ≈ 0,06 trên tập test T1) |
+
+- `status_code` **giữ nguyên tập giá trị**: `HIGH` → `MATCHED`, `MEDIUM`/`LOW` → `SUGGESTIONS`.
+- Với TP.HCM (engine V3) ba trường này **không xuất hiện** (không phải `null`) — response giữ y hệt contract cũ (`response_model_exclude_unset`).
+- `region_id=auto`: V5 tự tin (≥ 60% và đúng vùng) trả ngay; nếu không, router V3 cũ chọn vùng (gói V3 Lâm Đồng chỉ dùng để chấm vùng), câu trả lời Lâm Đồng luôn do V5. Định tuyến đo lại trên Set C: 92,41%, 0 hồi quy TP.HCM.
+
 ### 5.3. `POST /api/v1/places/select` — `application/json`
 
 ```json

@@ -412,8 +412,12 @@ class TestApiKeyAndOpenApi(unittest.TestCase):
         self.assertIn(f"{PREFIX}/places/select", spec["paths"])
         self.assertIn(f"{PREFIX}/health", spec["paths"])
         props = spec["components"]["schemas"]["PublicCandidate"]["properties"]
+        # confidence_pct: optional V5 (Lâm Đồng) field, additive to the V3 contract
         self.assertEqual(set(props), {"rank", "poi_id", "name", "category_label", "address", "district",
-                                      "province", "lat", "lon", "map_url"})
+                                      "province", "lat", "lon", "map_url", "confidence_pct"})
+        root = spec["components"]["schemas"]["RecognizeResponse"]["properties"]
+        self.assertEqual(set(root), {"request_id", "status_code", "status_message", "estimated_radius_text",
+                                     "confidence_level", "confidence_label", "candidates"})
         self.assertEqual(find_forbidden_keys(spec["components"]["schemas"]), [])
 
 

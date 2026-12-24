@@ -17,6 +17,8 @@ PUBLIC_ROOT_KEYS = (
     "estimated_radius_text",
     "candidates",
 )
+# Present only when the V5 engine (Lâm Đồng) answered: additive, nullable for BE/FE
+OPTIONAL_PUBLIC_ROOT_KEYS = ("confidence_level", "confidence_label")
 
 PUBLIC_CANDIDATE_KEYS = (
     "rank",
@@ -30,6 +32,7 @@ PUBLIC_CANDIDATE_KEYS = (
     "lon",
     "map_url",
 )
+OPTIONAL_PUBLIC_CANDIDATE_KEYS = ("confidence_pct",)
 
 # Exhaustive blacklist checked recursively in security tests
 FORBIDDEN_INTERNAL_KEYS = frozenset({
@@ -62,7 +65,14 @@ FORBIDDEN_INTERNAL_KEYS = frozenset({
     "spatial_hypotheses",
     "hcmc_prediction",
     "base_prediction",
+    "v5_evidence",
+    "p_not_in_list",
+    "p_region",
+    "region_threshold",
 })
+
+# V5 engine (Lam Dong) 3-tier confidence -> public status code (contract values unchanged)
+V5_STATUS_TO_CODE = {"V5_HIGH": "MATCHED", "V5_MEDIUM": "SUGGESTIONS", "V5_LOW": "SUGGESTIONS"}
 
 
 def _friendly_radius_text(raw_result: Dict[str, Any]) -> Optional[str]:
@@ -81,8 +91,10 @@ def _friendly_radius_text(raw_result: Dict[str, Any]) -> Optional[str]:
     return f"Khu vực rộng {prov_hint} (~{m / 1000.0:.1f} km)"
 
 
-def _map_status(raw_status: str, has_candidates: bool) -> tuple[str, str]:
+def _map_status(raw_status: str, has_candidates: bool, raw_message: Optional[str] = None) -> tuple[str, str]:
     st = str(raw_status or "").upper()
+    if st in V5_STATUS_TO_CODE and has_candidates:
+        return V5_STATUS_TO_CODE[st], str(raw_message or "Gợi ý các địa điểm phù hợp nhất — hãy chọn địa điểm đúng với ảnh của bạn.")
     if st == "UNKNOWN" or not has_candidates:
         return (
             "NOT_FOUND",
@@ -111,7 +123,7 @@ def sanitize_candidate_public(
     addr_fields = format_poi_address_fields(cand, resolver=resolver, default_province=default_province)
     map_url = str(cand.get("map_url") or cand.get("gmaps_url") or f"https://www.google.com/maps?q={la:.6f},{lo:.6f}")
 
-    return {
+    out = {
         "rank": int(rank_override if rank_override is not None else cand.get("rank", 1)),
         "poi_id": str(cand.get("poi_id") or ""),
         "name": str(cand.get("name") or "Địa điểm"),
@@ -123,6 +135,9 @@ def sanitize_candidate_public(
         "lon": lo,
         "map_url": map_url,
     }
+    if cand.get("confidence_pct") is not None:  # V5: calibrated % shown to the user (rounded integer)
+        out["confidence_pct"] = max(0, min(100, int(cand["confidence_pct"])))
+    return out
 
 
 def sanitize_public_response(
@@ -149,16 +164,22 @@ def sanitize_public_response(
         for i, c in enumerate(raw_cands[:5], start=1)
     ]
 
-    status_code, status_message = _map_status(raw_result.get("status", ""), bool(clean_cands))
+    status_code, status_message = _map_status(raw_result.get("status", ""), bool(clean_cands),
+                                              raw_result.get("status_message"))
     radius_text = None if status_code == "NOT_FOUND" else _friendly_radius_text(raw_result)
 
-    return {
+    out = {
         "request_id": str(raw_result.get("request_id") or uuid.uuid4()),
         "status_code": status_code,
         "status_message": status_message,
         "estimated_radius_text": radius_text,
         "candidates": clean_cands,
     }
+    conf = raw_result.get("confidence") if isinstance(raw_result.get("confidence"), dict) else None
+    if conf and clean_cands and conf.get("level") in ("HIGH", "MEDIUM", "LOW"):
+        out["confidence_level"] = conf["level"]
+        out["confidence_label"] = str(conf.get("label") or conf["level"])
+    return out
 
 
 def build_selected_place_payload(

@@ -21,6 +21,8 @@ class PublicCandidate(BaseModel):
     lat: float = Field(..., examples=[11.946518])
     lon: float = Field(..., examples=[108.488504])
     map_url: str = Field(..., examples=["https://www.google.com/maps?q=11.946518,108.488504"])
+    confidence_pct: Optional[int] = Field(None, ge=0, le=100, examples=[87],
+                                          description="V5 (Lâm Đồng): calibrated probability (%) that this is the place")
 
 
 class RecognizeResponse(BaseModel):
@@ -28,6 +30,9 @@ class RecognizeResponse(BaseModel):
     status_code: Literal["MATCHED", "SUGGESTIONS", "NOT_FOUND"]
     status_message: str
     estimated_radius_text: Optional[str] = None
+    confidence_level: Optional[Literal["HIGH", "MEDIUM", "LOW"]] = Field(
+        None, description="V5 (Lâm Đồng) 3-tier label: HIGH >= 60 %, MEDIUM >= 20 %, LOW otherwise (5 suggestions still returned)")
+    confidence_label: Optional[str] = Field(None, examples=["Khớp cao"])
     candidates: List[PublicCandidate]
 
 

@@ -1,7 +1,7 @@
 # Kế hoạch V5 — Nhận diện Địa điểm Lâm Đồng bằng Kho ảnh POI & Model Nhóm Tự Train
 
 - **Ngày lập:** 24/12/2026
-- **Trạng thái:** `GĐ 0 XONG — GĐ 1 XONG PHẦN TỰ ĐỘNG (chờ nhóm: duyệt POI, xác nhận nhãn T1, bổ sung ảnh POI thiếu) — CHƯA QUA GATE 1`
+- **Trạng thái:** `GĐ 0 XONG — GĐ 1 XONG (Gate 1 ĐẠT) — GĐ 2: Gate 2 ĐẠT với CLIP/MegaLoc, chờ chạy DINOv2/SigLIP 2 trên Colab`
 - **Phạm vi:** Chỉ Lâm Đồng. TP.HCM giữ nguyên `HCMCV3Engine` (0 hồi quy) cho tới Giai đoạn 6.
 - **Bỏ:** toàn bộ hướng FB-Real (ảnh chụp màn hình Facebook / check-in).
 - **Kế thừa từ:** [`lamdong_v4_report.md`](./lamdong_v4_report.md) (số liệu sạch V4-4 là baseline).
@@ -143,7 +143,8 @@ Mỗi ảnh test có `fame_tier` của POI: `famous` (địa danh nổi tiếng)
 | Tách tập | gallery 3.763 · VAL 388 (theo nguồn/tác giả) · **T1 ứng viên 228** (1–2 ảnh/POI, 100 famous / 128 long_tail, 213 từ web) — kiểm tra rò rỉ dHash + CLIP cosine ≥ 0,97 đã đưa 8 ảnh về gallery. Ảnh T1 ở `..\eval_images\lamdong_v5_test_inbox\`, manifest `docs/places365/eval_manifest_lamdong_v5_t1.csv` (`label_confidence = needs_confirmation`) |
 | Bản quyền | 3.353 ảnh web (`unknown_copyright_research_only`) chỉ dùng nội bộ nghiên cứu; 1.026 ảnh CC/Public domain, trong đó 341 có điều khoản NC |
 | POI được hỗ trợ | **Anh duyệt 24/12/2026: POI `long_tail` có < 10 ảnh sạch = "chưa hỗ trợ"** (tự tính lại mỗi lần `report`, POI đủ ảnh sau này tự được hỗ trợ). Kết quả: **132 POI được hỗ trợ** (121 đạt ≥ 15 ảnh, 11 `supported_needs_photos`), 103 `unsupported_few_photos`. Danh sách: `data/lamdong_v1/lamdong_v5_supported_pois.csv`. Ảnh test của POI chưa hỗ trợ sẽ dùng làm tập T4 (phải trả "chưa nhận diện được") |
-| Gate 1 | (1) **ĐẠT** trên danh sách được hỗ trợ: 121/132 = 91,7% ≥ 80%; (2) **chờ nhóm** xác nhận nhãn 228 ảnh T1 (tất cả thuộc POI được hỗ trợ); (3) baseline V4-4 trên T1 chạy sau khi nhãn được xác nhận |
+| Gate 1 | **ĐẠT**: (1) 121/132 = 91,7% POI được hỗ trợ có ≥ 15 ảnh; (2) nhóm xác nhận 228/228 nhãn T1 (`confirmed`, 0 `wrong_label`); (3) kiểm tra rò rỉ PASS; (4) baseline V4-4 trên T1 bên dưới |
+| Baseline V4-4 trên T1 | `tools/eval_lamdong_v5_baseline.py` → `docs/places365/lamdong_v5_baseline_v44_t1.json` (router lamdong, OOD + OCR bật): **Top-1 18,86% · Top-5 34,65% · cả 5 sai 65,35%**; famous Top-5 48%, long_tail 24,22%, **cafe Top-5 4,17%**, lưu trú 42,86%; lý do sai chủ yếu `VENUE_HAS_NO_REFERENCE_PHOTOS_IN_BANK` (111), nhánh quyết định nhiều nhất `GEOCLIP_REGIONAL_RESCUE` (129/228); độ trễ trung vị 3,0 s, RAM ~3,9 GB |
 
 ### GĐ 2 — Benchmark backbone & Kho tra cứu theo POI (2–3 ngày) — **mốc quyết định**
 
@@ -154,6 +155,19 @@ Mỗi ảnh test có `fame_tier` của POI: `famous` (địa danh nổi tiếng)
 | 2.3 | Benchmark Top-1/5/20 theo backbone × loại hình × `fame_tier` × độ trễ; ablation cắt viền on/off | `tools/bench_poi_retrieval.py` → `docs/places365/lamdong_v5_backbone_bench.json` |
 
 **Gate 2:** backbone tốt nhất (chưa fine-tune) đạt Top-5 ≥ 75% và Recall@20 ≥ 90% trên T1. **Nếu không đạt → quay lại GĐ 1 bổ sung dữ liệu**, không thêm model.
+
+**Kết quả GĐ 2 (24/12/2026)** — `tools/bench_poi_retrieval.py`, `src/core/place_encoder.py`, `src/retrieval/poi_gallery_index.py`, test `tests/test_ld_v5_2_retrieval_bench.py` (8); kết quả `docs/places365/lamdong_v5_backbone_bench.json`. Kho tra cứu: 3.552 ảnh / 131 POI được hỗ trợ có ảnh gallery; T1 = 228, VAL = 388, T4 (ảnh POI chưa hỗ trợ) = 211. Recall@k = POI đúng nằm trong k POI đầu; cách gộp điểm chọn trên VAL.
+
+| Hệ thống (T1, n = 228) | Top-1 | Top-5 | Top-20 | famous Top-5 | long_tail Top-5 | cafe Top-5 | lưu trú Top-5 | AUROC mở (T1 vs T4) | ms/ảnh (CPU) |
+|---|---|---|---|---|---|---|---|---|---|
+| V4-4 (baseline) | 18,86 | 34,65 | — | 48,0 | 24,22 | 4,17 | 42,86 | — | 3.042 (cả pipeline) |
+| CLIP ViT-L/14 zero-shot, `mean3` | 63,16 | 83,33 | 91,67 | 95,0 | 74,22 | 79,17 | 82,14 | 0,71 | ~900 |
+| MegaLoc zero-shot, `max` | 65,79 | 84,65 | 92,11 | 93,0 | 78,12 | 83,33 | 78,57 | **0,82** | 473 |
+| Ghép MegaLoc ⊕ CLIP (w = 0,5–0,7), `mean3` — thử sơ bộ | **71,5–71,9** | **86,8–87,7** | 93,9 | 96–97 | 79,7–80,5 | — | — | 0,81–0,82 | ~1.370 |
+
+- **Gate 2 ĐẠT** ngay với model chưa fine-tune (Top-5 ≥ 75%, Recall@20 ≥ 90%). VAL (ảnh cùng nguồn Openverse/Wikimedia cũ hơn) khó hơn T1: MegaLoc VAL Top-1 59%, Top-5 79%.
+- Điểm yếu còn lại: nhóm `long_tail` (Top-5 ~78–80%) và khả năng từ chối ảnh ngoài danh sách (giữ 95% ảnh hợp lệ thì mới chặn được ~22% ảnh T4 với CLIP) → mục tiêu của GĐ 3 (fine-tune) và GĐ 4 (re-rank + từ chối).
+- **Còn lại của GĐ 2:** chạy DINOv2 (base/large) và SigLIP 2 (base/so400m) trên Colab GPU — notebook `training/lamdong_v5_backbone_bench_colab.ipynb`, bundle `..\colab_bundles\lamdong_v5_bench.zip` (401 MB, 4.379 ảnh) → chọn nền cho GĐ 3.
 
 ### GĐ 3 — Fine-tune Place Encoder trên Colab (3–4 ngày)
 

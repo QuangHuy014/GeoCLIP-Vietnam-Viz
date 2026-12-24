@@ -1,7 +1,7 @@
 # Kế hoạch V5 — Nhận diện Địa điểm Lâm Đồng bằng Kho ảnh POI & Model Nhóm Tự Train
 
 - **Ngày lập:** 24/12/2026
-- **Trạng thái:** `GĐ 0–2 XONG (Gate 1, Gate 2 ĐẠT) — chờ anh duyệt nền cho GĐ 3`
+- **Trạng thái:** `GĐ 0–2 XONG — GĐ 3: code + notebook xong, chờ nhóm chạy train trên Colab`
 - **Phạm vi:** Chỉ Lâm Đồng. TP.HCM giữ nguyên `HCMCV3Engine` (0 hồi quy) cho tới Giai đoạn 6.
 - **Bỏ:** toàn bộ hướng FB-Real (ảnh chụp màn hình Facebook / check-in).
 - **Kế thừa từ:** [`lamdong_v4_report.md`](./lamdong_v4_report.md) (số liệu sạch V4-4 là baseline).
@@ -199,6 +199,17 @@ Mỗi ảnh test có `fame_tier` của POI: `famous` (địa danh nổi tiếng)
 Ai: Claude viết script/notebook; **nhóm chạy trên Colab GPU** và tải artifact về.
 
 **Gate 3:** model fine-tune hơn model gốc **≥ +5 điểm %** Top-5 trên T1 và không giảm ở nhóm `famous`. Nếu không đạt → dùng model gốc, vẫn báo cáo kết quả thử nghiệm.
+
+**Chuẩn bị GĐ 3 (24/12/2026)** — anh duyệt nền: **MegaLoc + LoRA**, SigLIP 2 base zero-shot để ghép ở GĐ 4.
+
+| Hạng mục | Nội dung |
+|---|---|
+| Script | `training/train_poi_retrieval.py`: LoRA r = 16 vào qkv/proj 4 block DINOv2 cuối + đầu SALAD (1,77 M tham số train, 0,77%), Multi-Similarity loss, batch P × K = 16 POI × 4 ảnh, AdamW (LoRA 2e-4, head 2e-5) + cosine, AMP, chọn checkpoint theo VAL Recall@5 → @1, dừng sớm sau 4 epoch không cải thiện |
+| Dữ liệu | Train **chỉ** trên gallery (3.552 ảnh / 131 POI); VAL (388 ảnh, khác tác giả/nguồn) để chọn checkpoint; **T1 chỉ chấm 1 lần** bằng `bench_poi_retrieval.py run --backbone megaloc_lora` |
+| Tăng cường | crop ngẫu nhiên, lật, màu, xám, xoay nhẹ, blur, chèn chữ/watermark, viền letterbox, nén JPEG lại |
+| Encoder | backbone mới `megaloc_lora` trong `src/core/place_encoder.py` (đường dẫn checkpoint qua `V5_MEGALOC_LORA`); sửa lỗi `PlaceEncoder` / `ClipScorer` tắt gradient toàn tiến trình |
+| Colab | notebook `training/lamdong_v5_megaloc_lora_colab.ipynb` + bundle code `..\colab_bundles\lamdong_v5_train_code.zip` (6,3 MB; ảnh dùng lại `lamdong_v5_bench.zip` đã có trên Drive); kết quả `lamdong_v5_train_results.zip` → `bench_poi_retrieval.py merge` (chép cả `weights/lamdong_v5/`) |
+| Kiểm tra | chạy thử CPU (4 POI) từ chính bundle ở chế độ cô lập `python -I`: train, chấm VAL, lưu, nạp lại checkpoint qua encoder đều chạy; test `tests/test_ld_v5_3_lora_training.py` (5); toàn bộ 233 test PASS |
 
 ### GĐ 4 — Re-rank, Hợp nhất tín hiệu, % tin cậy, Từ chối ngoài danh sách (3–4 ngày)
 

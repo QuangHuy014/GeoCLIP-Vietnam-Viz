@@ -4,6 +4,8 @@
 #                 POI gallery retrieval. Backends (chosen by benchmark, GĐ 2):
 #                   clip_vitl14   openai/clip-vit-large-patch14   (768-D, cached locally)
 #                   megaloc       gberton/MegaLoc DINOv2-B + SALAD (8448-D, cached locally)
+#                   megaloc_lora  MegaLoc + team LoRA (weights/lamdong_v5/megaloc_lora_poi.pt,
+#                                 override with env V5_MEGALOC_LORA)
 #                   dinov2_vitb14 facebook/dinov2-base   CLS ‖ mean-patch (1536-D)
 #                   dinov2_vitl14 facebook/dinov2-large  CLS ‖ mean-patch (2048-D)
 #                   siglip2_b16   google/siglip2-base-patch16-224 (768-D)
@@ -22,6 +24,8 @@ from PIL import Image, ImageOps
 BACKBONES: Dict[str, Dict[str, Any]] = {
     "clip_vitl14": {"hf_id": "openai/clip-vit-large-patch14", "dim": 768},
     "megaloc": {"hf_id": "gberton/MegaLoc", "dim": 8448},
+    # MegaLoc + LoRA fine-tuned on the Lam Dong POI gallery (training/train_poi_retrieval.py)
+    "megaloc_lora": {"hf_id": "gberton/MegaLoc", "dim": 8448},
     "dinov2_vitb14": {"hf_id": "facebook/dinov2-base", "dim": 1536},
     "dinov2_vitl14": {"hf_id": "facebook/dinov2-large", "dim": 2048},
     "siglip2_b16": {"hf_id": "google/siglip2-base-patch16-224", "dim": 768},
@@ -53,7 +57,7 @@ class PlaceEncoder:
 
     # -- backends --------------------------------------------------------------
     def _build(self, name: str) -> Callable[[Sequence[Image.Image]], np.ndarray]:
-        torch.set_grad_enabled(False)
+        # no global torch.set_grad_enabled(False): it would silently break training in the same process
         if name == "clip_vitl14":
             from src.core.image_encoder import StandaloneImageEncoder
             enc = StandaloneImageEncoder(offline=_offline(), device=self.device)
@@ -63,9 +67,15 @@ class PlaceEncoder:
                 return F.normalize(enc._extract_clip_projected(px).float(), dim=-1).cpu().numpy()
             return _clip
 
-        if name == "megaloc":
+        if name in ("megaloc", "megaloc_lora"):
             from src.core.megaloc_encoder import MegaLocEncoder
-            enc = MegaLocEncoder(offline=_offline(), device=self.device)
+            lora = None
+            if name == "megaloc_lora":
+                root = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+                lora = os.environ.get("V5_MEGALOC_LORA") or os.path.join(root, "weights", "lamdong_v5", "megaloc_lora_poi.pt")
+                if not os.path.exists(lora):
+                    raise FileNotFoundError(f"LoRA checkpoint not found: {lora}")
+            enc = MegaLocEncoder(offline=_offline(), device=self.device, lora_weights_path=lora, merge_lora=True)
             return lambda imgs: enc.encode_pil_batch(list(imgs), batch_size=16)
 
         from transformers import AutoImageProcessor, AutoModel
@@ -101,9 +111,10 @@ class PlaceEncoder:
         out: List[np.ndarray] = []
         for i in range(0, len(images), batch_size):
             batch = [im.convert("RGB") for im in images[i:i + batch_size]]
-            z = l2n(self._encode(batch))
-            if self.tta_flip:
-                z = l2n(z + l2n(self._encode([ImageOps.mirror(im) for im in batch])))
+            with torch.inference_mode():
+                z = l2n(self._encode(batch))
+                if self.tta_flip:
+                    z = l2n(z + l2n(self._encode([ImageOps.mirror(im) for im in batch])))
             out.append(z.astype(np.float32))
         if not out:
             return np.zeros((0, self.dim or 0), dtype=np.float32)

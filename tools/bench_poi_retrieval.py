@@ -252,13 +252,19 @@ BUNDLE_CODE = ("src/__init__.py", "src/core/__init__.py", "src/retrieval/__init_
                "docs/places365/lamdong_v5_baseline_v44_t1.json", "docs/places365/lamdong_v5_backbone_bench.json")
 
 
-def make_bundle(out_zip: str, cache_dir: str = CACHE_DIR) -> Dict[str, Any]:
+TRAIN_CODE = BUNDLE_CODE + ("training/__init__.py", "src/core/megaloc_arch.py", "src/core/megaloc_encoder.py",
+                             "src/core/megaloc_lora.py", "training/train_poi_retrieval.py")
+
+
+def make_bundle(out_zip: str, cache_dir: str = CACHE_DIR, code_only: bool = False,
+                code: Sequence[str] = BUNDLE_CODE) -> Dict[str, Any]:
+    """code_only=True: code + manifests only; the images come from lamdong_v5_bench.zip already on Drive."""
     sets = load_sets()
-    rows = sets["gallery"] + sets["val"] + sets["t1"] + sets["t4"]
+    rows = [] if code_only else sets["gallery"] + sets["val"] + sets["t1"] + sets["t4"]
     os.makedirs(os.path.dirname(out_zip), exist_ok=True)
     n_img = 0
     with zipfile.ZipFile(out_zip, "w", compression=zipfile.ZIP_STORED) as z:  # JPEGs do not compress
-        for rel in BUNDLE_CODE:
+        for rel in code:
             p = os.path.join(ROOT_DIR, rel)
             if rel.endswith("__init__.py"):  # empty: the repo's package inits import the whole V3 stack
                 z.writestr(f"bundle/{rel}", "")
@@ -291,7 +297,15 @@ def merge_results(results_zip: str, out_json: str = BENCH_JSON, cache_dir: str =
                 report["results"][k] = dict(v, ran_on="colab")
                 added.append(k)
         for n in z.namelist():
-            if "/emb/" in n.replace("\\", "/") and n.endswith(".npz"):
+            nn_ = n.replace("\\", "/")
+            if "weights/lamdong_v5/" in nn_ and not nn_.endswith("/"):  # fine-tuned checkpoint + history
+                dst = os.path.join(ROOT_DIR, "weights", "lamdong_v5", os.path.basename(nn_))
+                os.makedirs(os.path.dirname(dst), exist_ok=True)
+                with open(dst, "wb") as f:
+                    f.write(z.read(n))
+                emb.append(f"weights/lamdong_v5/{os.path.basename(nn_)}")
+                continue
+            if "/emb/" in nn_ and n.endswith(".npz"):
                 dst = os.path.join(cache_dir, "emb", os.path.basename(n))
                 if not os.path.exists(dst):
                     os.makedirs(os.path.dirname(dst), exist_ok=True)
@@ -321,7 +335,7 @@ def leaderboard(report_json: str = BENCH_JSON) -> List[Dict[str, Any]]:
 
 def main(argv: Optional[Sequence[str]] = None) -> int:
     ap = argparse.ArgumentParser(description="Lam Dong V5 POI retrieval backbone benchmark")
-    ap.add_argument("cmd", choices=["run", "bundle", "merge", "leaderboard"])
+    ap.add_argument("cmd", choices=["run", "bundle", "bundle-train", "merge", "leaderboard"])
     ap.add_argument("--results-zip", default=os.path.join(PARENT_DIR, "colab_bundles", "lamdong_v5_bench_results.zip"))
     ap.add_argument("--backbone", default="clip_vitl14")
     ap.add_argument("--tta", action="store_true")
@@ -336,6 +350,10 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
         for r in leaderboard():
             print(f"{r['backbone']:22} {r['agg']:9} R@1 {r['r1']:6} R@5 {r['r5']:6} R@20 {r['r20']:6} "
                   f"VAL R@5 {r['val_r5']} long_tail R@5 {r['long_tail_r5']} AUROC {r['auroc']} ms {r['ms']}")
+        return 0
+    if args.cmd == "bundle-train":
+        out = os.path.join(PARENT_DIR, "colab_bundles", "lamdong_v5_train_code.zip")
+        print(json.dumps(make_bundle(out, args.cache_dir, code_only=True, code=TRAIN_CODE), ensure_ascii=False, indent=2))
         return 0
     if args.cmd == "bundle":
         print(json.dumps(make_bundle(args.out, args.cache_dir), ensure_ascii=False, indent=2))

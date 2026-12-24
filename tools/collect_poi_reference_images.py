@@ -781,7 +781,6 @@ class ClipScorer:
     def __init__(self):
         import torch
         from src.core.image_encoder import StandaloneImageEncoder
-        torch.set_grad_enabled(False)
         self.torch = torch
         self.enc = StandaloneImageEncoder(offline=True)
         self.tok = getattr(self.enc.image_processor, "tokenizer", None)
@@ -792,15 +791,17 @@ class ClipScorer:
         out = []
         for i in range(0, len(images), batch):
             px = self.enc.image_processor(images=list(images[i:i + batch]), return_tensors="pt")["pixel_values"].to(self.enc.device)
-            z = F.normalize(self.enc._extract_clip_projected(px).float(), p=2, dim=-1)
+            with self.torch.inference_mode():
+                z = F.normalize(self.enc._extract_clip_projected(px).float(), p=2, dim=-1)
             out.append(z.cpu().numpy())
         return np.concatenate(out, axis=0) if out else np.zeros((0, 768), dtype=np.float32)
 
     def text(self, prompts: Sequence[str]) -> Any:
         from src.retrieval.poi_text_index import extract_projected_text_features
         t = self.tok(list(prompts), padding=True, truncation=True, max_length=77, return_tensors="pt")
-        return extract_projected_text_features(self.enc.CLIP, t["input_ids"].to(self.enc.device),
-                                               t["attention_mask"].to(self.enc.device)).cpu().numpy()
+        with self.torch.inference_mode():
+            return extract_projected_text_features(self.enc.CLIP, t["input_ids"].to(self.enc.device),
+                                                   t["attention_mask"].to(self.enc.device)).cpu().numpy()
 
 
 def clean_all(manifest: Dict[str, Dict[str, Any]], pois: Sequence[Dict[str, Any]], cache_dir: str = CACHE_DIR,

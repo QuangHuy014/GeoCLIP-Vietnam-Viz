@@ -18,7 +18,10 @@ if ROOT_DIR not in sys.path:
 
 from src.core.place_encoder import PlaceEncoder  # noqa: E402
 from src.retrieval.poi_gallery_index import PoiGalleryIndex  # noqa: E402
-from tools.bench_poi_retrieval import auroc, evaluate, run_bench  # noqa: E402
+import json  # noqa: E402
+import zipfile  # noqa: E402
+
+from tools.bench_poi_retrieval import auroc, evaluate, leaderboard, merge_results, run_bench  # noqa: E402
 
 
 def _tmp() -> str:
@@ -112,6 +115,28 @@ class TestBenchMetrics(unittest.TestCase):
         res2 = run_bench("fake", sets=sets, encoder=None, images_root=img_root, cache_dir=d, out_json=out)
         self.assertEqual(res2["headline_t1"], res["headline_t1"])
         self.assertIsNone(res2["embed_ms_per_image"])
+
+    def test_merge_colab_results_keeps_local_and_adds_new(self):
+        d = _tmp()
+        res = {"best_aggregation_by_val": "max", "embed_ms_per_image": 10,
+               "aggregations": {"max": {"t1": {"all": {"recall@1": 1, "recall@5": 2, "recall@20": 3},
+                                               "by_fame_tier": {"long_tail": {"recall@5": 2}}},
+                                        "val": {"all": {"recall@5": 2}}, "open_set": {"auroc_top1_score": 0.5}}}}
+        local = os.path.join(d, "bench.json")
+        with open(local, "w", encoding="utf-8") as f:
+            json.dump({"results": {"megaloc": dict(res, tag="local")}}, f)
+        zp = os.path.join(d, "r.zip")
+        with zipfile.ZipFile(zp, "w") as z:
+            z.writestr("bundle/docs/places365/lamdong_v5_backbone_bench.json",
+                       json.dumps({"results": {"megaloc": dict(res, tag="colab"), "dinov2_vitl14": res}}))
+            z.writestr("cache/emb/dinov2_vitl14.npz", b"x")
+        out = merge_results(zp, out_json=local, cache_dir=d)
+        self.assertEqual(out["added"], ["dinov2_vitl14"])
+        self.assertEqual(out["kept_local"], ["megaloc"])
+        self.assertTrue(os.path.exists(os.path.join(d, "emb", "dinov2_vitl14.npz")))
+        with open(local, "r", encoding="utf-8") as f:
+            self.assertEqual(json.load(f)["results"]["megaloc"]["tag"], "local")
+        self.assertEqual(len(leaderboard(local)), 2)
 
     def test_evaluate_counts_ranks(self):
         idx = PoiGalleryIndex(np.eye(3), ["A", "B", "C"], ["a", "b", "c"])

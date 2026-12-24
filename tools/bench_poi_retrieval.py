@@ -270,15 +270,73 @@ def make_bundle(out_zip: str, cache_dir: str = CACHE_DIR) -> Dict[str, Any]:
     return {"zip": out_zip, "images": n_img, "size_mb": round(os.path.getsize(out_zip) / 1e6, 1)}
 
 
+def merge_results(results_zip: str, out_json: str = BENCH_JSON, cache_dir: str = CACHE_DIR) -> Dict[str, Any]:
+    """Fold a Colab `lamdong_v5_bench_results.zip` back in: add every backbone result that the
+    local report does not have yet (local runs win on conflict) and copy new embedding caches."""
+    report: Dict[str, Any] = {}
+    if os.path.exists(out_json):
+        with open(out_json, "r", encoding="utf-8") as f:
+            report = json.load(f)
+    report.setdefault("results", {})
+    added, kept_local, emb = [], [], []
+    with zipfile.ZipFile(results_zip) as z:
+        js = [n for n in z.namelist() if n.endswith("lamdong_v5_backbone_bench.json")]
+        if not js:
+            raise SystemExit("no lamdong_v5_backbone_bench.json inside the zip")
+        remote = json.loads(z.read(js[0]).decode("utf-8"))
+        for k, v in (remote.get("results") or {}).items():
+            if k in report["results"]:
+                kept_local.append(k)
+            else:
+                report["results"][k] = dict(v, ran_on="colab")
+                added.append(k)
+        for n in z.namelist():
+            if "/emb/" in n.replace("\\", "/") and n.endswith(".npz"):
+                dst = os.path.join(cache_dir, "emb", os.path.basename(n))
+                if not os.path.exists(dst):
+                    os.makedirs(os.path.dirname(dst), exist_ok=True)
+                    with open(dst, "wb") as f:
+                        f.write(z.read(n))
+                    emb.append(os.path.basename(n))
+    for k in ("baseline_v44_t1", "note"):
+        report.setdefault(k, remote.get(k))
+    with open(out_json, "w", encoding="utf-8") as f:
+        json.dump(report, f, ensure_ascii=False, indent=2)
+    return {"added": added, "kept_local": kept_local, "embeddings_copied": emb}
+
+
+def leaderboard(report_json: str = BENCH_JSON) -> List[Dict[str, Any]]:
+    with open(report_json, "r", encoding="utf-8") as f:
+        rep = json.load(f)
+    rows = []
+    for k, v in rep.get("results", {}).items():
+        a = v["best_aggregation_by_val"]
+        t = v["aggregations"][a]["t1"]
+        rows.append({"backbone": k, "agg": a, "r1": t["all"]["recall@1"], "r5": t["all"]["recall@5"],
+                     "r20": t["all"]["recall@20"], "val_r5": v["aggregations"][a]["val"]["all"].get("recall@5"),
+                     "long_tail_r5": t["by_fame_tier"]["long_tail"].get("recall@5"),
+                     "auroc": v["aggregations"][a]["open_set"]["auroc_top1_score"], "ms": v.get("embed_ms_per_image")})
+    return sorted(rows, key=lambda r: (-(r["val_r5"] or 0), -r["r1"]))
+
+
 def main(argv: Optional[Sequence[str]] = None) -> int:
     ap = argparse.ArgumentParser(description="Lam Dong V5 POI retrieval backbone benchmark")
-    ap.add_argument("cmd", choices=["run", "bundle"])
+    ap.add_argument("cmd", choices=["run", "bundle", "merge", "leaderboard"])
+    ap.add_argument("--results-zip", default=os.path.join(PARENT_DIR, "colab_bundles", "lamdong_v5_bench_results.zip"))
     ap.add_argument("--backbone", default="clip_vitl14")
     ap.add_argument("--tta", action="store_true")
     ap.add_argument("--images-root", default=None)
     ap.add_argument("--cache-dir", default=CACHE_DIR)
     ap.add_argument("--out", default=os.path.join(PARENT_DIR, "colab_bundles", "lamdong_v5_bench.zip"))
     args = ap.parse_args(argv)
+    if args.cmd == "merge":
+        print(json.dumps(merge_results(args.results_zip, cache_dir=args.cache_dir), ensure_ascii=False, indent=2))
+        args.cmd = "leaderboard"
+    if args.cmd == "leaderboard":
+        for r in leaderboard():
+            print(f"{r['backbone']:22} {r['agg']:9} R@1 {r['r1']:6} R@5 {r['r5']:6} R@20 {r['r20']:6} "
+                  f"VAL R@5 {r['val_r5']} long_tail R@5 {r['long_tail_r5']} AUROC {r['auroc']} ms {r['ms']}")
+        return 0
     if args.cmd == "bundle":
         print(json.dumps(make_bundle(args.out, args.cache_dir), ensure_ascii=False, indent=2))
         return 0

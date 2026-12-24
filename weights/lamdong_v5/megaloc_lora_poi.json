@@ -1,0 +1,457 @@
+{
+  "schema_version": "lamdong_v5_megaloc_lora_poi_v1.0",
+  "checkpoint": "megaloc_lora_poi.pt",
+  "checkpoint_sha256": "647c7fd5302e6c7571a39f08ffe28f3cfcc8c597e8b755732709385382bc9863",
+  "best_epoch": 11,
+  "best_val": {
+    "recall@5": 83.25,
+    "recall@1": 61.6
+  },
+  "pretrained_val": {
+    "recall@5": 79.12,
+    "recall@1": 59.02
+  },
+  "lora_config": {
+    "r": 16,
+    "lora_alpha": 32,
+    "num_last_blocks": 4,
+    "trainable_params": 1773121,
+    "trainable_pct": 0.7745
+  },
+  "hparams": {
+    "epochs": 15,
+    "p": 16,
+    "k": 4,
+    "batches_per_epoch": 60,
+    "lr": 0.0002,
+    "lr_head": 2e-05,
+    "weight_decay": 0.05,
+    "warmup": 30,
+    "patience": 4,
+    "seed": 42
+  },
+  "data": {
+    "classes": 131,
+    "gallery_photos": 3552,
+    "val_photos": 388,
+    "note": "trained on gallery only; VAL for selection; T1 untouched"
+  },
+  "device": "cuda",
+  "history": [
+    {
+      "epoch": 0,
+      "val": {
+        "by_aggregation": {
+          "max": {
+            "count": 388,
+            "recall@1": 59.02,
+            "recall@5": 79.12,
+            "recall@20": 87.89
+          },
+          "mean3": {
+            "count": 388,
+            "recall@1": 60.57,
+            "recall@5": 77.32,
+            "recall@20": 87.37
+          }
+        },
+        "best": "max",
+        "count": 388,
+        "recall@1": 59.02,
+        "recall@5": 79.12,
+        "recall@20": 87.89
+      }
+    },
+    {
+      "epoch": 1,
+      "train_loss": 0.80771,
+      "val": {
+        "by_aggregation": {
+          "max": {
+            "count": 388,
+            "recall@1": 57.99,
+            "recall@5": 77.58,
+            "recall@20": 86.34
+          },
+          "mean3": {
+            "count": 388,
+            "recall@1": 61.08,
+            "recall@5": 76.55,
+            "recall@20": 87.11
+          }
+        },
+        "best": "max",
+        "count": 388,
+        "recall@1": 57.99,
+        "recall@5": 77.58,
+        "recall@20": 86.34
+      },
+      "elapsed_min": 4.6
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.71671,
+      "val": {
+        "by_aggregation": {
+          "max": {
+            "count": 388,
+            "recall@1": 60.31,
+            "recall@5": 80.41,
+            "recall@20": 89.69
+          },
+          "mean3": {
+            "count": 388,
+            "recall@1": 62.63,
+            "recall@5": 78.09,
+            "recall@20": 89.95
+          }
+        },
+        "best": "max",
+        "count": 388,
+        "recall@1": 60.31,
+        "recall@5": 80.41,
+        "recall@20": 89.69
+      },
+      "elapsed_min": 7.6
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.70528,
+      "val": {
+        "by_aggregation": {
+          "max": {
+            "count": 388,
+            "recall@1": 60.05,
+            "recall@5": 81.19,
+            "recall@20": 90.21
+          },
+          "mean3": {
+            "count": 388,
+            "recall@1": 65.46,
+            "recall@5": 80.67,
+            "recall@20": 89.69
+          }
+        },
+        "best": "max",
+        "count": 388,
+        "recall@1": 60.05,
+        "recall@5": 81.19,
+        "recall@20": 90.21
+      },
+      "elapsed_min": 10.6
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.70149,
+      "val": {
+        "by_aggregation": {
+          "max": {
+            "count": 388,
+            "recall@1": 62.37,
+            "recall@5": 79.64,
+            "recall@20": 89.69
+          },
+          "mean3": {
+            "count": 388,
+            "recall@1": 64.69,
+            "recall@5": 80.93,
+            "recall@20": 90.21
+          }
+        },
+        "best": "mean3",
+        "count": 388,
+        "recall@1": 64.69,
+        "recall@5": 80.93,
+        "recall@20": 90.21
+      },
+      "elapsed_min": 13.5
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.68801,
+      "val": {
+        "by_aggregation": {
+          "max": {
+            "count": 388,
+            "recall@1": 62.63,
+            "recall@5": 80.41,
+            "recall@20": 90.98
+          },
+          "mean3": {
+            "count": 388,
+            "recall@1": 64.69,
+            "recall@5": 80.93,
+            "recall@20": 90.21
+          }
+        },
+        "best": "mean3",
+        "count": 388,
+        "recall@1": 64.69,
+        "recall@5": 80.93,
+        "recall@20": 90.21
+      },
+      "elapsed_min": 16.3
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.68562,
+      "val": {
+        "by_aggregation": {
+          "max": {
+            "count": 388,
+            "recall@1": 61.34,
+            "recall@5": 79.64,
+            "recall@20": 91.75
+          },
+          "mean3": {
+            "count": 388,
+            "recall@1": 63.66,
+            "recall@5": 81.44,
+            "recall@20": 91.49
+          }
+        },
+        "best": "mean3",
+        "count": 388,
+        "recall@1": 63.66,
+        "recall@5": 81.44,
+        "recall@20": 91.49
+      },
+      "elapsed_min": 19.2
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.67772,
+      "val": {
+        "by_aggregation": {
+          "max": {
+            "count": 388,
+            "recall@1": 62.37,
+            "recall@5": 80.41,
+            "recall@20": 90.72
+          },
+          "mean3": {
+            "count": 388,
+            "recall@1": 63.66,
+            "recall@5": 81.7,
+            "recall@20": 90.72
+          }
+        },
+        "best": "mean3",
+        "count": 388,
+        "recall@1": 63.66,
+        "recall@5": 81.7,
+        "recall@20": 90.72
+      },
+      "elapsed_min": 22.1
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.67298,
+      "val": {
+        "by_aggregation": {
+          "max": {
+            "count": 388,
+            "recall@1": 62.11,
+            "recall@5": 81.44,
+            "recall@20": 92.27
+          },
+          "mean3": {
+            "count": 388,
+            "recall@1": 63.92,
+            "recall@5": 81.19,
+            "recall@20": 91.49
+          }
+        },
+        "best": "max",
+        "count": 388,
+        "recall@1": 62.11,
+        "recall@5": 81.44,
+        "recall@20": 92.27
+      },
+      "elapsed_min": 25.0
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.66743,
+      "val": {
+        "by_aggregation": {
+          "max": {
+            "count": 388,
+            "recall@1": 62.89,
+            "recall@5": 81.19,
+            "recall@20": 91.49
+          },
+          "mean3": {
+            "count": 388,
+            "recall@1": 63.92,
+            "recall@5": 81.7,
+            "recall@20": 91.75
+          }
+        },
+        "best": "mean3",
+        "count": 388,
+        "recall@1": 63.92,
+        "recall@5": 81.7,
+        "recall@20": 91.75
+      },
+      "elapsed_min": 27.9
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.65238,
+      "val": {
+        "by_aggregation": {
+          "max": {
+            "count": 388,
+            "recall@1": 62.37,
+            "recall@5": 81.7,
+            "recall@20": 92.01
+          },
+          "mean3": {
+            "count": 388,
+            "recall@1": 64.43,
+            "recall@5": 82.47,
+            "recall@20": 92.01
+          }
+        },
+        "best": "mean3",
+        "count": 388,
+        "recall@1": 64.43,
+        "recall@5": 82.47,
+        "recall@20": 92.01
+      },
+      "elapsed_min": 30.8
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.64663,
+      "val": {
+        "by_aggregation": {
+          "max": {
+            "count": 388,
+            "recall@1": 61.6,
+            "recall@5": 83.25,
+            "recall@20": 91.49
+          },
+          "mean3": {
+            "count": 388,
+            "recall@1": 64.18,
+            "recall@5": 81.7,
+            "recall@20": 91.75
+          }
+        },
+        "best": "max",
+        "count": 388,
+        "recall@1": 61.6,
+        "recall@5": 83.25,
+        "recall@20": 91.49
+      },
+      "elapsed_min": 33.7
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.65173,
+      "val": {
+        "by_aggregation": {
+          "max": {
+            "count": 388,
+            "recall@1": 61.34,
+            "recall@5": 82.47,
+            "recall@20": 91.49
+          },
+          "mean3": {
+            "count": 388,
+            "recall@1": 63.66,
+            "recall@5": 81.44,
+            "recall@20": 92.53
+          }
+        },
+        "best": "max",
+        "count": 388,
+        "recall@1": 61.34,
+        "recall@5": 82.47,
+        "recall@20": 91.49
+      },
+      "elapsed_min": 36.6
+    },
+    {
+      "epoch": 13,
+      "train_loss": 0.65836,
+      "val": {
+        "by_aggregation": {
+          "max": {
+            "count": 388,
+            "recall@1": 62.11,
+            "recall@5": 82.22,
+            "recall@20": 91.24
+          },
+          "mean3": {
+            "count": 388,
+            "recall@1": 63.92,
+            "recall@5": 81.7,
+            "recall@20": 92.53
+          }
+        },
+        "best": "max",
+        "count": 388,
+        "recall@1": 62.11,
+        "recall@5": 82.22,
+        "recall@20": 91.24
+      },
+      "elapsed_min": 39.6
+    },
+    {
+      "epoch": 14,
+      "train_loss": 0.66051,
+      "val": {
+        "by_aggregation": {
+          "max": {
+            "count": 388,
+            "recall@1": 62.11,
+            "recall@5": 82.47,
+            "recall@20": 91.24
+          },
+          "mean3": {
+            "count": 388,
+            "recall@1": 63.14,
+            "recall@5": 81.7,
+            "recall@20": 92.53
+          }
+        },
+        "best": "max",
+        "count": 388,
+        "recall@1": 62.11,
+        "recall@5": 82.47,
+        "recall@20": 91.24
+      },
+      "elapsed_min": 42.5
+    },
+    {
+      "epoch": 15,
+      "train_loss": 0.65449,
+      "val": {
+        "by_aggregation": {
+          "max": {
+            "count": 388,
+            "recall@1": 62.11,
+            "recall@5": 82.47,
+            "recall@20": 91.24
+          },
+          "mean3": {
+            "count": 388,
+            "recall@1": 63.14,
+            "recall@5": 81.7,
+            "recall@20": 92.53
+          }
+        },
+        "best": "max",
+        "count": 388,
+        "recall@1": 62.11,
+        "recall@5": 82.47,
+        "recall@20": 91.24
+      },
+      "elapsed_min": 45.4
+    }
+  ],
+  "smoke": false
+}

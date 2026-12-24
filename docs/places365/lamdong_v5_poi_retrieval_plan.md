@@ -1,7 +1,7 @@
 # Kế hoạch V5 — Nhận diện Địa điểm Lâm Đồng bằng Kho ảnh POI & Model Nhóm Tự Train
 
 - **Ngày lập:** 24/12/2026
-- **Trạng thái:** `GĐ 0–2 XONG — GĐ 3: code + notebook xong, chờ nhóm chạy train trên Colab`
+- **Trạng thái:** `GĐ 0–3 XONG — Gate 3: +4,39 điểm (thiếu 0,6 so với ngưỡng +5) nhưng có ý nghĩa thống kê — chờ anh duyệt dùng LoRA cho GĐ 4`
 - **Phạm vi:** Chỉ Lâm Đồng. TP.HCM giữ nguyên `HCMCV3Engine` (0 hồi quy) cho tới Giai đoạn 6.
 - **Bỏ:** toàn bộ hướng FB-Real (ảnh chụp màn hình Facebook / check-in).
 - **Kế thừa từ:** [`lamdong_v4_report.md`](./lamdong_v4_report.md) (số liệu sạch V4-4 là baseline).
@@ -210,6 +210,25 @@ Ai: Claude viết script/notebook; **nhóm chạy trên Colab GPU** và tải ar
 | Encoder | backbone mới `megaloc_lora` trong `src/core/place_encoder.py` (đường dẫn checkpoint qua `V5_MEGALOC_LORA`); sửa lỗi `PlaceEncoder` / `ClipScorer` tắt gradient toàn tiến trình |
 | Colab | notebook `training/lamdong_v5_megaloc_lora_colab.ipynb` + bundle code `..\colab_bundles\lamdong_v5_train_code.zip` (6,3 MB; ảnh dùng lại `lamdong_v5_bench.zip` đã có trên Drive); kết quả `lamdong_v5_train_results.zip` → `bench_poi_retrieval.py merge` (chép cả `weights/lamdong_v5/`) |
 | Kiểm tra | chạy thử CPU (4 POI) từ chính bundle ở chế độ cô lập `python -I`: train, chấm VAL, lưu, nạp lại checkpoint qua encoder đều chạy; test `tests/test_ld_v5_3_lora_training.py` (5); toàn bộ 233 test PASS |
+
+**Kết quả GĐ 3 (Colab T4, 45 phút, 15 epoch, checkpoint tốt nhất = epoch 11 theo VAL)** — `weights/lamdong_v5/megaloc_lora_poi.pt` (7,1 MB, SHA-256 `647c7fd5…bc9863`) + lịch sử `megaloc_lora_poi.json`.
+
+| T1 (n = 228) / VAL (n = 388) | MegaLoc gốc (`max`) | **MegaLoc + LoRA** (`knn_vote`, chọn trên VAL) | Δ |
+|---|---|---|---|
+| T1 Top-1 | 65,79 | 70,18 | +4,39 |
+| **T1 Top-5** | 84,65 | **89,04** | **+4,39** |
+| T1 Top-20 | 92,11 | 93,42 | +1,31 |
+| T1 famous Top-5 | 93,0 | 95,0 | +2,0 (không giảm ✅) |
+| T1 long_tail Top-5 | 78,12 | 84,38 | +6,26 |
+| T1 cafe / lưu trú Top-5 | 83,3 / 78,6 | 100 / 85,7 | |
+| VAL Top-1 / Top-5 | 59,02 / 79,12 | 64,43 / 83,25 | +5,4 / +4,1 |
+| AUROC mở (điểm `max`) | 0,82 | 0,84 | +0,02 |
+| ms/ảnh | 473 (CPU) | 19,5 (T4) — CPU như MegaLoc gốc vì LoRA được gộp vào trọng số | |
+
+- **Kiểm định cặp (McNemar chính xác) Top-5:** T1 sửa đúng 13 / làm sai 3 ảnh (p = 0,021); VAL sửa 24 / làm sai 8 (p = 0,007) → cải thiện **có ý nghĩa thống kê** trên cả hai tập.
+- **Gate 3 (≥ +5 điểm T1 Top-5): CHƯA ĐẠT ngưỡng** — +4,39 (thiếu ~1–2 ảnh); điều kiện "không giảm ở famous" ĐẠT. Đề xuất: vẫn dùng LoRA làm nền cho GĐ 4 vì tốt hơn model gốc ở mọi chỉ số và trên cả tập VAL độc lập (chờ anh duyệt).
+- Ghép thêm SigLIP 2 vào LoRA chỉ +~1 điểm VAL Top-5 (`fusion_preview_lora` trong `lamdong_v5_backbone_bench.json`) → quyết định ở GĐ 4 cùng với re-rank.
+- Từ chối ảnh ngoài danh sách vẫn yếu (giữ 95% ảnh hợp lệ thì chỉ chặn ~24–32% ảnh T4) → trọng tâm GĐ 4.
 
 ### GĐ 4 — Re-rank, Hợp nhất tín hiệu, % tin cậy, Từ chối ngoài danh sách (3–4 ngày)
 

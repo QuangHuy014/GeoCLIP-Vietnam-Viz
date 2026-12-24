@@ -1,7 +1,7 @@
 # Kế hoạch V5 — Nhận diện Địa điểm Lâm Đồng bằng Kho ảnh POI & Model Nhóm Tự Train
 
 - **Ngày lập:** 24/12/2026
-- **Trạng thái:** `GĐ 0–5 XONG — Lâm Đồng chạy engine V5 trong API/UI; còn GĐ 6 (so sánh ChatGPT, báo cáo)`
+- **Trạng thái:** `GĐ 0–5 XONG; GĐ 6: báo cáo + README + kế hoạch TP.HCM xong, bộ test ChatGPT sẵn sàng — chờ nhóm chạy ChatGPT`
 - **Phạm vi:** Chỉ Lâm Đồng. TP.HCM giữ nguyên `HCMCV3Engine` (0 hồi quy) cho tới Giai đoạn 6.
 - **Bỏ:** toàn bộ hướng FB-Real (ảnh chụp màn hình Facebook / check-in).
 - **Kế thừa từ:** [`lamdong_v4_report.md`](./lamdong_v4_report.md) (số liệu sạch V4-4 là baseline).
@@ -304,6 +304,16 @@ Ai: Claude viết script/notebook; **nhóm chạy trên Colab GPU** và tải ar
 | 6.1 | Lấy 60–100 ảnh từ T1 (50% `famous` / 50% `long_tail`); hỏi ChatGPT “Ảnh này chụp ở địa điểm cụ thể nào?”; chấm khớp tên; so với Top-1/Top-5 của model nhóm | **Nhóm** chạy ChatGPT, Claude chấm & lập bảng |
 | 6.2 | Báo cáo `docs/places365/lamdong_v5_report.md` + sơ đồ cho slide bảo vệ; cập nhật `README.md` (đang mô tả bản v1) | Claude |
 | 6.3 | Lập kế hoạch áp dụng cùng pipeline cho TP.HCM | Claude |
+
+**Kết quả GĐ 6 (24/12/2026):**
+
+| Hạng mục | Kết quả |
+|---|---|
+| 6.1 Bộ test ChatGPT | `tools/eval_chatgpt_comparison.py` (`prepare` / `v5` / `score`), test `tests/test_ld_v5_6_chatgpt_compare.py` (9). 80 ảnh T1: 40 famous / 40 long_tail (long_tail: 25 landmark / 8 lưu trú / 7 cafe), 1 ảnh/POI, seed 2026. Ảnh đã xóa EXIF và đổi tên thành `Q001…Q080`, nằm ở `..\eval_images\chatgpt_compare\` cùng `chatgpt_answers.csv`, `prompts.txt`, `HUONG_DAN.md`. Đáp án: `docs/places365/lamdong_v5_chatgpt_compare_manifest.csv`. Hướng dẫn: `lamdong_v5_chatgpt_protocol.md` |
+| V5 trên 80 ảnh đó | Engine thật + OCR, chạy trên file đã làm sạch: **Top-1 72,5% · Top-5 87,5%** (famous 82,5 / 95,0; long_tail 62,5 / 80,0); 56 HIGH / 13 MEDIUM / 11 LOW; trung vị 1,6 s/ảnh → `lamdong_v5_chatgpt_compare_v5.json` |
+| 6.1 Phần ChatGPT | **Chờ nhóm** hỏi ChatGPT (80 câu A + 40 câu B), điền `chatgpt_answers.csv`, rồi chạy `score` và xem lại các dòng `needs_review` |
+| 6.2 Báo cáo | `docs/places365/lamdong_v5_report.md` (kiến trúc, dữ liệu, model, bộ chấm điểm, tích hợp, gate, giới hạn, sơ đồ slide); `README.md` viết lại theo hệ thống hiện tại |
+| 6.3 TP.HCM | `docs/places365/hcmc_v5_plan.md` (đề xuất H0–H5, gate bật V5, chờ duyệt) |
 
 ---
 

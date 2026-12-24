@@ -1,73 +1,63 @@
-# 🌍 GeoCLIP Vietnam Visualization (`GeoCLIP-Vietnam-Viz`)
+# 🌍 VivuPlan — Nhận diện Địa điểm từ Ảnh (GeoCLIP-Vietnam-Viz)
 
-> **Đồ án môn Phân tích và Trực quan hóa Dữ liệu — Trường Đại học Công nghệ Thông tin (UIT - VNU-HCM)**  
-> Ứng dụng mô hình AI **GeoCLIP (ICCV 2023)** để dự đoán vị trí địa lý (Vĩ độ Lat, Kinh độ Lon) từ một bức ảnh bất kỳ, hỗ trợ định vị địa danh và trực quan hóa bản đồ tương tác.
-
----
-
-## 📖 1. Giới thiệu Dự án
-
-Khi bạn chụp một bức ảnh phong cảnh hoặc công trình kiến trúc nhưng không bật GPS hoặc ảnh bị xóa siêu dữ liệu (EXIF), **làm sao máy tính có thể đoán được bức ảnh đó được chụp ở đâu trên Trái Đất?**
-
-Dự án này ứng dụng kiến trúc mạng nơ-ron **GeoCLIP (Contrastive Vision-Location Matching)**:
-1. **Khối Thị giác (Image Encoder)**: Sử dụng mô hình lớn **CLIP ViT-L/14** (OpenAI) để nhận diện các đặc trưng cảnh quan, màu sắc, kiến trúc trong ảnh và nén thành **Vector 512 chiều**.
-2. **Khối Không gian (Location Encoder)**: Sử dụng phép chiếu **Equal Earth** và sóng tần số đa tỉ lệ **Random Fourier Features (RFF)** để mã hóa tọa độ GPS $(Lat, Lon)$ thành **Vector 512 chiều**.
-3. **Bộ so khớp (Cosine Matcher)**: Đo góc tương đồng $(\cos \theta)$ giữa Vector Ảnh và hàng chục nghìn Vector Vị trí để tìm ra **Top-K vị trí có xác suất cao nhất**, kèm đường dẫn xem trực tiếp trên **Google Maps**.
-
-```text
- 🖼️ [Ảnh Đầu vào] ───────> ImageEncoder ───────> Vector Ảnh (1, 512) ──┐
-                                                                       ├──> Cosine Matcher ──> 📍 Top-5 GPS & Google Maps
- 📍 [Thư viện Tọa độ] ───> LocationEncoder ────> Vector GPS (M, 512) ──┘
-```
+> **Đồ án IE221 — Trường Đại học Công nghệ Thông tin (UIT - VNU-HCM)**
+> Người dùng gửi một bức ảnh (lấy trên Google / internet hoặc ảnh người khác chụp). Hệ thống trả về **Top-5 địa điểm có khả năng nhất**, kèm **% tin cậy**, **địa chỉ tiếng Việt**, tọa độ và `poi_id` khớp CSDL VivuPlan. Hiện hỗ trợ **TP. Hồ Chí Minh** và **tỉnh Lâm Đồng**.
 
 ---
 
-## 📂 2. Cấu trúc Thư mục Dự án
+## 📖 1. Hệ thống hiện tại
+
+| Vùng | Engine | Cách nhận diện | Kết quả chính |
+|---|---|---|---|
+| **Lâm Đồng** | **V5** `LamDongPOIV5Engine` | So ảnh với **kho ảnh mẫu theo POI** (3.552 ảnh / 131 POI) bằng **MegaLoc + LoRA do nhóm fine-tune**, rồi xếp hạng lại bằng bộ chấm điểm có lựa chọn "không có trong danh sách" | Trên 228 ảnh internet chưa từng thấy: **Top-5 89,9%**, Top-1 71,1%, địa điểm ít nổi tiếng Top-5 85,9%, % tin cậy khớp thực tế (ECE 0,067) |
+| **TP.HCM** | V3 `HCMCV3Engine` | GeoCLIP fine-tune + MegaLoc (VPR) + OCR biển hiệu + Places365 → snap POI | Hard-20: sai số trung vị **374 m** (GeoCLIP gốc: 4,2 km) |
+| `auto` | `MultiRegionRouter` | Tự đoán ảnh thuộc vùng nào; câu trả lời Lâm Đồng luôn do V5 | Đúng vùng **92,4%**, 0 hồi quy TP.HCM |
+
+Phiên bản đầu (v1) chỉ dự đoán tọa độ bằng GeoCLIP toàn cầu. Từ V3 hệ thống chuyển sang trả **địa điểm cụ thể**. Với Lâm Đồng, V5 bỏ cách "đoán GPS rồi lấy POI gần nhất": cách này cho Top-5 chỉ 34,7% vì thường đúng khu nhưng sai tên. V5 thay bằng nhận diện trực tiếp trong danh sách POI.
+
+### Lâm Đồng V5 — luồng xử lý
+
+```mermaid
+flowchart LR
+    A["Ảnh"] --> B["Xóa EXIF"]
+    B --> C["MegaLoc + LoRA<br/>(nhóm fine-tune)"]
+    C --> D["Tra kho ảnh POI<br/>→ Top-10 POI"]
+    B --> E["OCR biển hiệu"]
+    D & E --> F["Bộ chấm điểm<br/>+ lựa chọn 'không có trong danh sách'"]
+    F --> G["Top-5 + % tin cậy<br/>🟢 Khớp cao ≥ 60% · 🟡 Gợi ý ≥ 20% · 🟠 Không chắc chắn"]
+```
+
+Chi tiết và số liệu: [`docs/places365/lamdong_v5_report.md`](docs/places365/lamdong_v5_report.md).
+
+---
+
+## 📂 2. Cấu trúc Thư mục
 
 ```text
-GeoCLIP-Vietnam-Viz/
-├── 📘 README.md                  # Hướng dẫn chi tiết dự án (file này)
-├── 📦 DOCS_LIBRARY_USAGE.md      # Hướng dẫn đóng gói và gọi hàm thư viện cho dự án khác
-├── ⚙️ setup.py                   # Cấu hình đóng gói thư viện Python Wheel (.whl)
-├── 📋 PLAN_TEAM.md               # Kế hoạch phân công công việc 2 tuần cho nhóm
-├── 📄 requirements.txt           # Danh sách các thư viện Python phụ thuộc
-├── 📄 .gitignore                 # Cấu hình bỏ qua các file tạm / cache
-├── ⚡ demo_cli.py                 # Script chạy thử nghiệm dự đoán nhanh qua dòng lệnh
-├── 🧪 test_vietnam_full.py       # Bộ kiểm thử tự động toàn diện (Integration Tests)
-├── 🖥️ app.py                     # Giao diện Web Dashboard Streamlit & Bản đồ Folium
-│
-├── 📂 dist/                      # Thư mục chứa gói thư viện (.whl và .tar.gz)
-│   └── geoclip_vietnam-1.0.0-py3-none-any.whl
-│
-├── 📂 weights/                   # Thư mục chứa trọng số mạng nơ-ron (.pth)
-│   ├── image_encoder_mlp_weights.pth
-│   ├── location_encoder_weights.pth
-│   └── logit_scale_weights.pth
-│
-├── 📂 data/                      # Dữ liệu Tọa độ & Ảnh mẫu
-│   ├── coordinates_100K.csv     # 100,000 tọa độ phân bố toàn cầu (Chuẩn GeoCLIP)
-│   ├── vietnam_landmarks.csv    # Tọa độ các địa danh nổi tiếng Việt Nam
-│   ├── hotosm_vnm_points_of_interest_points_geojson.geojson # 84k điểm POI Việt Nam
-│   └── 📂 sample_images/        # Thư mục ảnh mẫu để kiểm thử (Kauai.png, images.jpg...)
-│
-├── 📂 src/                       # Mã nguồn mô-đun hóa chính của hệ thống
-│   ├── 📂 core/                  # [Lõi AI Core]
-│   │   ├── image_encoder.py     # Trích xuất đặc trưng thị giác (Vision Backbone)
-│   │   ├── location_encoder.py  # Mã hóa không gian đa tần số (Location Backbone)
-│   │   ├── matcher.py           # Tính Cosine Similarity & Softmax Top-K
-│   │   └── pipeline.py          # Class GeoCLIPService API tích hợp trung tâm
-│   │
-│   ├── 📂 gis/                   # [Module GIS & Đo đạc Sai số]
-│   │   ├── projections.py       # Phép chiếu bản đồ Equal Earth
-│   │   ├── rff_layers.py        # Lớp mã hóa Fourier Gaussian (RFF)
-│   │   └── distance_metrics.py  # Tính khoảng cách sai số Geodesic (km) & Acc@K
-│   │
-│   └── 📂 viz/                   # [Module Trực quan hóa]
-│       └── map_builder.py       # Dựng bản đồ tương tác Folium / Leaflet Heatmap
-│
-└── 📂 docs/                      # Sơ đồ kiến trúc & Hình ảnh tài liệu
-    └── workflow_task_1_2_cosine_matcher.png
+source/
+├── app_v2_test.py              # Giao diện Streamlit chính (TP.HCM / Lâm Đồng / auto, thẻ Top-5, bản đồ)
+├── app.py                      # Dashboard v1 (GeoCLIP toàn cầu, giữ để tham khảo)
+├── src/
+│   ├── api/                    # FastAPI: /api/v1/health, /places/recognize, /places/select
+│   ├── core/                   # Encoder (CLIP, MegaLoc, LoRA), OCR, xử lý ảnh đầu vào, hiệu chỉnh
+│   ├── retrieval/              # Engine: poi_v5_engine (LĐ V5), hcmc_v3_engine, multi_region_router,
+│   │                           #   poi_gallery_index, poi_rerank, ocr_poi_matcher, public_response ...
+│   ├── gis/                    # Phép chiếu, RFF, khoảng cách
+│   └── viz/                    # Bản đồ Folium
+├── configs/regions/            # hcmc.json, lamdong.json (chọn engine theo vùng)
+├── data/                       # Danh sách POI (lamdong_poi_master.csv, OSM, catalog), manifest kho ảnh
+├── weights/                    # lamdong_v5/ (LoRA, kho vector, bộ chấm điểm), hcmc_v3/, geoclip_*/
+├── training/                   # Script + notebook Colab (LoRA MegaLoc, GeoCLIP)
+├── tools/                      # Gom ảnh, benchmark, đánh giá, đóng gói artifact, so sánh ChatGPT
+├── tests/                      # unittest (contract API, engine, router, dữ liệu ...)
+└── docs/places365/             # Kế hoạch, báo cáo, manifest tập test, kết quả đánh giá
 ```
+
+Dữ liệu lớn nằm **ngoài repo**, trong thư mục cha:
+
+- `..\poi_gallery_cache\`: ảnh kho, embedding, cache API.
+- `..\eval_images\`: ảnh test.
+- `..\colab_bundles\`: gói gửi lên Colab.
 
 ---
 
@@ -75,129 +65,119 @@ GeoCLIP-Vietnam-Viz/
 
 | Vai trò | Phụ trách | Nhiệm vụ chính | Thư mục đảm nhận |
 | :--- | :--- | :--- | :--- |
-| **Tech Lead (Dev 1)** | Bạn | Thiết kế AI Core, Service Pipeline, Tối ưu bộ nhớ | `src/core/`, `demo_cli.py` |
-| **GIS Engineer (Dev 2)** | Thành viên 2 | Phép chiếu Equal Earth, RFF, Đánh giá sai số (km) | `src/gis/`, `data/`, `notebooks/` |
-| **Frontend UI (3 Devs)** | Thành viên 3, 4, 5 | Xây dựng Web Dashboard Streamlit & Bản đồ tương tác | `src/viz/`, `app.py` |
+| **Tech Lead (Dev 1)** | Bạn | Thiết kế AI Core, Service Pipeline, Tối ưu bộ nhớ | `src/core/`, `src/retrieval/`, `src/api/` |
+| **GIS Engineer (Dev 2)** | Thành viên 2 | Phép chiếu Equal Earth, RFF, Đánh giá sai số (km) | `src/gis/`, `data/` |
+| **Frontend UI (3 Devs)** | Thành viên 3, 4, 5 | Xây dựng Web Dashboard Streamlit & Bản đồ tương tác | `src/viz/`, `app_v2_test.py` |
 
 ---
 
-## 🚀 4. Hướng dẫn Cài đặt & Chạy cho Người mới (Quickstart)
+## 🚀 4. Cài đặt & Chạy
 
-### 🔹 Bước 1: Mở Terminal / Command Prompt
-Mở **Command Prompt (CMD)** hoặc **PowerShell** và chuyển vào thư mục dự án:
-```cmd
-cd D:\uit\ky3\lt_python\GeoCLIP-Vietnam-Viz
+> Luôn dùng Python của môi trường ảo `.venv`. Python chung của máy thiếu `torchvision`. Máy local dùng **PyTorch CPU**; việc train chạy trên Google Colab.
+
+### 4.1. Cài thư viện (máy mới)
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe -m pip install fastapi uvicorn python-multipart easyocr rapidfuzz scipy
 ```
 
-### 🔹 Bước 2: Kích hoạt Môi trường ảo (Virtual Environment)
-Nếu bạn đã có môi trường ảo `venv`:
-```cmd
-.\venv\Scripts\activate
-```
-*(Nếu chưa cài thư viện, chạy lệnh: `pip install -r requirements.txt`)*
+Trọng số trong `weights/` đã có trong repo. Model nền (MegaLoc, CLIP) được tải một lần vào cache HuggingFace. Sau đó runtime chạy **offline**.
 
----
+### 4.2. Giao diện Streamlit
 
-### 🔹 Bước 3: Chạy Thử nghiệm Dự đoán Nhanh (CLI Demo)
-
-Chạy với ảnh mẫu mặc định:
-```cmd
-python demo_cli.py
+```powershell
+$env:HF_HUB_OFFLINE="1"; $env:TRANSFORMERS_OFFLINE="1"; .\.venv\Scripts\python.exe -m streamlit run app_v2_test.py
 ```
 
-Hoặc truyền đường dẫn một bức ảnh bất kỳ của bạn:
-```cmd
-python demo_cli.py data/images.jpg
+Trình duyệt mở tại `http://localhost:8501`. Chọn vùng (TP.HCM / Lâm Đồng / auto) rồi kéo ảnh vào. Bản đồ cần mạng để tải nền OpenStreetMap; nhận diện thì không cần mạng.
+
+### 4.3. API cho Backend (`BE_Travel`)
+
+```powershell
+.\.venv\Scripts\python.exe -m src.api.server --port 8008
 ```
 
-**Kết quả hiển thị trên màn hình:**
-```text
-=================================================================
-      🌍 GEOCLIP VIETNAM VISUALIZATION - CLI PREDICTION DEMO
-=================================================================
-[+] Đang nạp mô hình và quét ảnh: Kauai.png...
-[GeoCLIPService] Reading Global GPS Gallery: coordinates_100K.csv...
-[GeoCLIPService] Loaded 94,123 Global GPS coordinates into Gallery!
-[GeoCLIPService] Pre-encoding Location Embeddings...
-[GeoCLIPService] Global Location Embeddings Ready! Matrix Shape: torch.Size([94123, 512])
+```powershell
+curl.exe -s http://127.0.0.1:8008/api/v1/health
+curl.exe -s -F "file=@anh.jpg;type=image/jpeg" -F "region_id=lamdong" -F "top_k=5" http://127.0.0.1:8008/api/v1/places/recognize
+```
 
-[+] Đang tiến hành dự đoán Top-5 vị trí địa lý...
+`region_id` nhận `auto`, `hcmc`, `lamdong` hoặc `national`; `category_filter` nhận `all`, `landmark`, `cafe` hoặc `lodging`. Nếu `.env` có đặt API key thì thêm header `-H "X-API-Key: ..."`.
 
-=================================================================
-               📍 KẾT QUẢ DỰ ĐOÁN TOP-5 VỊ TRÍ
-=================================================================
-Hạng #1: Vĩ độ =  22.197973, Kinh độ = -159.621902 | Xác suất:   7.26%
-        🔗 Google Maps: https://www.google.com/maps?q=22.197973,-159.621902
-Hạng #2: Vĩ độ =  22.178503, Kinh độ = -159.650055 | Xác suất:   7.01%
-        🔗 Google Maps: https://www.google.com/maps?q=22.178503,-159.650055
-Hạng #3: Vĩ độ =  22.175880, Kinh độ = -159.654221 | Xác suất:   6.77%
-        🔗 Google Maps: https://www.google.com/maps?q=22.175880,-159.654221
-Hạng #4: Vĩ độ =  22.175119, Kinh độ = -159.655899 | Xác suất:   6.67%
-        🔗 Google Maps: https://www.google.com/maps?q=22.175119,-159.655899
-Hạng #5: Vĩ độ =  22.150225, Kinh độ = -159.663559 | Xác suất:   5.27%
-        🔗 Google Maps: https://www.google.com/maps?q=22.150225,-159.663559
-=================================================================
-[OK] Dự đoán hoàn tất thành công!
+Contract đầy đủ: [`docs/places365/production_api_and_be_integration_guide.md`](docs/places365/production_api_and_be_integration_guide.md).
+
+Với Lâm Đồng, response có thêm các trường tùy chọn:
+
+- `confidence_level`: `HIGH` / `MEDIUM` / `LOW`
+- `confidence_label`
+- `candidates[].confidence_pct`
+
+### 4.4. Kiểm thử
+
+```powershell
+.\.venv\Scripts\python.exe -m unittest discover -s tests -p "test_*.py"
 ```
 
 ---
 
-### 🔹 Bước 4: Kiểm thử Độc lập Từng Module (Unit Tests)
-
-Bạn có thể chạy kiểm thử riêng lẻ từng module để phục vụ việc debug:
-
-* **Test Module Ảnh (`ImageEncoder`)**:
-  ```cmd
-  python src/core/image_encoder.py
-  ```
-* **Test Module So khớp Tương đồng (`CosineMatcher`)**:
-  ```cmd
-  python src/core/matcher.py
-  ```
-* **Test Dịch vụ Tổng thể (`GeoCLIPService`)**:
-  ```cmd
-  python src/core/pipeline.py
-  ```
-
----
-
-### 🔹 Bước 5: Khởi chạy Web Dashboard (Giao diện Người dùng)
-```cmd
-streamlit run app.py
-```
-*(Trình duyệt web sẽ tự động mở tại địa chỉ: `http://localhost:8501`)*
-
----
-
-## 💻 5. Cách Sử dụng `GeoCLIPService` trong Code (Dành cho Team UI)
-
-Các thành viên làm giao diện chỉ cần gọi **3 dòng code** cực kỳ đơn giản:
+## 💻 5. Gọi engine Lâm Đồng V5 trong code
 
 ```python
-from src.core.pipeline import GeoCLIPService
+from PIL import Image
+from src.retrieval.poi_v5_engine import LamDongPOIV5Engine
+from src.retrieval.region_config import load_region_config
 
-# 1. Khởi tạo Service (tự động nạp mô hình và tạo cache)
-service = GeoCLIPService()
+engine = LamDongPOIV5Engine(root_dir=".", region_config=load_region_config("lamdong", root_dir="."),
+                            enable_ocr=False)          # kiểm tra SHA-256 mọi artifact khi nạp
+res = engine.predict_pil(Image.open("anh.jpg"), top_k=5)
 
-# 2. Truyền đường dẫn ảnh hoặc đối tượng PIL.Image
-predictions = service.predict("duong_dan_anh.jpg", top_k=5)
-
-# 3. Sử dụng kết quả
-for item in predictions:
-    print(item['rank'], item['lat'], item['lon'], item['prob_percent'], item['gmaps_url'])
+print(res["confidence"]["level"], res["confidence"]["label"])     # HIGH / Khớp cao ...
+for c in res["candidates"]:
+    print(c["rank"], c["name"], c["confidence_pct"], "%", c["address"], c["poi_id"])
 ```
 
----
-
-## ❓ 6. Xử lý Sự cố Thường gặp (Troubleshooting)
-
-1. **Lỗi `ModuleNotFoundError: No module named 'src'`**:
-   * *Khắc phục*: Đảm bảo bạn đang đứng ở thư mục gốc của project (`D:\uit\ky3\lt_python\GeoCLIP-Vietnam-Viz`) khi chạy lệnh.
-2. **Lỗi font tiếng Việt trên Windows CMD (`UnicodeEncodeError: 'charmap' codec...`)**:
-   * *Khắc phục*: File mã nguồn đã tự động bật `sys.stdout.reconfigure(encoding='utf-8')`. Nếu chạy script ngoài, hãy gõ lệnh `chcp 65001` trong CMD trước khi chạy.
+Kết quả thô có trường nội bộ, như `v5_evidence`. Trước khi trả cho người dùng phải đi qua `sanitize_public_response()`; API đã làm sẵn việc này.
 
 ---
 
-## 📚 7. Tài liệu Tham khảo (References)
-* **GeoCLIP Paper**: *Vivanco et al., "GeoCLIP: Clip-Inspired Alignment between Camera Images and Geographic Locations", ICCV 2023.*
-* **OpenAI CLIP**: *Radford et al., "Learning Transferable Visual Models From Natural Language Supervision", ICML 2021.*
+## 🔁 6. Tái lập Lâm Đồng V5
+
+| Bước | Lệnh / file |
+|---|---|
+| Gom kho ảnh | `tools/collect_poi_reference_images.py search/download/clean/split/report`. SerpApi chỉ gọi mới khi truyền `--max-serpapi N`; mặc định chỉ dùng lại cache |
+| Benchmark model nền | `tools/bench_poi_retrieval.py`, `training/lamdong_v5_backbone_bench_colab.ipynb` |
+| Fine-tune LoRA (Colab T4) | `training/train_poi_retrieval.py`, `training/lamdong_v5_megaloc_lora_colab.ipynb` |
+| Bộ chấm điểm + hiệu chỉnh | `tools/cache_query_ocr.py`, `tools/eval_poi_rerank.py features/fit` |
+| Đóng gói runtime | `tools/build_poi_v5_runtime.py` → `weights/lamdong_v5/` |
+| So sánh với ChatGPT | `tools/eval_chatgpt_comparison.py prepare/v5/score` ([hướng dẫn](docs/places365/lamdong_v5_chatgpt_protocol.md)) |
+
+---
+
+## ❓ 7. Xử lý Sự cố Thường gặp
+
+1. **`ModuleNotFoundError: No module named 'src'` / `torchvision`:** chạy lệnh từ thư mục gốc `source` và dùng `.\.venv\Scripts\python.exe`.
+2. **Ứng dụng cố tải model từ mạng / chậm khi khởi động:** đặt `HF_HUB_OFFLINE=1` và `TRANSFORMERS_OFFLINE=1` như ở mục 4.2.
+3. **`V5 artifact checksum mismatch`:** file trong `weights/lamdong_v5/` bị sửa hoặc tải thiếu. Lấy lại từ git, hoặc chạy lại `tools/build_poi_v5_runtime.py`.
+4. **Lỗi font tiếng Việt trên CMD (`UnicodeEncodeError`):** gõ `chcp 65001` trước khi chạy script.
+5. **RAM:** V5 riêng ~1,9 GB; chế độ `auto` (V5 + TP.HCM V3 + gói định tuyến) ~4,9 GB.
+
+---
+
+## 📚 8. Tài liệu
+
+- Báo cáo V5 Lâm Đồng: [`docs/places365/lamdong_v5_report.md`](docs/places365/lamdong_v5_report.md); kế hoạch + số liệu từng giai đoạn: [`lamdong_v5_poi_retrieval_plan.md`](docs/places365/lamdong_v5_poi_retrieval_plan.md)
+- Kế hoạch áp dụng V5 cho TP.HCM: [`docs/places365/hcmc_v5_plan.md`](docs/places365/hcmc_v5_plan.md)
+- Bảo vệ kỹ thuật TP.HCM V3: [`docs/places365/hcmc_v3_technical_defense_guide.md`](docs/places365/hcmc_v3_technical_defense_guide.md)
+- Đóng gói thư viện v1: [`DOCS_LIBRARY_USAGE.md`](DOCS_LIBRARY_USAGE.md)
+
+**Tham khảo khoa học:**
+
+- Vivanco et al., *GeoCLIP: Clip-Inspired Alignment between Camera Images and Geographic Locations*, NeurIPS 2023.
+- Berton & Masone, *MegaLoc: One Retrieval to Place Them All*, 2025 (arXiv:2502.17237).
+- Hu et al., *LoRA: Low-Rank Adaptation of Large Language Models*, ICLR 2022.
+- Oquab et al., *DINOv2: Learning Robust Visual Features without Supervision*, 2023.
+- Radford et al., *Learning Transferable Visual Models From Natural Language Supervision* (CLIP), ICML 2021.
+- Wang et al., *Multi-Similarity Loss with General Pair Weighting for Deep Metric Learning*, CVPR 2019.
+- Guo et al., *On Calibration of Modern Neural Networks* (temperature scaling), ICML 2017.

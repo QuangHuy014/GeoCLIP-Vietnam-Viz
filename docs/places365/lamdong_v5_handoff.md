@@ -1,6 +1,6 @@
 # Bàn giao ngữ cảnh — Lâm Đồng V5 (để tiếp tục ở phiên chat mới)
 
-- **Ngày:** 24/12/2026 · **Nhánh:** `image` (chưa push) · **Repo:** `P:\CITD\HK3\Lập trình Python\DuAn\source`
+- **Ngày:** 24/12/2026 · **Nhánh:** `image` (đã push tới `90e2d46`; phần GĐ 6 chưa commit/push) · **Repo:** `P:\CITD\HK3\Lập trình Python\DuAn\source`
 - **Plan đầy đủ + số liệu từng giai đoạn:** [`lamdong_v5_poi_retrieval_plan.md`](./lamdong_v5_poi_retrieval_plan.md) (đọc file này trước)
 
 ## 1. Bài toán & hướng đã duyệt
@@ -40,12 +40,48 @@
 - Đóng gói lại artifact runtime sau khi đổi model: `tools/build_poi_v5_runtime.py`
 - Dữ liệu ngoài repo: `..\poi_gallery_cache\` (ảnh, embedding, cache API), `..\eval_images\`, `..\colab_bundles\`
 
-## 5. Việc còn lại (GĐ 6 + phần chưa làm)
+## 5. GĐ 6 (24/12/2026) và việc còn lại
 
-1. **So sánh với ChatGPT** (mục 6.1 plan): lấy 60–100 ảnh T1 (50% famous / 50% long_tail), nhóm hỏi ChatGPT "Ảnh này chụp ở địa điểm cụ thể nào?", Claude chấm khớp tên và lập bảng so với Top-1/Top-5 của V5.
-2. **Báo cáo** `docs/places365/lamdong_v5_report.md` + sơ đồ cho slide; **cập nhật `README.md`** (đang mô tả bản v1).
-3. **Kế hoạch áp dụng V5 cho TP.HCM** (mục 6.3).
-4. Còn treo nhỏ: tập T2 (ảnh đã có trong kho) chưa dựng; luật "4 gợi ý sau cùng khu vực" chưa làm; nhóm chưa duyệt `lamdong_poi_master.csv` (236 dòng `pending`, 7 dòng `needs_coordinates`); chưa push nhánh `image`.
+**Đã làm (chưa commit):**
+- `tools/eval_chatgpt_comparison.py` + `tests/test_ld_v5_6_chatgpt_compare.py` (9 test). Bộ 80 ảnh đã làm sạch (xóa EXIF, tên `Q001…`) ở `..\eval_images\chatgpt_compare\`, kèm `chatgpt_answers.csv`, `prompts.txt`, `HUONG_DAN.md`. Đáp án: `docs/places365/lamdong_v5_chatgpt_compare_manifest.csv`; hướng dẫn: `lamdong_v5_chatgpt_protocol.md`.
+- V5 trên đúng 80 ảnh đó: Top-1 72,5% · Top-5 87,5% (famous 82,5/95; long_tail 62,5/80) → `lamdong_v5_chatgpt_compare_v5.json`.
+- Báo cáo `docs/places365/lamdong_v5_report.md`; `README.md` viết lại; kế hoạch TP.HCM `docs/places365/hcmc_v5_plan.md` (chờ duyệt).
+
+**25/12/2026: ảnh người dùng "XUÂN TRƯỜNG ĐÀ LẠT" (vòng xoay ban đêm) bị sai.** Hai nguyên nhân: EasyOCR không đọc được chữ phát sáng, và nơi này chưa có trong danh sách POI. Địa điểm thật là **Vòng xoay Trại Mát (biểu tượng bông Atiso)**, thuộc Phường Xuân Trường - Đà Lạt (phường mới sau sáp nhập). Đã làm (chưa commit):
+- **Gợi ý khu vực từ OCR:** `src/retrieval/poi_v5_engine.py` đọc `configs/regions/lamdong.json`:
+  - `area_hints`: Phường Xuân Trường - Đà Lạt (lấy tâm phường theo OSM relation 17012710, bán kính 10 km; tên khác: xuan truong, trai mat, cau dat…).
+  - Các huyện lấy từ `admin_units` (bỏ TP. Đà Lạt).
+  - Kết quả: POI trong khu vực được xếp lên trước; POI của khu vực chưa khớp ảnh được thêm vào nhưng không có %; API có thêm trường `area_hint` (string, tùy chọn).
+  - Test: `tests/test_ld_v5_7_area_hint_and_new_poi.py`.
+- **POI mới `curated_vong_xoay_trai_mat`** "Vòng xoay Trại Mát (Bông Atiso)":
+  - Tọa độ lấy từ OSM way 473771561 "Bùng binh Trại Mát" (11.946736, 108.491355).
+  - Ảnh mẫu: dùng 1 lượt SerpApi (tháng 12/2026 còn 19 lượt). Trong 38 ứng viên chỉ tải được 15 ảnh, và cả 15 đều không phải vòng xoay nên đã loại (`manual_review_not_this_place`). Ảnh đúng được lấy lại từ cache của chính lượt đó (ảnh gốc, hoặc thumbnail Google khi Facebook chặn tải), xem bằng mắt rồi giữ **10 ảnh**: 2 ảnh phối cảnh (render) ngày/đêm, 1 ảnh bông Atiso ở công trường. Các ảnh này nằm ở `..\eval_images\lamdong_reference_inbox\vong_xoay_trai_mat\` (nguồn từng ảnh ghi trong `_sources.csv`), được nạp bằng `ingest-inbox`.
+  - Ảnh Atiso kính của Quảng trường Lâm Viên đã bị loại khỏi kho để không làm nhầm hai địa điểm.
+  - Trạng thái: `supported_needs_photos` (10 < 15 ảnh). Số POI được hỗ trợ: 133.
+- **Runtime dựng lại:** 3.562 ảnh / 132 POI. Bản cũ sao lưu ở `..\backups\weights_lamdong_v5_before_trai_mat_20261225\`.
+  - Đo lại: T1 vẫn **71,05 / 89,91**; VAL 65,98 / 83,76 (không đổi so với trước khi thêm POI).
+  - Ảnh của anh: **Top-1 = Vòng xoay Trại Mát**, nhưng chỉ 8% → nhãn LOW. Cần thêm ảnh thật (nhất là ban đêm) để tăng %.
+- **Bộ gom ảnh có thêm chế độ theo từng POI:** `--poi-ids`, `ingest-inbox` (đọc `_sources.csv`), `assign-gallery`. Chế độ này không chia lại tập và không đánh số lại T1.
+- **Không** đưa chính ảnh người dùng vào kho: giữ ảnh đó để kiểm tra.
+- **Máy:** khi chạy nhiều app Streamlit cùng lúc, máy hết bộ nhớ và CLIP crash khi nạp (đó là lý do 3 file test segfault). Đã tắt 3 app Streamlit (theo yêu cầu của anh) rồi chạy lại.
+
+**25/12/2026 (tiếp): kiểm tra 33 ảnh `imagelamdong/`.** Kết quả từng ảnh ở `docs/places365/imagelamdong_v5_check_20261225.csv`; còn 17 ảnh chưa có nhãn, chờ anh điền. Đã sửa (chưa commit):
+- **OCR khớp tên viết liền, gần đúng** (`compact_ocr_matches` trong `poi_v5_engine.py`, chỉ áp dụng cho V5, không đụng `OCRPOIMatcher` dùng chung với TP.HCM):
+  - Khớp được "LANGBIANG" và "Langeiang" ≈ Núi Lang Biang. Cách làm: bỏ chữ chỉ loại hình ở đầu/cuối tên (núi, thác, hồ… / hotel, cafe, đà lạt…), cần ≥ 7 chữ cái, `fuzz.ratio` ≥ 85.
+  - Đo lại: T1 không đổi; VAL có 4 ảnh thay đổi và cả 4 đều đúng; T4 không có ảnh nào bị khớp nhầm.
+- **POI mới `curated_cap_treo_da_lat`** "Cáp treo Đà Lạt (Đồi Robin)":
+  - Tọa độ lấy từ OSM node 357447237; xếp loại famous.
+  - Ảnh từ Openverse + Wikimedia (miễn phí): giữ 24 ảnh có thấy cabin/cáp/trụ/nhà ga. Loại 35 ảnh chỉ là cảnh nhìn từ cáp treo (`manual_review_view_not_poi`), vì những ảnh đó sẽ làm nhầm với mọi ảnh rừng thông và với máng trượt Datanla.
+- **Runtime:** 3.586 ảnh / 133 POI; danh sách hỗ trợ 134 POI. Bản sao lưu ở `..\backups\weights_lamdong_v5_before_cap_treo_20261225\`.
+- **Kết quả trên 33 ảnh:** Lang Biang từ sai → **#1 71% HIGH**; Cáp treo từ sai → **#1 84% HIGH**.
+- **Chưa sửa:**
+  - Ảnh đêm Nhà thờ Con Gà bị nhận nhầm là Ga Đa Thọ 61% HIGH. Kho thiếu ảnh đêm; cần thêm ảnh đêm cho các địa danh lớn.
+  - Hoa Đỏ Homestay mới có 5 ảnh (cần ≥ 10).
+
+**Còn lại:**
+1. **Nhóm hỏi ChatGPT** theo `HUONG_DAN.md` (80 câu A + 40 câu B, mỗi ảnh một chat mới), điền `chatgpt_answers.csv` → `.\.venv\Scripts\python.exe tools\eval_chatgpt_comparison.py score` → xem lại dòng `needs_review` trong `docs/places365/lamdong_v5_chatgpt_review.csv` (điền `override_rank`) → chạy lại `score` → dán bảng vào mục 9 của báo cáo (giữa `CHATGPT_RESULTS_START/END`).
+2. Duyệt kế hoạch TP.HCM (3 quyết định ở mục 7 của `hcmc_v5_plan.md`; SerpApi tháng 1/2027).
+3. Còn treo nhỏ: tập T2 chưa dựng; luật "4 gợi ý sau cùng khu vực" chưa làm; nhóm chưa duyệt `lamdong_poi_master.csv` (7 dòng `needs_coordinates`).
 
 ## 6. Lưu ý kỹ thuật
 

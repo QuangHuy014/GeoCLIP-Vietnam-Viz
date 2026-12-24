@@ -398,7 +398,7 @@ def main() -> None:
     if v3_hcmc_ready:
         mode_options.append("🏙️ TP. Hồ Chí Minh (HCMC Unified V3)")
     if v3_lamdong_ready:
-        mode_options.append("🌲 Tỉnh Lâm Đồng (Đà Lạt – Bảo Lộc – QL20 V3)")
+        mode_options.append("🌲 Tỉnh Lâm Đồng (Đà Lạt – Bảo Lộc – QL20 " + ("V5)" if _region_uses_v5("lamdong") else "V3)"))
     if v3_hcmc_ready and v3_lamdong_ready:
         mode_options.append("🌐 Tự động Đa khu vực (Auto: TP.HCM ↔ Lâm Đồng)")
     if hcmc_ready:
@@ -463,7 +463,7 @@ def main() -> None:
         if v3_hcmc_ready:
             ready_tags.append("**TP.HCM V3**")
         if v3_lamdong_ready:
-            ready_tags.append("**Lâm Đồng V3**")
+            ready_tags.append("**Lâm Đồng V5** (kho ảnh POI + LoRA nhóm train)" if _region_uses_v5("lamdong") else "**Lâm Đồng V3**")
         if ready_tags:
             st.success("Sẵn sàng: " + " + ".join(ready_tags))
         elif hcmc_ready:

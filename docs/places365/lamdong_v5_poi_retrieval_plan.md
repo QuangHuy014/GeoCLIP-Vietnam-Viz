@@ -1,7 +1,7 @@
 # Kế hoạch V5 — Nhận diện Địa điểm Lâm Đồng bằng Kho ảnh POI & Model Nhóm Tự Train
 
 - **Ngày lập:** 24/12/2026
-- **Trạng thái:** `GĐ 0–3 XONG — Gate 3: +4,39 điểm (thiếu 0,6 so với ngưỡng +5) nhưng có ý nghĩa thống kê — chờ anh duyệt dùng LoRA cho GĐ 4`
+- **Trạng thái:** `GĐ 0–4 XONG phần đo — chờ anh chọn cách xử lý ảnh độ tin cậy thấp trước GĐ 5`
 - **Phạm vi:** Chỉ Lâm Đồng. TP.HCM giữ nguyên `HCMCV3Engine` (0 hồi quy) cho tới Giai đoạn 6.
 - **Bỏ:** toàn bộ hướng FB-Real (ảnh chụp màn hình Facebook / check-in).
 - **Kế thừa từ:** [`lamdong_v4_report.md`](./lamdong_v4_report.md) (số liệu sạch V4-4 là baseline).
@@ -241,6 +241,34 @@ Ai: Claude viết script/notebook; **nhóm chạy trên Colab GPU** và tải ar
 | 4.5 | Luật đa dạng Top-5: không trùng POI/chi nhánh; 4 vị trí còn lại ưu tiên cùng khu vực hoặc cùng loại cảnh | trong engine |
 
 **Gate 4:** đạt các chỉ tiêu ở mục 5 trên T1/T2/T4 (trừ độ trễ & HCMC đo ở GĐ 5).
+
+**Kết quả GĐ 4 (24/12/2026)** — `src/retrieval/poi_rerank.py`, `tools/eval_poi_rerank.py`, `tools/cache_query_ocr.py`, test `tests/test_ld_v5_4_rerank.py` (7); báo cáo `docs/places365/lamdong_v5_rerank_report.json`, model `weights/lamdong_v5/poi_reranker.json`.
+
+- **Thiết kế:** Top-10 POI từ MegaLoc+LoRA → đặc trưng (vote share, s_max, mean3, khoảng cách tới #1, hạng, **độ tương đồng chuẩn hóa theo POI**, SIFT+RANSAC inliers, OCR khớp tên) → **một mô hình softmax có lựa chọn "không thuộc danh sách"** cho ra cùng lúc thứ hạng mới, % tin cậy và quyết định từ chối. Train trên VAL + nửa T4 (theo POI), nhiệt độ hiệu chỉnh bằng 5-fold out-of-fold (nhóm theo POI), ngưỡng chọn ở phía train; T1 + nửa T4 còn lại chỉ chấm 1 lần.
+- **Thay đổi so với plan:** dùng **SIFT + RANSAC (OpenCV)** thay LightGlue để đo trước trên CPU, không cần tải trọng số. Kết quả: hình học gần như **không giúp** (+0~0,9 điểm Top-5, Top-1 không tăng) vì đa số POI là cảnh thiên nhiên và ảnh web khác góc nhiều → **không lưu đặc trưng cục bộ (~100–250 MB) và không cài LightGlue**. OCR chỉ đọc được tên POI ở 21/616 ảnh (17 đúng) → đóng góp nhỏ, giữ lại vì có ích cho cafe/khách sạn có biển hiệu.
+
+| T1 (n = 228) + T4-test (n = 109) | Không học (vote) | **Bộ chấm điểm học (chọn: `all`)** | Chỉ tiêu cuối |
+|---|---|---|---|
+| Top-1 | 70,18 | 70,18 | ≥ 70 ✅ |
+| Top-5 | 89,04 | **89,91** (205/228) | ≥ 90 — thiếu 1 ảnh |
+| famous / long_tail Top-5 | 95,0 / 84,38 | 95,0 / **85,94** | long_tail ≥ 85 ✅ |
+| cafe / lưu trú Top-5 | 100 / 85,7 | 100 / 85,7 | |
+| ECE (% tin cậy Top-1) | 0,076 | **0,061** | ≤ 0,08 ✅ |
+| AUROC trong vs ngoài danh sách | 0,81 | 0,84 | |
+| Chặn ảnh ngoài danh sách khi chặn nhầm ≤ 5% | 10% | ~12% | ≥ 80% ❌ |
+
+- **% tin cậy đã khớp thực tế** (T1): nhóm báo 0,90 → đúng 95%; 0,71 → 72%; 0,49 → 63%; 0,28 → 25%; 0,13 → 20%.
+- **Từ chối ảnh ngoài danh sách là giới hạn thật:** ảnh T4 là POI Lâm Đồng khác (cùng phong cảnh) nên rất giống ảnh hợp lệ. Đường đánh đổi theo ngưỡng % tin cậy Top-1:
+
+| Ngưỡng | T1 bị gắn "không chắc" | T4 bị gắn "không chắc" | T1 còn lại: Top-5 / Top-1 |
+|---|---|---|---|
+| 0,10 | 2,2% | 10,1% | 91,0 / 71,7 |
+| 0,20 | 11,0% | 49,5% | 92,6 / 76,4 |
+| 0,30 | 19,3% | 70,6% | 95,7 / 82,1 |
+| 0,40 | 23,2% | 83,5% | 96,6 / 84,6 |
+
+- **Đề xuất (chờ anh chọn):** không chặn cứng mà **gắn nhãn 3 mức** — ≥ 0,6 "Khớp cao"; 0,2–0,6 "Gợi ý, hãy chọn đúng địa điểm"; < 0,2 "Không chắc chắn — có thể địa điểm chưa có trong hệ thống" (vẫn hiện 5 gợi ý). Ngưỡng 0,2 gắn cảnh báo cho ~50% ảnh ngoài danh sách nhưng chỉ ~11% ảnh hợp lệ.
+- **Chưa làm:** luật đa dạng Top-5 (4.5) — 5 kết quả đã là 5 POI khác nhau; chưa ưu tiên "cùng khu vực" cho 4 vị trí sau. T2 (ảnh đã có trong kho) chưa dựng.
 
 ### GĐ 5 — Tích hợp API/UI & Gỡ module cũ khỏi Lâm Đồng (2–3 ngày)
 

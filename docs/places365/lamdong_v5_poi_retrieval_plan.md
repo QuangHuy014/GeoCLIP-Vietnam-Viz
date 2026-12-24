@@ -1,7 +1,7 @@
 # Kế hoạch V5 — Nhận diện Địa điểm Lâm Đồng bằng Kho ảnh POI & Model Nhóm Tự Train
 
 - **Ngày lập:** 24/12/2026
-- **Trạng thái:** `GĐ 0 XONG — GĐ 1 XONG (Gate 1 ĐẠT) — GĐ 2: Gate 2 ĐẠT với CLIP/MegaLoc, chờ chạy DINOv2/SigLIP 2 trên Colab`
+- **Trạng thái:** `GĐ 0–2 XONG (Gate 1, Gate 2 ĐẠT) — chờ anh duyệt nền cho GĐ 3`
 - **Phạm vi:** Chỉ Lâm Đồng. TP.HCM giữ nguyên `HCMCV3Engine` (0 hồi quy) cho tới Giai đoạn 6.
 - **Bỏ:** toàn bộ hướng FB-Real (ảnh chụp màn hình Facebook / check-in).
 - **Kế thừa từ:** [`lamdong_v4_report.md`](./lamdong_v4_report.md) (số liệu sạch V4-4 là baseline).
@@ -167,7 +167,24 @@ Mỗi ảnh test có `fame_tier` của POI: `famous` (địa danh nổi tiếng)
 
 - **Gate 2 ĐẠT** ngay với model chưa fine-tune (Top-5 ≥ 75%, Recall@20 ≥ 90%). VAL (ảnh cùng nguồn Openverse/Wikimedia cũ hơn) khó hơn T1: MegaLoc VAL Top-1 59%, Top-5 79%.
 - Điểm yếu còn lại: nhóm `long_tail` (Top-5 ~78–80%) và khả năng từ chối ảnh ngoài danh sách (giữ 95% ảnh hợp lệ thì mới chặn được ~22% ảnh T4 với CLIP) → mục tiêu của GĐ 3 (fine-tune) và GĐ 4 (re-rank + từ chối).
-- **Còn lại của GĐ 2:** chạy DINOv2 (base/large) và SigLIP 2 (base/so400m) trên Colab GPU — notebook `training/lamdong_v5_backbone_bench_colab.ipynb`, bundle `..\colab_bundles\lamdong_v5_bench.zip` (401 MB, 4.379 ảnh) → chọn nền cho GĐ 3.
+- **Colab (24/12/2026, T4):** `training/lamdong_v5_backbone_bench_colab.ipynb` đã chạy xong, gộp bằng `bench_poi_retrieval.py merge`.
+
+| Model nền (zero-shot, gộp chọn trên VAL) | VAL Top-1 | VAL Top-5 | T1 Top-1 | T1 Top-5 | T1 Top-20 | long_tail Top-5 | AUROC | ms/ảnh |
+|---|---|---|---|---|---|---|---|---|
+| **MegaLoc** (`max`) | **59,0** | **79,1** | 65,8 | 84,7 | 92,1 | 78,1 | **0,82** | 473 (CPU) |
+| SigLIP 2 so400m (`knn_vote`) | 55,7 | 78,1 | 62,7 | 86,8 | 93,0 | 79,7 | 0,59 | 58 (T4) |
+| DINOv2-L + TTA (`mean3`) | 55,7 | 76,8 | 68,9 | 84,7 | 93,0 | 76,6 | 0,73 | 33 (T4) |
+| DINOv2-L (`mean3`) | 56,7 | 76,3 | 68,4 | 85,5 | 92,5 | 77,3 | 0,73 | 16 (T4) |
+| SigLIP 2 base (`mean3`) | 52,8 | 76,0 | 65,4 | 84,7 | 93,4 | 75,8 | 0,69 | 8 (T4) |
+| DINOv2-B (`mean3`) | 54,9 | 75,8 | 68,4 | 85,5 | 93,4 | 77,3 | 0,72 | 10 (T4) |
+| CLIP ViT-L/14 (`mean3`) | 49,5 | 72,4 | 63,2 | 83,3 | 91,7 | 74,2 | 0,71 | ~900 (CPU) |
+| *Ghép MegaLoc ⊕ SigLIP 2 so400m ⊕ CLIP (0,5/0,25/0,25, `mean3`)* | *65,0* | *82,2* | *71,5* | *86,4* | *94,3* | *78,9* | *0,82* | — |
+| *Ghép MegaLoc ⊕ SigLIP 2 base (0,5/0,5, `mean3`)* | *62,9* | *80,7* | *72,8* | *86,4* | *93,0* | *78,9* | *0,80* | — |
+
+- Trên T1 các model chênh nhau trong khoảng ±4 điểm — với n = 228 (1 ảnh = 0,44 điểm) chưa đủ khẳng định model nào hơn. VAL (n = 388, ảnh Openverse/Wikimedia khác nguồn với ảnh web) tách bạch hơn và là ước lượng thận trọng hơn: **MegaLoc tốt nhất cả về Top-1 lẫn khả năng từ chối ảnh lạ.**
+- T1 dễ hơn VAL vì ảnh T1 và phần lớn gallery cùng đến từ kết quả Google Images (khác ảnh, cùng kiểu nguồn) — đúng với nghiệp vụ "ảnh trên Google", nhưng khi bảo vệ cần nêu cả số VAL.
+- Ghép mô tả giúp thêm ~+3 điểm VAL Top-5 / +6 điểm VAL Top-1 — chi tiết `fusion_preview` trong `docs/places365/lamdong_v5_backbone_bench.json`.
+- **Đề xuất cho GĐ 3 (chờ anh duyệt):** fine-tune **MegaLoc** bằng LoRA trên Colab (tái dùng `src/core/megaloc_lora.py` / `training/train_v3_lora_vpr.py` sẵn có), giữ **SigLIP 2 base** zero-shot làm mô tả thứ hai để ghép ở GĐ 4 (nhẹ, gần bằng so400m khi ghép).
 
 ### GĐ 3 — Fine-tune Place Encoder trên Colab (3–4 ngày)
 

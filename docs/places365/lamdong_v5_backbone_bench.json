@@ -587,6 +587,1481 @@
         "recall@5": 84.65,
         "recall@20": 92.11
       }
+    },
+    "dinov2_vitb14": {
+      "backbone": "dinov2_vitb14",
+      "tta_flip": false,
+      "sizes": {
+        "gallery_photos": 3552,
+        "gallery_pois": 131,
+        "val": 388,
+        "t1": 228,
+        "t4": 211
+      },
+      "embed_ms_per_image": 9.7,
+      "aggregations": {
+        "max": {
+          "t1": {
+            "all": {
+              "count": 228,
+              "recall@1": 63.6,
+              "recall@5": 84.65,
+              "recall@20": 94.3
+            },
+            "by_fame_tier": {
+              "famous": {
+                "count": 100,
+                "recall@1": 71.0,
+                "recall@5": 94.0,
+                "recall@20": 97.0
+              },
+              "long_tail": {
+                "count": 128,
+                "recall@1": 57.81,
+                "recall@5": 77.34,
+                "recall@20": 92.19
+              }
+            },
+            "by_group": {
+              "landmark": {
+                "count": 176,
+                "recall@1": 60.23,
+                "recall@5": 85.23,
+                "recall@20": 93.75
+              },
+              "cafe": {
+                "count": 24,
+                "recall@1": 83.33,
+                "recall@5": 87.5,
+                "recall@20": 100.0
+              },
+              "lodging": {
+                "count": 28,
+                "recall@1": 67.86,
+                "recall@5": 78.57,
+                "recall@20": 92.86
+              }
+            }
+          },
+          "val": {
+            "all": {
+              "count": 388,
+              "recall@1": 51.55,
+              "recall@5": 74.74,
+              "recall@20": 89.18
+            },
+            "by_fame_tier": {
+              "famous": {
+                "count": 217,
+                "recall@1": 59.45,
+                "recall@5": 82.03,
+                "recall@20": 91.24
+              },
+              "long_tail": {
+                "count": 171,
+                "recall@1": 41.52,
+                "recall@5": 65.5,
+                "recall@20": 86.55
+              }
+            },
+            "by_group": {
+              "landmark": {
+                "count": 314,
+                "recall@1": 50.96,
+                "recall@5": 75.16,
+                "recall@20": 88.85
+              },
+              "cafe": {
+                "count": 29,
+                "recall@1": 34.48,
+                "recall@5": 55.17,
+                "recall@20": 82.76
+              },
+              "lodging": {
+                "count": 45,
+                "recall@1": 66.67,
+                "recall@5": 84.44,
+                "recall@20": 95.56
+              }
+            }
+          },
+          "open_set": {
+            "t4_count": 211,
+            "auroc_top1_score": 0.7313,
+            "t4_rejected_at_95pct_t1_accept": 17.54
+          }
+        },
+        "mean3": {
+          "t1": {
+            "all": {
+              "count": 228,
+              "recall@1": 68.42,
+              "recall@5": 85.53,
+              "recall@20": 93.42
+            },
+            "by_fame_tier": {
+              "famous": {
+                "count": 100,
+                "recall@1": 85.0,
+                "recall@5": 96.0,
+                "recall@20": 97.0
+              },
+              "long_tail": {
+                "count": 128,
+                "recall@1": 55.47,
+                "recall@5": 77.34,
+                "recall@20": 90.62
+              }
+            },
+            "by_group": {
+              "landmark": {
+                "count": 176,
+                "recall@1": 68.18,
+                "recall@5": 85.8,
+                "recall@20": 92.61
+              },
+              "cafe": {
+                "count": 24,
+                "recall@1": 70.83,
+                "recall@5": 87.5,
+                "recall@20": 100.0
+              },
+              "lodging": {
+                "count": 28,
+                "recall@1": 67.86,
+                "recall@5": 82.14,
+                "recall@20": 92.86
+              }
+            }
+          },
+          "val": {
+            "all": {
+              "count": 388,
+              "recall@1": 54.9,
+              "recall@5": 75.77,
+              "recall@20": 89.18
+            },
+            "by_fame_tier": {
+              "famous": {
+                "count": 217,
+                "recall@1": 66.36,
+                "recall@5": 83.41,
+                "recall@20": 91.24
+              },
+              "long_tail": {
+                "count": 171,
+                "recall@1": 40.35,
+                "recall@5": 66.08,
+                "recall@20": 86.55
+              }
+            },
+            "by_group": {
+              "landmark": {
+                "count": 314,
+                "recall@1": 56.05,
+                "recall@5": 76.11,
+                "recall@20": 87.9
+              },
+              "cafe": {
+                "count": 29,
+                "recall@1": 34.48,
+                "recall@5": 62.07,
+                "recall@20": 89.66
+              },
+              "lodging": {
+                "count": 45,
+                "recall@1": 60.0,
+                "recall@5": 82.22,
+                "recall@20": 97.78
+              }
+            }
+          },
+          "open_set": {
+            "t4_count": 211,
+            "auroc_top1_score": 0.7219,
+            "t4_rejected_at_95pct_t1_accept": 20.85
+          }
+        },
+        "knn_vote": {
+          "t1": {
+            "all": {
+              "count": 228,
+              "recall@1": 64.91,
+              "recall@5": 85.96,
+              "recall@20": 92.54
+            },
+            "by_fame_tier": {
+              "famous": {
+                "count": 100,
+                "recall@1": 78.0,
+                "recall@5": 97.0,
+                "recall@20": 97.0
+              },
+              "long_tail": {
+                "count": 128,
+                "recall@1": 54.69,
+                "recall@5": 77.34,
+                "recall@20": 89.06
+              }
+            },
+            "by_group": {
+              "landmark": {
+                "count": 176,
+                "recall@1": 63.07,
+                "recall@5": 86.93,
+                "recall@20": 92.61
+              },
+              "cafe": {
+                "count": 24,
+                "recall@1": 75.0,
+                "recall@5": 87.5,
+                "recall@20": 91.67
+              },
+              "lodging": {
+                "count": 28,
+                "recall@1": 67.86,
+                "recall@5": 78.57,
+                "recall@20": 92.86
+              }
+            }
+          },
+          "val": {
+            "all": {
+              "count": 388,
+              "recall@1": 53.35,
+              "recall@5": 74.48,
+              "recall@20": 87.63
+            },
+            "by_fame_tier": {
+              "famous": {
+                "count": 217,
+                "recall@1": 61.75,
+                "recall@5": 82.03,
+                "recall@20": 91.71
+              },
+              "long_tail": {
+                "count": 171,
+                "recall@1": 42.69,
+                "recall@5": 64.91,
+                "recall@20": 82.46
+              }
+            },
+            "by_group": {
+              "landmark": {
+                "count": 314,
+                "recall@1": 52.87,
+                "recall@5": 75.16,
+                "recall@20": 87.58
+              },
+              "cafe": {
+                "count": 29,
+                "recall@1": 37.93,
+                "recall@5": 55.17,
+                "recall@20": 79.31
+              },
+              "lodging": {
+                "count": 45,
+                "recall@1": 66.67,
+                "recall@5": 82.22,
+                "recall@20": 93.33
+              }
+            }
+          },
+          "open_set": {
+            "t4_count": 211,
+            "auroc_top1_score": 0.5303,
+            "t4_rejected_at_95pct_t1_accept": 5.21
+          }
+        }
+      },
+      "best_aggregation_by_val": "mean3",
+      "headline_t1": {
+        "count": 228,
+        "recall@1": 68.42,
+        "recall@5": 85.53,
+        "recall@20": 93.42
+      },
+      "ran_on": "colab"
+    },
+    "dinov2_vitl14": {
+      "backbone": "dinov2_vitl14",
+      "tta_flip": false,
+      "sizes": {
+        "gallery_photos": 3552,
+        "gallery_pois": 131,
+        "val": 388,
+        "t1": 228,
+        "t4": 211
+      },
+      "embed_ms_per_image": 15.9,
+      "aggregations": {
+        "max": {
+          "t1": {
+            "all": {
+              "count": 228,
+              "recall@1": 64.47,
+              "recall@5": 85.09,
+              "recall@20": 93.42
+            },
+            "by_fame_tier": {
+              "famous": {
+                "count": 100,
+                "recall@1": 70.0,
+                "recall@5": 95.0,
+                "recall@20": 97.0
+              },
+              "long_tail": {
+                "count": 128,
+                "recall@1": 60.16,
+                "recall@5": 77.34,
+                "recall@20": 90.62
+              }
+            },
+            "by_group": {
+              "landmark": {
+                "count": 176,
+                "recall@1": 61.93,
+                "recall@5": 85.8,
+                "recall@20": 92.61
+              },
+              "cafe": {
+                "count": 24,
+                "recall@1": 79.17,
+                "recall@5": 87.5,
+                "recall@20": 100.0
+              },
+              "lodging": {
+                "count": 28,
+                "recall@1": 67.86,
+                "recall@5": 78.57,
+                "recall@20": 92.86
+              }
+            }
+          },
+          "val": {
+            "all": {
+              "count": 388,
+              "recall@1": 52.58,
+              "recall@5": 75.77,
+              "recall@20": 88.92
+            },
+            "by_fame_tier": {
+              "famous": {
+                "count": 217,
+                "recall@1": 60.37,
+                "recall@5": 82.49,
+                "recall@20": 92.17
+              },
+              "long_tail": {
+                "count": 171,
+                "recall@1": 42.69,
+                "recall@5": 67.25,
+                "recall@20": 84.8
+              }
+            },
+            "by_group": {
+              "landmark": {
+                "count": 314,
+                "recall@1": 51.59,
+                "recall@5": 75.16,
+                "recall@20": 88.22
+              },
+              "cafe": {
+                "count": 29,
+                "recall@1": 41.38,
+                "recall@5": 58.62,
+                "recall@20": 82.76
+              },
+              "lodging": {
+                "count": 45,
+                "recall@1": 66.67,
+                "recall@5": 91.11,
+                "recall@20": 97.78
+              }
+            }
+          },
+          "open_set": {
+            "t4_count": 211,
+            "auroc_top1_score": 0.7373,
+            "t4_rejected_at_95pct_t1_accept": 15.17
+          }
+        },
+        "mean3": {
+          "t1": {
+            "all": {
+              "count": 228,
+              "recall@1": 68.42,
+              "recall@5": 85.53,
+              "recall@20": 92.54
+            },
+            "by_fame_tier": {
+              "famous": {
+                "count": 100,
+                "recall@1": 86.0,
+                "recall@5": 96.0,
+                "recall@20": 97.0
+              },
+              "long_tail": {
+                "count": 128,
+                "recall@1": 54.69,
+                "recall@5": 77.34,
+                "recall@20": 89.06
+              }
+            },
+            "by_group": {
+              "landmark": {
+                "count": 176,
+                "recall@1": 68.18,
+                "recall@5": 85.23,
+                "recall@20": 91.48
+              },
+              "cafe": {
+                "count": 24,
+                "recall@1": 70.83,
+                "recall@5": 87.5,
+                "recall@20": 100.0
+              },
+              "lodging": {
+                "count": 28,
+                "recall@1": 67.86,
+                "recall@5": 85.71,
+                "recall@20": 92.86
+              }
+            }
+          },
+          "val": {
+            "all": {
+              "count": 388,
+              "recall@1": 56.7,
+              "recall@5": 76.29,
+              "recall@20": 89.43
+            },
+            "by_fame_tier": {
+              "famous": {
+                "count": 217,
+                "recall@1": 67.74,
+                "recall@5": 82.95,
+                "recall@20": 93.09
+              },
+              "long_tail": {
+                "count": 171,
+                "recall@1": 42.69,
+                "recall@5": 67.84,
+                "recall@20": 84.8
+              }
+            },
+            "by_group": {
+              "landmark": {
+                "count": 314,
+                "recall@1": 57.01,
+                "recall@5": 76.11,
+                "recall@20": 88.85
+              },
+              "cafe": {
+                "count": 29,
+                "recall@1": 41.38,
+                "recall@5": 65.52,
+                "recall@20": 82.76
+              },
+              "lodging": {
+                "count": 45,
+                "recall@1": 64.44,
+                "recall@5": 84.44,
+                "recall@20": 97.78
+              }
+            }
+          },
+          "open_set": {
+            "t4_count": 211,
+            "auroc_top1_score": 0.7311,
+            "t4_rejected_at_95pct_t1_accept": 21.33
+          }
+        },
+        "knn_vote": {
+          "t1": {
+            "all": {
+              "count": 228,
+              "recall@1": 67.98,
+              "recall@5": 85.53,
+              "recall@20": 92.11
+            },
+            "by_fame_tier": {
+              "famous": {
+                "count": 100,
+                "recall@1": 80.0,
+                "recall@5": 97.0,
+                "recall@20": 97.0
+              },
+              "long_tail": {
+                "count": 128,
+                "recall@1": 58.59,
+                "recall@5": 76.56,
+                "recall@20": 88.28
+              }
+            },
+            "by_group": {
+              "landmark": {
+                "count": 176,
+                "recall@1": 67.05,
+                "recall@5": 86.36,
+                "recall@20": 92.05
+              },
+              "cafe": {
+                "count": 24,
+                "recall@1": 75.0,
+                "recall@5": 87.5,
+                "recall@20": 91.67
+              },
+              "lodging": {
+                "count": 28,
+                "recall@1": 67.86,
+                "recall@5": 78.57,
+                "recall@20": 92.86
+              }
+            }
+          },
+          "val": {
+            "all": {
+              "count": 388,
+              "recall@1": 54.9,
+              "recall@5": 76.29,
+              "recall@20": 86.34
+            },
+            "by_fame_tier": {
+              "famous": {
+                "count": 217,
+                "recall@1": 63.13,
+                "recall@5": 83.41,
+                "recall@20": 91.24
+              },
+              "long_tail": {
+                "count": 171,
+                "recall@1": 44.44,
+                "recall@5": 67.25,
+                "recall@20": 80.12
+              }
+            },
+            "by_group": {
+              "landmark": {
+                "count": 314,
+                "recall@1": 54.14,
+                "recall@5": 75.8,
+                "recall@20": 85.35
+              },
+              "cafe": {
+                "count": 29,
+                "recall@1": 41.38,
+                "recall@5": 62.07,
+                "recall@20": 79.31
+              },
+              "lodging": {
+                "count": 45,
+                "recall@1": 68.89,
+                "recall@5": 88.89,
+                "recall@20": 97.78
+              }
+            }
+          },
+          "open_set": {
+            "t4_count": 211,
+            "auroc_top1_score": 0.5356,
+            "t4_rejected_at_95pct_t1_accept": 8.53
+          }
+        }
+      },
+      "best_aggregation_by_val": "mean3",
+      "headline_t1": {
+        "count": 228,
+        "recall@1": 68.42,
+        "recall@5": 85.53,
+        "recall@20": 92.54
+      },
+      "ran_on": "colab"
+    },
+    "siglip2_b16": {
+      "backbone": "siglip2_b16",
+      "tta_flip": false,
+      "sizes": {
+        "gallery_photos": 3552,
+        "gallery_pois": 131,
+        "val": 388,
+        "t1": 228,
+        "t4": 211
+      },
+      "embed_ms_per_image": 8.3,
+      "aggregations": {
+        "max": {
+          "t1": {
+            "all": {
+              "count": 228,
+              "recall@1": 64.04,
+              "recall@5": 85.53,
+              "recall@20": 93.86
+            },
+            "by_fame_tier": {
+              "famous": {
+                "count": 100,
+                "recall@1": 71.0,
+                "recall@5": 94.0,
+                "recall@20": 99.0
+              },
+              "long_tail": {
+                "count": 128,
+                "recall@1": 58.59,
+                "recall@5": 78.91,
+                "recall@20": 89.84
+              }
+            },
+            "by_group": {
+              "landmark": {
+                "count": 176,
+                "recall@1": 61.36,
+                "recall@5": 85.23,
+                "recall@20": 93.75
+              },
+              "cafe": {
+                "count": 24,
+                "recall@1": 70.83,
+                "recall@5": 91.67,
+                "recall@20": 100.0
+              },
+              "lodging": {
+                "count": 28,
+                "recall@1": 75.0,
+                "recall@5": 82.14,
+                "recall@20": 89.29
+              }
+            }
+          },
+          "val": {
+            "all": {
+              "count": 388,
+              "recall@1": 51.29,
+              "recall@5": 72.68,
+              "recall@20": 89.18
+            },
+            "by_fame_tier": {
+              "famous": {
+                "count": 217,
+                "recall@1": 59.45,
+                "recall@5": 77.88,
+                "recall@20": 92.63
+              },
+              "long_tail": {
+                "count": 171,
+                "recall@1": 40.94,
+                "recall@5": 66.08,
+                "recall@20": 84.8
+              }
+            },
+            "by_group": {
+              "landmark": {
+                "count": 314,
+                "recall@1": 50.0,
+                "recall@5": 71.34,
+                "recall@20": 89.17
+              },
+              "cafe": {
+                "count": 29,
+                "recall@1": 44.83,
+                "recall@5": 65.52,
+                "recall@20": 82.76
+              },
+              "lodging": {
+                "count": 45,
+                "recall@1": 64.44,
+                "recall@5": 86.67,
+                "recall@20": 93.33
+              }
+            }
+          },
+          "open_set": {
+            "t4_count": 211,
+            "auroc_top1_score": 0.6853,
+            "t4_rejected_at_95pct_t1_accept": 15.17
+          }
+        },
+        "mean3": {
+          "t1": {
+            "all": {
+              "count": 228,
+              "recall@1": 65.35,
+              "recall@5": 84.65,
+              "recall@20": 93.42
+            },
+            "by_fame_tier": {
+              "famous": {
+                "count": 100,
+                "recall@1": 78.0,
+                "recall@5": 96.0,
+                "recall@20": 99.0
+              },
+              "long_tail": {
+                "count": 128,
+                "recall@1": 55.47,
+                "recall@5": 75.78,
+                "recall@20": 89.06
+              }
+            },
+            "by_group": {
+              "landmark": {
+                "count": 176,
+                "recall@1": 62.5,
+                "recall@5": 85.23,
+                "recall@20": 93.18
+              },
+              "cafe": {
+                "count": 24,
+                "recall@1": 75.0,
+                "recall@5": 87.5,
+                "recall@20": 100.0
+              },
+              "lodging": {
+                "count": 28,
+                "recall@1": 75.0,
+                "recall@5": 78.57,
+                "recall@20": 89.29
+              }
+            }
+          },
+          "val": {
+            "all": {
+              "count": 388,
+              "recall@1": 52.84,
+              "recall@5": 76.03,
+              "recall@20": 89.69
+            },
+            "by_fame_tier": {
+              "famous": {
+                "count": 217,
+                "recall@1": 59.91,
+                "recall@5": 81.11,
+                "recall@20": 93.55
+              },
+              "long_tail": {
+                "count": 171,
+                "recall@1": 43.86,
+                "recall@5": 69.59,
+                "recall@20": 84.8
+              }
+            },
+            "by_group": {
+              "landmark": {
+                "count": 314,
+                "recall@1": 50.64,
+                "recall@5": 74.84,
+                "recall@20": 88.85
+              },
+              "cafe": {
+                "count": 29,
+                "recall@1": 58.62,
+                "recall@5": 72.41,
+                "recall@20": 89.66
+              },
+              "lodging": {
+                "count": 45,
+                "recall@1": 64.44,
+                "recall@5": 86.67,
+                "recall@20": 95.56
+              }
+            }
+          },
+          "open_set": {
+            "t4_count": 211,
+            "auroc_top1_score": 0.6881,
+            "t4_rejected_at_95pct_t1_accept": 18.01
+          }
+        },
+        "knn_vote": {
+          "t1": {
+            "all": {
+              "count": 228,
+              "recall@1": 63.6,
+              "recall@5": 86.84,
+              "recall@20": 92.54
+            },
+            "by_fame_tier": {
+              "famous": {
+                "count": 100,
+                "recall@1": 75.0,
+                "recall@5": 96.0,
+                "recall@20": 99.0
+              },
+              "long_tail": {
+                "count": 128,
+                "recall@1": 54.69,
+                "recall@5": 79.69,
+                "recall@20": 87.5
+              }
+            },
+            "by_group": {
+              "landmark": {
+                "count": 176,
+                "recall@1": 60.8,
+                "recall@5": 87.5,
+                "recall@20": 92.61
+              },
+              "cafe": {
+                "count": 24,
+                "recall@1": 70.83,
+                "recall@5": 87.5,
+                "recall@20": 95.83
+              },
+              "lodging": {
+                "count": 28,
+                "recall@1": 75.0,
+                "recall@5": 82.14,
+                "recall@20": 89.29
+              }
+            }
+          },
+          "val": {
+            "all": {
+              "count": 388,
+              "recall@1": 54.64,
+              "recall@5": 74.74,
+              "recall@20": 88.92
+            },
+            "by_fame_tier": {
+              "famous": {
+                "count": 217,
+                "recall@1": 64.06,
+                "recall@5": 80.18,
+                "recall@20": 93.09
+              },
+              "long_tail": {
+                "count": 171,
+                "recall@1": 42.69,
+                "recall@5": 67.84,
+                "recall@20": 83.63
+              }
+            },
+            "by_group": {
+              "landmark": {
+                "count": 314,
+                "recall@1": 52.87,
+                "recall@5": 73.57,
+                "recall@20": 88.85
+              },
+              "cafe": {
+                "count": 29,
+                "recall@1": 51.72,
+                "recall@5": 72.41,
+                "recall@20": 86.21
+              },
+              "lodging": {
+                "count": 45,
+                "recall@1": 68.89,
+                "recall@5": 84.44,
+                "recall@20": 91.11
+              }
+            }
+          },
+          "open_set": {
+            "t4_count": 211,
+            "auroc_top1_score": 0.5821,
+            "t4_rejected_at_95pct_t1_accept": 9.48
+          }
+        }
+      },
+      "best_aggregation_by_val": "mean3",
+      "headline_t1": {
+        "count": 228,
+        "recall@1": 65.35,
+        "recall@5": 84.65,
+        "recall@20": 93.42
+      },
+      "ran_on": "colab"
+    },
+    "siglip2_so400m": {
+      "backbone": "siglip2_so400m",
+      "tta_flip": false,
+      "sizes": {
+        "gallery_photos": 3552,
+        "gallery_pois": 131,
+        "val": 388,
+        "t1": 228,
+        "t4": 211
+      },
+      "embed_ms_per_image": 58.4,
+      "aggregations": {
+        "max": {
+          "t1": {
+            "all": {
+              "count": 228,
+              "recall@1": 59.65,
+              "recall@5": 87.72,
+              "recall@20": 93.42
+            },
+            "by_fame_tier": {
+              "famous": {
+                "count": 100,
+                "recall@1": 70.0,
+                "recall@5": 97.0,
+                "recall@20": 98.0
+              },
+              "long_tail": {
+                "count": 128,
+                "recall@1": 51.56,
+                "recall@5": 80.47,
+                "recall@20": 89.84
+              }
+            },
+            "by_group": {
+              "landmark": {
+                "count": 176,
+                "recall@1": 56.82,
+                "recall@5": 88.64,
+                "recall@20": 93.18
+              },
+              "cafe": {
+                "count": 24,
+                "recall@1": 70.83,
+                "recall@5": 91.67,
+                "recall@20": 100.0
+              },
+              "lodging": {
+                "count": 28,
+                "recall@1": 67.86,
+                "recall@5": 78.57,
+                "recall@20": 89.29
+              }
+            }
+          },
+          "val": {
+            "all": {
+              "count": 388,
+              "recall@1": 53.09,
+              "recall@5": 76.29,
+              "recall@20": 89.95
+            },
+            "by_fame_tier": {
+              "famous": {
+                "count": 217,
+                "recall@1": 61.75,
+                "recall@5": 80.65,
+                "recall@20": 93.09
+              },
+              "long_tail": {
+                "count": 171,
+                "recall@1": 42.11,
+                "recall@5": 70.76,
+                "recall@20": 85.96
+              }
+            },
+            "by_group": {
+              "landmark": {
+                "count": 314,
+                "recall@1": 51.59,
+                "recall@5": 74.84,
+                "recall@20": 89.81
+              },
+              "cafe": {
+                "count": 29,
+                "recall@1": 44.83,
+                "recall@5": 75.86,
+                "recall@20": 93.1
+              },
+              "lodging": {
+                "count": 45,
+                "recall@1": 68.89,
+                "recall@5": 86.67,
+                "recall@20": 88.89
+              }
+            }
+          },
+          "open_set": {
+            "t4_count": 211,
+            "auroc_top1_score": 0.715,
+            "t4_rejected_at_95pct_t1_accept": 26.54
+          }
+        },
+        "mean3": {
+          "t1": {
+            "all": {
+              "count": 228,
+              "recall@1": 63.6,
+              "recall@5": 85.96,
+              "recall@20": 93.86
+            },
+            "by_fame_tier": {
+              "famous": {
+                "count": 100,
+                "recall@1": 74.0,
+                "recall@5": 97.0,
+                "recall@20": 99.0
+              },
+              "long_tail": {
+                "count": 128,
+                "recall@1": 55.47,
+                "recall@5": 77.34,
+                "recall@20": 89.84
+              }
+            },
+            "by_group": {
+              "landmark": {
+                "count": 176,
+                "recall@1": 60.23,
+                "recall@5": 86.93,
+                "recall@20": 93.75
+              },
+              "cafe": {
+                "count": 24,
+                "recall@1": 75.0,
+                "recall@5": 87.5,
+                "recall@20": 100.0
+              },
+              "lodging": {
+                "count": 28,
+                "recall@1": 75.0,
+                "recall@5": 78.57,
+                "recall@20": 89.29
+              }
+            }
+          },
+          "val": {
+            "all": {
+              "count": 388,
+              "recall@1": 55.41,
+              "recall@5": 77.58,
+              "recall@20": 90.72
+            },
+            "by_fame_tier": {
+              "famous": {
+                "count": 217,
+                "recall@1": 64.52,
+                "recall@5": 83.87,
+                "recall@20": 94.47
+              },
+              "long_tail": {
+                "count": 171,
+                "recall@1": 43.86,
+                "recall@5": 69.59,
+                "recall@20": 85.96
+              }
+            },
+            "by_group": {
+              "landmark": {
+                "count": 314,
+                "recall@1": 52.55,
+                "recall@5": 76.43,
+                "recall@20": 90.45
+              },
+              "cafe": {
+                "count": 29,
+                "recall@1": 55.17,
+                "recall@5": 79.31,
+                "recall@20": 93.1
+              },
+              "lodging": {
+                "count": 45,
+                "recall@1": 75.56,
+                "recall@5": 84.44,
+                "recall@20": 91.11
+              }
+            }
+          },
+          "open_set": {
+            "t4_count": 211,
+            "auroc_top1_score": 0.7169,
+            "t4_rejected_at_95pct_t1_accept": 27.01
+          }
+        },
+        "knn_vote": {
+          "t1": {
+            "all": {
+              "count": 228,
+              "recall@1": 62.72,
+              "recall@5": 86.84,
+              "recall@20": 92.98
+            },
+            "by_fame_tier": {
+              "famous": {
+                "count": 100,
+                "recall@1": 74.0,
+                "recall@5": 96.0,
+                "recall@20": 98.0
+              },
+              "long_tail": {
+                "count": 128,
+                "recall@1": 53.91,
+                "recall@5": 79.69,
+                "recall@20": 89.06
+              }
+            },
+            "by_group": {
+              "landmark": {
+                "count": 176,
+                "recall@1": 59.09,
+                "recall@5": 88.07,
+                "recall@20": 92.61
+              },
+              "cafe": {
+                "count": 24,
+                "recall@1": 75.0,
+                "recall@5": 87.5,
+                "recall@20": 100.0
+              },
+              "lodging": {
+                "count": 28,
+                "recall@1": 75.0,
+                "recall@5": 78.57,
+                "recall@20": 89.29
+              }
+            }
+          },
+          "val": {
+            "all": {
+              "count": 388,
+              "recall@1": 55.67,
+              "recall@5": 78.09,
+              "recall@20": 89.69
+            },
+            "by_fame_tier": {
+              "famous": {
+                "count": 217,
+                "recall@1": 64.98,
+                "recall@5": 82.49,
+                "recall@20": 93.55
+              },
+              "long_tail": {
+                "count": 171,
+                "recall@1": 43.86,
+                "recall@5": 72.51,
+                "recall@20": 84.8
+              }
+            },
+            "by_group": {
+              "landmark": {
+                "count": 314,
+                "recall@1": 52.87,
+                "recall@5": 76.75,
+                "recall@20": 89.49
+              },
+              "cafe": {
+                "count": 29,
+                "recall@1": 55.17,
+                "recall@5": 79.31,
+                "recall@20": 93.1
+              },
+              "lodging": {
+                "count": 45,
+                "recall@1": 75.56,
+                "recall@5": 86.67,
+                "recall@20": 88.89
+              }
+            }
+          },
+          "open_set": {
+            "t4_count": 211,
+            "auroc_top1_score": 0.5876,
+            "t4_rejected_at_95pct_t1_accept": 15.64
+          }
+        }
+      },
+      "best_aggregation_by_val": "knn_vote",
+      "headline_t1": {
+        "count": 228,
+        "recall@1": 62.72,
+        "recall@5": 86.84,
+        "recall@20": 92.98
+      },
+      "ran_on": "colab"
+    },
+    "dinov2_vitl14_tta": {
+      "backbone": "dinov2_vitl14",
+      "tta_flip": true,
+      "sizes": {
+        "gallery_photos": 3552,
+        "gallery_pois": 131,
+        "val": 388,
+        "t1": 228,
+        "t4": 211
+      },
+      "embed_ms_per_image": 32.9,
+      "aggregations": {
+        "max": {
+          "t1": {
+            "all": {
+              "count": 228,
+              "recall@1": 64.04,
+              "recall@5": 84.65,
+              "recall@20": 94.3
+            },
+            "by_fame_tier": {
+              "famous": {
+                "count": 100,
+                "recall@1": 68.0,
+                "recall@5": 95.0,
+                "recall@20": 97.0
+              },
+              "long_tail": {
+                "count": 128,
+                "recall@1": 60.94,
+                "recall@5": 76.56,
+                "recall@20": 92.19
+              }
+            },
+            "by_group": {
+              "landmark": {
+                "count": 176,
+                "recall@1": 60.8,
+                "recall@5": 85.23,
+                "recall@20": 93.75
+              },
+              "cafe": {
+                "count": 24,
+                "recall@1": 79.17,
+                "recall@5": 87.5,
+                "recall@20": 100.0
+              },
+              "lodging": {
+                "count": 28,
+                "recall@1": 71.43,
+                "recall@5": 78.57,
+                "recall@20": 92.86
+              }
+            }
+          },
+          "val": {
+            "all": {
+              "count": 388,
+              "recall@1": 52.32,
+              "recall@5": 76.03,
+              "recall@20": 88.92
+            },
+            "by_fame_tier": {
+              "famous": {
+                "count": 217,
+                "recall@1": 60.83,
+                "recall@5": 82.49,
+                "recall@20": 91.71
+              },
+              "long_tail": {
+                "count": 171,
+                "recall@1": 41.52,
+                "recall@5": 67.84,
+                "recall@20": 85.38
+              }
+            },
+            "by_group": {
+              "landmark": {
+                "count": 314,
+                "recall@1": 51.59,
+                "recall@5": 75.16,
+                "recall@20": 88.22
+              },
+              "cafe": {
+                "count": 29,
+                "recall@1": 37.93,
+                "recall@5": 62.07,
+                "recall@20": 82.76
+              },
+              "lodging": {
+                "count": 45,
+                "recall@1": 66.67,
+                "recall@5": 91.11,
+                "recall@20": 97.78
+              }
+            }
+          },
+          "open_set": {
+            "t4_count": 211,
+            "auroc_top1_score": 0.7376,
+            "t4_rejected_at_95pct_t1_accept": 13.74
+          }
+        },
+        "mean3": {
+          "t1": {
+            "all": {
+              "count": 228,
+              "recall@1": 68.86,
+              "recall@5": 84.65,
+              "recall@20": 92.98
+            },
+            "by_fame_tier": {
+              "famous": {
+                "count": 100,
+                "recall@1": 86.0,
+                "recall@5": 95.0,
+                "recall@20": 97.0
+              },
+              "long_tail": {
+                "count": 128,
+                "recall@1": 55.47,
+                "recall@5": 76.56,
+                "recall@20": 89.84
+              }
+            },
+            "by_group": {
+              "landmark": {
+                "count": 176,
+                "recall@1": 68.75,
+                "recall@5": 84.66,
+                "recall@20": 92.05
+              },
+              "cafe": {
+                "count": 24,
+                "recall@1": 70.83,
+                "recall@5": 87.5,
+                "recall@20": 100.0
+              },
+              "lodging": {
+                "count": 28,
+                "recall@1": 67.86,
+                "recall@5": 82.14,
+                "recall@20": 92.86
+              }
+            }
+          },
+          "val": {
+            "all": {
+              "count": 388,
+              "recall@1": 55.67,
+              "recall@5": 76.8,
+              "recall@20": 89.95
+            },
+            "by_fame_tier": {
+              "famous": {
+                "count": 217,
+                "recall@1": 66.82,
+                "recall@5": 83.87,
+                "recall@20": 93.09
+              },
+              "long_tail": {
+                "count": 171,
+                "recall@1": 41.52,
+                "recall@5": 67.84,
+                "recall@20": 85.96
+              }
+            },
+            "by_group": {
+              "landmark": {
+                "count": 314,
+                "recall@1": 55.73,
+                "recall@5": 76.75,
+                "recall@20": 89.17
+              },
+              "cafe": {
+                "count": 29,
+                "recall@1": 41.38,
+                "recall@5": 65.52,
+                "recall@20": 86.21
+              },
+              "lodging": {
+                "count": 45,
+                "recall@1": 64.44,
+                "recall@5": 84.44,
+                "recall@20": 97.78
+              }
+            }
+          },
+          "open_set": {
+            "t4_count": 211,
+            "auroc_top1_score": 0.7323,
+            "t4_rejected_at_95pct_t1_accept": 19.91
+          }
+        },
+        "knn_vote": {
+          "t1": {
+            "all": {
+              "count": 228,
+              "recall@1": 67.98,
+              "recall@5": 85.09,
+              "recall@20": 92.98
+            },
+            "by_fame_tier": {
+              "famous": {
+                "count": 100,
+                "recall@1": 81.0,
+                "recall@5": 96.0,
+                "recall@20": 97.0
+              },
+              "long_tail": {
+                "count": 128,
+                "recall@1": 57.81,
+                "recall@5": 76.56,
+                "recall@20": 89.84
+              }
+            },
+            "by_group": {
+              "landmark": {
+                "count": 176,
+                "recall@1": 67.05,
+                "recall@5": 85.8,
+                "recall@20": 93.18
+              },
+              "cafe": {
+                "count": 24,
+                "recall@1": 75.0,
+                "recall@5": 87.5,
+                "recall@20": 91.67
+              },
+              "lodging": {
+                "count": 28,
+                "recall@1": 67.86,
+                "recall@5": 78.57,
+                "recall@20": 92.86
+              }
+            }
+          },
+          "val": {
+            "all": {
+              "count": 388,
+              "recall@1": 54.9,
+              "recall@5": 76.8,
+              "recall@20": 86.08
+            },
+            "by_fame_tier": {
+              "famous": {
+                "count": 217,
+                "recall@1": 63.59,
+                "recall@5": 83.87,
+                "recall@20": 90.78
+              },
+              "long_tail": {
+                "count": 171,
+                "recall@1": 43.86,
+                "recall@5": 67.84,
+                "recall@20": 80.12
+              }
+            },
+            "by_group": {
+              "landmark": {
+                "count": 314,
+                "recall@1": 54.14,
+                "recall@5": 76.43,
+                "recall@20": 85.03
+              },
+              "cafe": {
+                "count": 29,
+                "recall@1": 41.38,
+                "recall@5": 62.07,
+                "recall@20": 79.31
+              },
+              "lodging": {
+                "count": 45,
+                "recall@1": 68.89,
+                "recall@5": 88.89,
+                "recall@20": 97.78
+              }
+            }
+          },
+          "open_set": {
+            "t4_count": 211,
+            "auroc_top1_score": 0.5439,
+            "t4_rejected_at_95pct_t1_accept": 9.95
+          }
+        }
+      },
+      "best_aggregation_by_val": "mean3",
+      "headline_t1": {
+        "count": 228,
+        "recall@1": 68.86,
+        "recall@5": 84.65,
+        "recall@20": 92.98
+      },
+      "ran_on": "colab"
     }
   },
   "baseline_v44_t1": {
@@ -652,5 +2127,346 @@
       "null": 3
     }
   },
-  "note": "Recall@k = the correct POI is among the top-k POIs; aggregation chosen on VAL, T1 = team-confirmed internet photos never in the gallery."
+  "note": "Recall@k = the correct POI is among the top-k POIs; aggregation chosen on VAL, T1 = team-confirmed internet photos never in the gallery.",
+  "fusion_preview": {
+    "note": "Concatenation of L2-normalized descriptors with weight w on the first backbone (rest split evenly); sorted by VAL Recall@5. Preview only, formal fusion is GĐ 4.",
+    "rows": [
+      {
+        "combo": "megaloc+siglip_so+clip",
+        "w_first": 0.5,
+        "aggregation": "mean3",
+        "val_r1": 64.95,
+        "val_r5": 82.22,
+        "t1_r1": 71.49,
+        "t1_r5": 86.4,
+        "t1_r20": 94.3,
+        "t1_long_tail_r5": 78.91,
+        "auroc": 0.8152
+      },
+      {
+        "combo": "megaloc+siglip_so",
+        "w_first": 0.5,
+        "aggregation": "mean3",
+        "val_r1": 64.43,
+        "val_r5": 81.44,
+        "t1_r1": 71.05,
+        "t1_r5": 85.96,
+        "t1_r20": 93.86,
+        "t1_long_tail_r5": 78.12,
+        "auroc": 0.8108
+      },
+      {
+        "combo": "megaloc+siglip_so+clip",
+        "w_first": 0.7,
+        "aggregation": "mean3",
+        "val_r1": 63.4,
+        "val_r5": 80.93,
+        "t1_r1": 71.49,
+        "t1_r5": 85.96,
+        "t1_r20": 93.42,
+        "t1_long_tail_r5": 78.12,
+        "auroc": 0.8205
+      },
+      {
+        "combo": "megaloc+siglip_b",
+        "w_first": 0.5,
+        "aggregation": "mean3",
+        "val_r1": 62.89,
+        "val_r5": 80.67,
+        "t1_r1": 72.81,
+        "t1_r5": 86.4,
+        "t1_r20": 92.98,
+        "t1_long_tail_r5": 78.91,
+        "auroc": 0.8004
+      },
+      {
+        "combo": "megaloc+siglip_so",
+        "w_first": 0.7,
+        "aggregation": "mean3",
+        "val_r1": 64.95,
+        "val_r5": 80.41,
+        "t1_r1": 71.05,
+        "t1_r5": 85.96,
+        "t1_r20": 93.86,
+        "t1_long_tail_r5": 78.12,
+        "auroc": 0.8197
+      },
+      {
+        "combo": "megaloc+siglip_so",
+        "w_first": 0.7,
+        "aggregation": "max",
+        "val_r1": 61.86,
+        "val_r5": 80.41,
+        "t1_r1": 69.74,
+        "t1_r5": 87.28,
+        "t1_r20": 93.86,
+        "t1_long_tail_r5": 80.47,
+        "auroc": 0.8212
+      },
+      {
+        "combo": "megaloc+siglip_b",
+        "w_first": 0.5,
+        "aggregation": "max",
+        "val_r1": 59.54,
+        "val_r5": 80.41,
+        "t1_r1": 69.3,
+        "t1_r5": 87.72,
+        "t1_r20": 95.18,
+        "t1_long_tail_r5": 81.25,
+        "auroc": 0.8094
+      },
+      {
+        "combo": "megaloc+siglip_b",
+        "w_first": 0.7,
+        "aggregation": "mean3",
+        "val_r1": 62.89,
+        "val_r5": 80.15,
+        "t1_r1": 72.37,
+        "t1_r5": 87.28,
+        "t1_r20": 93.42,
+        "t1_long_tail_r5": 80.47,
+        "auroc": 0.8133
+      },
+      {
+        "combo": "megaloc+siglip_so",
+        "w_first": 0.5,
+        "aggregation": "max",
+        "val_r1": 60.31,
+        "val_r5": 79.9,
+        "t1_r1": 67.98,
+        "t1_r5": 87.72,
+        "t1_r20": 93.86,
+        "t1_long_tail_r5": 80.47,
+        "auroc": 0.8144
+      },
+      {
+        "combo": "megaloc+clip",
+        "w_first": 0.7,
+        "aggregation": "max",
+        "val_r1": 59.79,
+        "val_r5": 79.9,
+        "t1_r1": 69.3,
+        "t1_r5": 86.84,
+        "t1_r20": 94.3,
+        "t1_long_tail_r5": 80.47,
+        "auroc": 0.8229
+      },
+      {
+        "combo": "megaloc+dinov2_b",
+        "w_first": 0.7,
+        "aggregation": "max",
+        "val_r1": 57.99,
+        "val_r5": 79.9,
+        "t1_r1": 67.98,
+        "t1_r5": 86.4,
+        "t1_r20": 94.3,
+        "t1_long_tail_r5": 78.91,
+        "auroc": 0.8061
+      },
+      {
+        "combo": "megaloc+clip",
+        "w_first": 0.7,
+        "aggregation": "mean3",
+        "val_r1": 63.66,
+        "val_r5": 79.64,
+        "t1_r1": 71.93,
+        "t1_r5": 86.84,
+        "t1_r20": 93.86,
+        "t1_long_tail_r5": 79.69,
+        "auroc": 0.8198
+      },
+      {
+        "combo": "megaloc+siglip_so+clip",
+        "w_first": 0.7,
+        "aggregation": "max",
+        "val_r1": 61.86,
+        "val_r5": 79.64,
+        "t1_r1": 68.86,
+        "t1_r5": 87.72,
+        "t1_r20": 93.86,
+        "t1_long_tail_r5": 81.25,
+        "auroc": 0.823
+      },
+      {
+        "combo": "megaloc+siglip_so+clip",
+        "w_first": 0.5,
+        "aggregation": "max",
+        "val_r1": 61.08,
+        "val_r5": 79.64,
+        "t1_r1": 67.54,
+        "t1_r5": 87.72,
+        "t1_r20": 94.74,
+        "t1_long_tail_r5": 80.47,
+        "auroc": 0.821
+      },
+      {
+        "combo": "megaloc+siglip_b",
+        "w_first": 0.7,
+        "aggregation": "max",
+        "val_r1": 60.31,
+        "val_r5": 79.64,
+        "t1_r1": 68.86,
+        "t1_r5": 86.4,
+        "t1_r20": 94.3,
+        "t1_long_tail_r5": 79.69,
+        "auroc": 0.8185
+      },
+      {
+        "combo": "megaloc+clip",
+        "w_first": 0.5,
+        "aggregation": "mean3",
+        "val_r1": 63.4,
+        "val_r5": 79.12,
+        "t1_r1": 71.49,
+        "t1_r5": 87.72,
+        "t1_r20": 93.86,
+        "t1_long_tail_r5": 80.47,
+        "auroc": 0.8114
+      },
+      {
+        "combo": "megaloc+dinov2_l",
+        "w_first": 0.7,
+        "aggregation": "max",
+        "val_r1": 58.25,
+        "val_r5": 78.87,
+        "t1_r1": 67.98,
+        "t1_r5": 86.4,
+        "t1_r20": 93.86,
+        "t1_long_tail_r5": 79.69,
+        "auroc": 0.8089
+      },
+      {
+        "combo": "dinov2_l+siglip_so",
+        "w_first": 0.5,
+        "aggregation": "mean3",
+        "val_r1": 56.96,
+        "val_r5": 78.87,
+        "t1_r1": 69.74,
+        "t1_r5": 85.09,
+        "t1_r20": 92.98,
+        "t1_long_tail_r5": 75.78,
+        "auroc": 0.753
+      },
+      {
+        "combo": "megaloc+dinov2_b",
+        "w_first": 0.7,
+        "aggregation": "mean3",
+        "val_r1": 60.05,
+        "val_r5": 78.61,
+        "t1_r1": 71.49,
+        "t1_r5": 87.72,
+        "t1_r20": 93.86,
+        "t1_long_tail_r5": 81.25,
+        "auroc": 0.7983
+      },
+      {
+        "combo": "megaloc+dinov2_l",
+        "w_first": 0.7,
+        "aggregation": "mean3",
+        "val_r1": 60.57,
+        "val_r5": 78.35,
+        "t1_r1": 72.37,
+        "t1_r5": 85.96,
+        "t1_r20": 92.98,
+        "t1_long_tail_r5": 78.91,
+        "auroc": 0.7999
+      },
+      {
+        "combo": "megaloc+clip",
+        "w_first": 0.5,
+        "aggregation": "max",
+        "val_r1": 58.51,
+        "val_r5": 78.35,
+        "t1_r1": 68.42,
+        "t1_r5": 86.4,
+        "t1_r20": 93.86,
+        "t1_long_tail_r5": 79.69,
+        "auroc": 0.8202
+      },
+      {
+        "combo": "megaloc+dinov2_l",
+        "w_first": 0.5,
+        "aggregation": "mean3",
+        "val_r1": 59.28,
+        "val_r5": 78.09,
+        "t1_r1": 72.37,
+        "t1_r5": 84.65,
+        "t1_r20": 93.42,
+        "t1_long_tail_r5": 76.56,
+        "auroc": 0.7855
+      },
+      {
+        "combo": "dinov2_l+siglip_so",
+        "w_first": 0.7,
+        "aggregation": "mean3",
+        "val_r1": 56.96,
+        "val_r5": 78.09,
+        "t1_r1": 69.74,
+        "t1_r5": 85.53,
+        "t1_r20": 93.42,
+        "t1_long_tail_r5": 76.56,
+        "auroc": 0.7497
+      },
+      {
+        "combo": "megaloc+dinov2_b",
+        "w_first": 0.5,
+        "aggregation": "mean3",
+        "val_r1": 59.28,
+        "val_r5": 77.84,
+        "t1_r1": 71.05,
+        "t1_r5": 85.96,
+        "t1_r20": 93.42,
+        "t1_long_tail_r5": 78.91,
+        "auroc": 0.7821
+      },
+      {
+        "combo": "megaloc+dinov2_b",
+        "w_first": 0.5,
+        "aggregation": "max",
+        "val_r1": 57.47,
+        "val_r5": 77.84,
+        "t1_r1": 67.98,
+        "t1_r5": 86.4,
+        "t1_r20": 94.74,
+        "t1_long_tail_r5": 78.91,
+        "auroc": 0.793
+      },
+      {
+        "combo": "dinov2_l+siglip_so",
+        "w_first": 0.5,
+        "aggregation": "max",
+        "val_r1": 55.67,
+        "val_r5": 77.84,
+        "t1_r1": 67.11,
+        "t1_r5": 86.84,
+        "t1_r20": 92.54,
+        "t1_long_tail_r5": 79.69,
+        "auroc": 0.7605
+      },
+      {
+        "combo": "megaloc+dinov2_l",
+        "w_first": 0.5,
+        "aggregation": "max",
+        "val_r1": 58.25,
+        "val_r5": 76.55,
+        "t1_r1": 67.98,
+        "t1_r5": 87.28,
+        "t1_r20": 93.86,
+        "t1_long_tail_r5": 80.47,
+        "auroc": 0.7966
+      },
+      {
+        "combo": "dinov2_l+siglip_so",
+        "w_first": 0.7,
+        "aggregation": "max",
+        "val_r1": 54.38,
+        "val_r5": 75.77,
+        "t1_r1": 66.23,
+        "t1_r5": 86.84,
+        "t1_r20": 93.42,
+        "t1_long_tail_r5": 79.69,
+        "auroc": 0.7577
+      }
+    ]
+  }
 }

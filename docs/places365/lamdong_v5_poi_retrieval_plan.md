@@ -1,7 +1,7 @@
 # Kế hoạch V5 — Nhận diện Địa điểm Lâm Đồng bằng Kho ảnh POI & Model Nhóm Tự Train
 
 - **Ngày lập:** 24/12/2026
-- **Trạng thái:** `GĐ 0 XONG (trừ 0.4 chờ nhóm duyệt; 0.5 chốt chạy CPU + Colab) — CHỜ BẮT ĐẦU GĐ 1`
+- **Trạng thái:** `GĐ 0 XONG — GĐ 1 XONG PHẦN TỰ ĐỘNG (chờ nhóm: duyệt POI, xác nhận nhãn T1, bổ sung ảnh POI thiếu) — CHƯA QUA GATE 1`
 - **Phạm vi:** Chỉ Lâm Đồng. TP.HCM giữ nguyên `HCMCV3Engine` (0 hồi quy) cho tới Giai đoạn 6.
 - **Bỏ:** toàn bộ hướng FB-Real (ảnh chụp màn hình Facebook / check-in).
 - **Kế thừa từ:** [`lamdong_v4_report.md`](./lamdong_v4_report.md) (số liệu sạch V4-4 là baseline).
@@ -130,6 +130,19 @@ Mỗi ảnh test có `fame_tier` của POI: `famous` (địa danh nổi tiếng)
 | 1.7 | Đo lại hệ thống V4-4 hiện tại trên T1/T2/T4 làm baseline | `docs/places365/lamdong_v5_baseline_results.json` | Claude |
 
 **Gate 1:** ≥ 80% POI có ≥ 15 ảnh kho; T1 ≥ 200 ảnh với 100% nhãn được nhóm xác nhận; kiểm tra rò rỉ PASS; có số baseline V4-4 trên T1.
+
+**Kết quả GĐ 1 phần tự động (24/12/2026):**
+
+| Hạng mục | Kết quả |
+|---|---|
+| Tool | `tools/collect_poi_reference_images.py` (`search` / `download` / `clean` / `split` / `report`), test `tests/test_ld_v5_1_gallery_collector.py` (19). Ảnh gốc + embedding CLIP nằm ngoài repo: `..\poi_gallery_cache\` (~0,7 GB); repo chỉ giữ `data/lamdong_v1/poi_gallery_manifest.jsonl` |
+| Gọi API | Openverse 1.009 lượt (hạn mức 10.000/ngày), Wikimedia tuần tự 1 lượt/giây, **SerpApi 230 lượt** (200 theo kế hoạch + 30 ngoài ý muốn khi dựng lại manifest — đã sửa: `--max-serpapi` giờ chỉ đếm lượt MỚI, mặc định 0 = chỉ phát lại cache). Còn 20/250 lượt tháng này |
+| Ứng viên → giữ | 6.888 ứng viên → **4.379 ảnh sạch** (SerpApi 3.353, Openverse 637, Wikimedia 389). Loại: 522 ảnh chỉ khớp tọa độ không ghi tên, 408 lạc đề (CLIP), 333 trùng giữa các POI không phân định được, 161 trùng ảnh, 1.051 lỗi tải/giải mã, 34 ảnh lạc cụm |
+| Luật khớp tên | Tên ≥ 2 từ phải liền mạch; tên 1 từ cần địa danh Lâm Đồng (từ ≤ 4 chữ cái cần nguyên cụm); chùa/nhà thờ bắt buộc có địa danh Lâm Đồng; loại tiêu đề nhắc tỉnh/nước khác hoặc loại công trình khác (sân bay, đường, trường…); ảnh trùng giữa 2 POI giao cho POI khớp cụ thể hơn |
+| Độ phủ | **POI lõi: 85/98 (87%) đạt ≥ 15 ảnh**; toàn bộ 235 POI có tọa độ: 121 (51%). Phân bố: 0 ảnh: 60 · 1–4: 20 · 5–9: 26 · 10–14: 8 · 15–29: 49 · 30+: 72. Danh sách POI thiếu: `docs/places365/lamdong_v5_short_poi_checklist.csv` (114 dòng) |
+| Tách tập | gallery 3.763 · VAL 388 (theo nguồn/tác giả) · **T1 ứng viên 228** (1–2 ảnh/POI, 100 famous / 128 long_tail, 213 từ web) — kiểm tra rò rỉ dHash + CLIP cosine ≥ 0,97 đã đưa 8 ảnh về gallery. Ảnh T1 ở `..\eval_images\lamdong_v5_test_inbox\`, manifest `docs/places365/eval_manifest_lamdong_v5_t1.csv` (`label_confidence = needs_confirmation`) |
+| Bản quyền | 3.353 ảnh web (`unknown_copyright_research_only`) chỉ dùng nội bộ nghiên cứu; 1.026 ảnh CC/Public domain, trong đó 341 có điều khoản NC |
+| Gate 1 | **Chưa qua**: (1) 80% chỉ đạt ở POI lõi, chưa đạt trên toàn danh sách → đề xuất đưa POI long-tail < 10 ảnh vào trạng thái "chưa hỗ trợ"; (2) nhãn T1 chưa được nhóm xác nhận; (3) baseline V4-4 trên T1 chạy sau khi nhãn được xác nhận |
 
 ### GĐ 2 — Benchmark backbone & Kho tra cứu theo POI (2–3 ngày) — **mốc quyết định**
 

@@ -213,10 +213,14 @@ def find_duplicate(rec: Dict[str, Any], kept: Sequence[Dict[str, Any]],
             return k, "same_poi_id"
         if rec.get("source") == "curated" and k.get("source") == "curated":
             continue
-        if rgroup and category_to_group(k.get("category")) and rgroup != category_to_group(k.get("category")):
-            continue
         klat, klon = _to_float(k.get("lat")), _to_float(k.get("lon"))
         dist = haversine_m(lat, lon, klat, klon) if None not in (lat, lon, klat, klon) else None
+        # identical spot + same name: one place even if sources disagree on the category
+        # (anchor "Biệt Thự Hằng Nga" = hotel, curated "... - Crazy House" = museum)
+        if dist is not None and dist <= 5.0 and any(_names_match(a, b) for a in _name_list(rec) for b in _name_list(k)):
+            return k, "same_name_same_spot"
+        if rgroup and category_to_group(k.get("category")) and rgroup != category_to_group(k.get("category")):
+            continue
         # Long features (passes, lakes, mountains) come as several OSM pieces / far
         # centroids with the same name: allow a wide radius for an exact or 2+ token core match
         if dist is not None and dist <= same_exact_name_m:

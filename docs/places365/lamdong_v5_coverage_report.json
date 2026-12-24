@@ -1,0 +1,3789 @@
+{
+  "num_pois": 235,
+  "target_per_poi": 15,
+  "pois_at_target": 121,
+  "pct_pois_at_target": 51.49,
+  "pois_core_at_target": 85,
+  "pois_core_total": 98,
+  "buckets": {
+    "0": 60,
+    "1-4": 20,
+    "5-9": 26,
+    "10-14": 8,
+    "15-29": 49,
+    "30+": 72
+  },
+  "kept_images_total": 4379,
+  "kept_by_source": {
+    "openverse": 637,
+    "serpapi": 3353,
+    "wikimedia": 389
+  },
+  "kept_by_license": {
+    "cc-by-nc-sa": 159,
+    "cc-by": 133,
+    "unknown_copyright_research_only": 3353,
+    "CC BY-SA 2.0": 62,
+    "Public domain": 87,
+    "CC BY-SA 3.0": 86,
+    "cc-by-nc-nd": 119,
+    "cc-by-nc": 53,
+    "cc-by-nd": 10,
+    "cc-by-sa": 135,
+    "CC BY-SA 4.0": 113,
+    "CC BY 2.0": 17,
+    "CC0": 3,
+    "CC BY 3.0": 20,
+    "cc-cc0": 27,
+    "CC BY 4.0": 1,
+    "cc-pdm": 1
+  },
+  "reject_reasons": {
+    "geo_only_unnamed": 522,
+    "offtopic_clip": 408,
+    "dup_sha256": 10,
+    "download_failed:HTTPError": 279,
+    "dup_dhash": 151,
+    "cross_poi_dup": 333,
+    "decode_failed": 687,
+    "too_small": 19,
+    "outlier": 34,
+    "download_failed:URLError": 66
+  },
+  "split_totals": {
+    "gallery": 3763,
+    "val": 388,
+    "t1_candidate": 228
+  },
+  "per_poi": [
+    {
+      "poi_id": "lamdong_osm_3114c8ac67337245",
+      "venue_slug": "chua_giac_hoang",
+      "name": "Chùa Giác Hoàng",
+      "category": "religious",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 0,
+      "kept": 0,
+      "gallery": 0,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {}
+    },
+    {
+      "poi_id": "lamdong_osm_d996e8cb5c016155",
+      "venue_slug": "chua_ni_phuoc_hue",
+      "name": "Chùa Ni Phước Huệ",
+      "category": "religious",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 0,
+      "kept": 0,
+      "gallery": 0,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {}
+    },
+    {
+      "poi_id": "lamdong_osm_d1fab3690e9fbca8",
+      "venue_slug": "chua_phuoc_hue",
+      "name": "Chùa Phước Huệ",
+      "category": "religious",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 0,
+      "kept": 0,
+      "gallery": 0,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {}
+    },
+    {
+      "poi_id": "lamdong_osm_0e0f0f9e058d09ea",
+      "venue_slug": "chua_phuoc_duc",
+      "name": "Chùa Phước Đức",
+      "category": "religious",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 10,
+      "kept": 0,
+      "gallery": 0,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {}
+    },
+    {
+      "poi_id": "lamdong_osm_841d6449f6f4a9ea",
+      "venue_slug": "cong_vien_bung_binh_dong_nai",
+      "name": "Công Viên Bùng Binh Đồng Nai",
+      "category": "park",
+      "tier": "core",
+      "fame_tier": "long_tail",
+      "candidates": 3,
+      "kept": 0,
+      "gallery": 0,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {}
+    },
+    {
+      "poi_id": "lamdong_osm_43bc102e7e88137e",
+      "venue_slug": "cong_vien_golf_valley",
+      "name": "Công viên Golf Valley",
+      "category": "park",
+      "tier": "core",
+      "fame_tier": "long_tail",
+      "candidates": 3,
+      "kept": 0,
+      "gallery": 0,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {}
+    },
+    {
+      "poi_id": "lamdong_osm_438182049367b85d",
+      "venue_slug": "cau_bidoup",
+      "name": "Cầu Biđoúp",
+      "category": "landmark",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 1,
+      "kept": 0,
+      "gallery": 0,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {}
+    },
+    {
+      "poi_id": "lamdong_osm_086a3aed1baa01ee",
+      "venue_slug": "cau_ba_ho_chuc",
+      "name": "Cầu Bá Hộ Chúc",
+      "category": "landmark",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 11,
+      "kept": 0,
+      "gallery": 0,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {}
+    },
+    {
+      "poi_id": "lamdong_osm_be1d53de6a346944",
+      "venue_slug": "cau_cam_ly",
+      "name": "Cầu Cam Ly",
+      "category": "landmark",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 0,
+      "kept": 0,
+      "gallery": 0,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {}
+    },
+    {
+      "poi_id": "lamdong_osm_83cabbde985f8676",
+      "venue_slug": "cau_suoi_vang",
+      "name": "Cầu Suối Vàng",
+      "category": "landmark",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 2,
+      "kept": 0,
+      "gallery": 0,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {}
+    },
+    {
+      "poi_id": "lamdong_osm_ac3ccd04c5e312c3",
+      "venue_slug": "cau_van_kiep",
+      "name": "Cầu Vạn Kiếp",
+      "category": "landmark",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 1,
+      "kept": 0,
+      "gallery": 0,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {}
+    },
+    {
+      "poi_id": "lamdong_osm_a9d61756d379977d",
+      "venue_slug": "ho_luc_quan",
+      "name": "Hồ Lục Quân",
+      "category": "viewpoint",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 0,
+      "kept": 0,
+      "gallery": 0,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {}
+    },
+    {
+      "poi_id": "lamdong_osm_1f90763d7bce420a",
+      "venue_slug": "ho_tap_doan_5_cam_ly",
+      "name": "Hồ Tập Đoàn 5 Cam Ly",
+      "category": "viewpoint",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 0,
+      "kept": 0,
+      "gallery": 0,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {}
+    },
+    {
+      "poi_id": "lamdong_osm_ec466959b82f02ac",
+      "venue_slug": "kdl_da_tien",
+      "name": "KDL Đá Tiên",
+      "category": "park",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 1,
+      "kept": 0,
+      "gallery": 0,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {}
+    },
+    {
+      "poi_id": "lamdong_osm_93308c13f5599116",
+      "venue_slug": "lang_dong_tru_langbiang",
+      "name": "Làng Đồng trụ LangBiang",
+      "category": "park",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 0,
+      "kept": 0,
+      "gallery": 0,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {}
+    },
+    {
+      "poi_id": "lamdong_osm_1aee0217750fcdd1",
+      "venue_slug": "mung_chua_phuc_sinh",
+      "name": "Mung Chua Phuc Sinh",
+      "category": "religious",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 1,
+      "kept": 0,
+      "gallery": 0,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {}
+    },
+    {
+      "poi_id": "lamdong_osm_bff883581e58fa3f",
+      "venue_slug": "nha_tho_giao_xu_lac_hoa_ka_do",
+      "name": "Nhà Thờ Giáo Xứ Lạc Hòa - Ka Đô",
+      "category": "religious",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 3,
+      "kept": 0,
+      "gallery": 0,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {}
+    },
+    {
+      "poi_id": "lamdong_osm_0c8e8e55d904af45",
+      "venue_slug": "nha_tho_giao_xu_lac_vien",
+      "name": "Nhà Thờ Giáo xứ Lạc Viên",
+      "category": "religious",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 4,
+      "kept": 0,
+      "gallery": 0,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {}
+    },
+    {
+      "poi_id": "lamdong_osm_a7cd89976f4ed246",
+      "venue_slug": "nui_b_nom_blan_rung",
+      "name": "Núi B'Nom Blan Rung",
+      "category": "viewpoint",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 0,
+      "kept": 0,
+      "gallery": 0,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {}
+    },
+    {
+      "poi_id": "lamdong_osm_fd9293520578da8a",
+      "venue_slug": "nui_cho_pr_line",
+      "name": "Núi Cho Pr Line",
+      "category": "viewpoint",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 0,
+      "kept": 0,
+      "gallery": 0,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {}
+    },
+    {
+      "poi_id": "lamdong_osm_98dc044e7dd04d18",
+      "venue_slug": "nui_hang_bo",
+      "name": "Núi Hang Bồ",
+      "category": "viewpoint",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 0,
+      "kept": 0,
+      "gallery": 0,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {}
+    },
+    {
+      "poi_id": "lamdong_osm_974fad85ce479b11",
+      "venue_slug": "nui_khon",
+      "name": "Núi Khôn",
+      "category": "viewpoint",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 0,
+      "kept": 0,
+      "gallery": 0,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {}
+    },
+    {
+      "poi_id": "lamdong_osm_5dbc0f2a2e808792",
+      "venue_slug": "nui_lap_be_nord",
+      "name": "Núi Lap Bé Nord",
+      "category": "viewpoint",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 2,
+      "kept": 0,
+      "gallery": 0,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {}
+    },
+    {
+      "poi_id": "lamdong_osm_6f861e82209c0e75",
+      "venue_slug": "nui_pin_hatt",
+      "name": "Núi Pin Hatt",
+      "category": "viewpoint",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 1,
+      "kept": 0,
+      "gallery": 0,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {}
+    },
+    {
+      "poi_id": "lamdong_osm_8dbc5b65a21940f9",
+      "venue_slug": "nui_tan_ho",
+      "name": "Núi Tan Hô",
+      "category": "viewpoint",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 0,
+      "kept": 0,
+      "gallery": 0,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {}
+    },
+    {
+      "poi_id": "lamdong_osm_517360aa243a4378",
+      "venue_slug": "nui_yen_darq",
+      "name": "Núi Yen Darq",
+      "category": "viewpoint",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 0,
+      "kept": 0,
+      "gallery": 0,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {}
+    },
+    {
+      "poi_id": "lamdong_osm_ac38969d69f2057d",
+      "venue_slug": "nui_yo_da_myut",
+      "name": "Núi Yo Da Myut",
+      "category": "viewpoint",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 0,
+      "kept": 0,
+      "gallery": 0,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {}
+    },
+    {
+      "poi_id": "lamdong_osm_ed5a0ab266fed856",
+      "venue_slug": "nui_yola_maun",
+      "name": "Núi Yola Maun",
+      "category": "viewpoint",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 0,
+      "kept": 0,
+      "gallery": 0,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {}
+    },
+    {
+      "poi_id": "lamdong_osm_38f239f26ba05621",
+      "venue_slug": "nui_doro",
+      "name": "Núi Đơrô",
+      "category": "viewpoint",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 0,
+      "kept": 0,
+      "gallery": 0,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {}
+    },
+    {
+      "poi_id": "curated_cloud_forest",
+      "venue_slug": "the_cloud_forest_cafe",
+      "name": "The Cloud Forest Đà Lạt",
+      "category": "cafe",
+      "tier": "core",
+      "fame_tier": "long_tail",
+      "candidates": 33,
+      "kept": 0,
+      "gallery": 0,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {}
+    },
+    {
+      "poi_id": "lamdong_osm_a468c64c52c0fa69",
+      "venue_slug": "thac_ba_tang_dai_lao",
+      "name": "Thác Ba Tầng Đại Lào",
+      "category": "viewpoint",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 0,
+      "kept": 0,
+      "gallery": 0,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {}
+    },
+    {
+      "poi_id": "lamdong_osm_0af36f2e36899ca8",
+      "venue_slug": "thac_cay_cau",
+      "name": "Thác Cây Cau",
+      "category": "viewpoint",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 0,
+      "kept": 0,
+      "gallery": 0,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {}
+    },
+    {
+      "poi_id": "lamdong_osm_b55dde26f352937c",
+      "venue_slug": "thac_da_hiong",
+      "name": "Thác Da Hiong",
+      "category": "viewpoint",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 0,
+      "kept": 0,
+      "gallery": 0,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {}
+    },
+    {
+      "poi_id": "lamdong_osm_ccec5256b71a83b6",
+      "venue_slug": "thac_dasara",
+      "name": "Thác Dasara",
+      "category": "viewpoint",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 0,
+      "kept": 0,
+      "gallery": 0,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {}
+    },
+    {
+      "poi_id": "lamdong_osm_59b0e547c51d707c",
+      "venue_slug": "thac_lien_guich",
+      "name": "Thác Liên Guich",
+      "category": "viewpoint",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 0,
+      "kept": 0,
+      "gallery": 0,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {}
+    },
+    {
+      "poi_id": "lamdong_osm_8a1f6fc0a1645f59",
+      "venue_slug": "thac_lieng_ai",
+      "name": "Thác Liêng Ài",
+      "category": "viewpoint",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 0,
+      "kept": 0,
+      "gallery": 0,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {}
+    },
+    {
+      "poi_id": "lamdong_osm_fad36b952a69e797",
+      "venue_slug": "thac_lo_man",
+      "name": "Thác Lơ Man",
+      "category": "viewpoint",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 0,
+      "kept": 0,
+      "gallery": 0,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {}
+    },
+    {
+      "poi_id": "lamdong_osm_93d864702e785d56",
+      "venue_slug": "thac_tam_hop",
+      "name": "Thác Tam Hợp",
+      "category": "viewpoint",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 0,
+      "kept": 0,
+      "gallery": 0,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {}
+    },
+    {
+      "poi_id": "lamdong_osm_269c6d21ec0b6e68",
+      "venue_slug": "thac_vong",
+      "name": "Thác Vọng",
+      "category": "viewpoint",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 0,
+      "kept": 0,
+      "gallery": 0,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {}
+    },
+    {
+      "poi_id": "lamdong_osm_3c4b055200e801c1",
+      "venue_slug": "thac_yavly",
+      "name": "Thác Yavly",
+      "category": "viewpoint",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 1,
+      "kept": 0,
+      "gallery": 0,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {}
+    },
+    {
+      "poi_id": "lamdong_osm_1992792403e9fcd8",
+      "venue_slug": "thac_bao_dai_lang_xi_trum",
+      "name": "Thác bảo đại ; làng xì trum",
+      "category": "viewpoint",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 0,
+      "kept": 0,
+      "gallery": 0,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {}
+    },
+    {
+      "poi_id": "lamdong_osm_d9b8c1952fee0e71",
+      "venue_slug": "thac_dam_rong",
+      "name": "Thác Đam Rông",
+      "category": "viewpoint",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 0,
+      "kept": 0,
+      "gallery": 0,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {}
+    },
+    {
+      "poi_id": "lamdong_osm_e9909df066304d8b",
+      "venue_slug": "to_dinh_sac_tu_giac_nguyen",
+      "name": "Tổ Đình Sắc Tứ Giác Nguyên",
+      "category": "religious",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 0,
+      "kept": 0,
+      "gallery": 0,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {}
+    },
+    {
+      "poi_id": "lamdong_osm_ca3483d07f1ee8b3",
+      "venue_slug": "vuon_hoa_cam_tu_cau",
+      "name": "Vườn Hoa Cẩm Tú Cầu",
+      "category": "viewpoint",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 0,
+      "kept": 0,
+      "gallery": 0,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {}
+    },
+    {
+      "poi_id": "lamdong_osm_a59afaaad966f91d",
+      "venue_slug": "vuon_hoa_tam_giac_mach_hoa_cai",
+      "name": "Vườn Hoa Tam Giác Mạch, Hoa Cải",
+      "category": "landmark",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 0,
+      "kept": 0,
+      "gallery": 0,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {}
+    },
+    {
+      "poi_id": "lamdong_osm_12b4f4a4e305b468",
+      "venue_slug": "vuon_dau_88",
+      "name": "Vườn dâu 88",
+      "category": "landmark",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 0,
+      "kept": 0,
+      "gallery": 0,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {}
+    },
+    {
+      "poi_id": "lamdong_osm_477b63f5612f852d",
+      "venue_slug": "vuon_dau_cong_nghe_cao_binh_yen",
+      "name": "Vườn dâu Công nghệ cao Bình Yên",
+      "category": "landmark",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 6,
+      "kept": 0,
+      "gallery": 0,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {}
+    },
+    {
+      "poi_id": "lamdong_osm_1760caac8e2f5c28",
+      "venue_slug": "vuon_hoa_tran_hung_dao",
+      "name": "Vườn hoa Trần Hưng Đạo",
+      "category": "park",
+      "tier": "core",
+      "fame_tier": "famous",
+      "candidates": 6,
+      "kept": 0,
+      "gallery": 0,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {}
+    },
+    {
+      "poi_id": "lamdong_osm_4fdab780893dec06",
+      "venue_slug": "vuon_hoa_anh_sang",
+      "name": "Vườn hoa Ánh Sáng",
+      "category": "park",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 20,
+      "kept": 0,
+      "gallery": 0,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {}
+    },
+    {
+      "poi_id": "lamdong_osm_03a1af759be9fd13",
+      "venue_slug": "vuon_hoa_dao10_loi",
+      "name": "Vườn hoa đào10 lời",
+      "category": "landmark",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 9,
+      "kept": 0,
+      "gallery": 0,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {}
+    },
+    {
+      "poi_id": "lamdong_osm_6348a33889381724",
+      "venue_slug": "chua_linh_quang_2",
+      "name": "chùa Linh Quang",
+      "category": "religious",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 0,
+      "kept": 0,
+      "gallery": 0,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {}
+    },
+    {
+      "poi_id": "lamdong_osm_d1138666a495af4e",
+      "venue_slug": "chua_phap_an",
+      "name": "chùa pháp ấn",
+      "category": "religious",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 7,
+      "kept": 0,
+      "gallery": 0,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {}
+    },
+    {
+      "poi_id": "lamdong_osm_19b92bbffb44634b",
+      "venue_slug": "nha_tho_minh_rong",
+      "name": "nhà thờ Minh Rồng",
+      "category": "religious",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 0,
+      "kept": 0,
+      "gallery": 0,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {}
+    },
+    {
+      "poi_id": "lamdong_osm_35a89684ccc68058",
+      "venue_slug": "deo_sacom",
+      "name": "Đèo Sacom",
+      "category": "viewpoint",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 0,
+      "kept": 0,
+      "gallery": 0,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {}
+    },
+    {
+      "poi_id": "lamdong_osm_733f175b2094f945",
+      "venue_slug": "dinh_an_hoa",
+      "name": "Đình An Hòa",
+      "category": "religious",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 2,
+      "kept": 0,
+      "gallery": 0,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {}
+    },
+    {
+      "poi_id": "lamdong_osm_99d5174fa999dff0",
+      "venue_slug": "dinh_bao_la",
+      "name": "Đình Bao La",
+      "category": "religious",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 0,
+      "kept": 0,
+      "gallery": 0,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {}
+    },
+    {
+      "poi_id": "lamdong_osm_0ae9e4bfd5bfc9b2",
+      "venue_slug": "dinh_my_thanh",
+      "name": "Đình Mỹ Thành",
+      "category": "religious",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 0,
+      "kept": 0,
+      "gallery": 0,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {}
+    },
+    {
+      "poi_id": "lamdong_osm_f278a98b0d3bf9bc",
+      "venue_slug": "dinh_quang_lac",
+      "name": "Đình Quảng Lạc",
+      "category": "religious",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 0,
+      "kept": 0,
+      "gallery": 0,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {}
+    },
+    {
+      "poi_id": "lamdong_osm_7725d635ee2ce4f4",
+      "venue_slug": "dinh_thien_thanh",
+      "name": "Đình Thiên Thành",
+      "category": "religious",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 1,
+      "kept": 0,
+      "gallery": 0,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {}
+    },
+    {
+      "poi_id": "lamdong_osm_93c51c0c1211c4da",
+      "venue_slug": "dinh_lang_da_thanh",
+      "name": "Đình làng Đa Thành",
+      "category": "religious",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 0,
+      "kept": 0,
+      "gallery": 0,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {}
+    },
+    {
+      "poi_id": "lamdong_osm_43416545cbd20be5",
+      "venue_slug": "chua_phu_hoi",
+      "name": "Chùa Phú Hội",
+      "category": "religious",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 11,
+      "kept": 1,
+      "gallery": 1,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {
+        "serpapi": 1
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_1d8ca920cac4ef83",
+      "venue_slug": "cau_datanla",
+      "name": "Cầu Datanla",
+      "category": "landmark",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 1,
+      "kept": 1,
+      "gallery": 1,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {
+        "serpapi": 1
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_807b19313422f991",
+      "venue_slug": "nha_tho_hoa_an",
+      "name": "Nhà thờ Hóa An",
+      "category": "religious",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 5,
+      "kept": 1,
+      "gallery": 1,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {
+        "serpapi": 1
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_a176537ca067847e",
+      "venue_slug": "nui_you_lou_rouet",
+      "name": "Núi You Lou Rouet",
+      "category": "viewpoint",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 2,
+      "kept": 1,
+      "gallery": 1,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {
+        "serpapi": 1
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_d72ed930842761de",
+      "venue_slug": "deo_bao_loc",
+      "name": "Đèo Bảo Lộc",
+      "category": "viewpoint",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 41,
+      "kept": 1,
+      "gallery": 1,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {
+        "openverse": 1
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_ef5550874e0bfa1b",
+      "venue_slug": "bung_binh_lam_ha",
+      "name": "Bùng binh Lâm Hà",
+      "category": "park",
+      "tier": "core",
+      "fame_tier": "long_tail",
+      "candidates": 3,
+      "kept": 2,
+      "gallery": 2,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {
+        "serpapi": 2
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_8e9b8f5e6a4f0f9f",
+      "venue_slug": "ho_cam_ly_thuong",
+      "name": "Hồ Cam Ly Thượng",
+      "category": "viewpoint",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 9,
+      "kept": 2,
+      "gallery": 2,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {
+        "wikimedia": 2
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_55e679c7a792234a",
+      "venue_slug": "khu_du_lich_vuon_thien_vi_dieu_thuc",
+      "name": "Khu du Lịch Vườn Thiền Vi Diệu Thức",
+      "category": "landmark",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 3,
+      "kept": 2,
+      "gallery": 2,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {
+        "serpapi": 2
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_a5183d7a082a32c2",
+      "venue_slug": "nha_tho_nam_ban",
+      "name": "Nha Tho Nam Ban",
+      "category": "religious",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 7,
+      "kept": 2,
+      "gallery": 2,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {
+        "serpapi": 2
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_f8bd6212fa71bf1b",
+      "venue_slug": "nha_tho_thanh_giuse_tho_giao_xu_tao_tac",
+      "name": "Nhà Thờ Thánh Giuse Thợ - Giáo xứ Tạo Tác",
+      "category": "religious",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 8,
+      "kept": 2,
+      "gallery": 2,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {
+        "serpapi": 2
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_615b42f9441e2919",
+      "venue_slug": "nha_tho_tin_lanh_b_nor_c",
+      "name": "Nhà Thờ Tin Lành B’Nơr C",
+      "category": "religious",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 3,
+      "kept": 2,
+      "gallery": 2,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {
+        "serpapi": 2
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_4329cce63c7fa557",
+      "venue_slug": "nui_b_nom_da_m_lot",
+      "name": "Núi B'Nom Đạ M'Lot",
+      "category": "viewpoint",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 2,
+      "kept": 2,
+      "gallery": 2,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {
+        "serpapi": 2
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_761e2ec591ee3205",
+      "venue_slug": "thac_ankroet",
+      "name": "Thác Ankroet",
+      "category": "viewpoint",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 5,
+      "kept": 2,
+      "gallery": 2,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {
+        "openverse": 2
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_0768dfb856d0fcdc",
+      "venue_slug": "chua_tuong_van",
+      "name": "Chùa Tường Vân",
+      "category": "religious",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 7,
+      "kept": 3,
+      "gallery": 3,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {
+        "serpapi": 3
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_70e6e22beeb5b5f1",
+      "venue_slug": "chua_tinh_quang",
+      "name": "Chùa Tịnh Quang",
+      "category": "religious",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 9,
+      "kept": 3,
+      "gallery": 3,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {
+        "serpapi": 3
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_551318d0cf57ec66",
+      "venue_slug": "nha_tho_tin_lanh_chi_hoi_kram_don_duong",
+      "name": "Nhà Thờ Tin Lành Chi hội Kram, Đơn Dương",
+      "category": "religious",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 7,
+      "kept": 3,
+      "gallery": 3,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {
+        "serpapi": 3
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_b81dd01e1566564d",
+      "venue_slug": "nui_ong",
+      "name": "Núi Ông",
+      "category": "viewpoint",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 6,
+      "kept": 3,
+      "gallery": 3,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {
+        "wikimedia": 2,
+        "serpapi": 1
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_59f5c7703bcae176",
+      "venue_slug": "thac_cam_ly",
+      "name": "Thác Cam Ly",
+      "category": "viewpoint",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 15,
+      "kept": 3,
+      "gallery": 3,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {
+        "openverse": 3
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_400a51ff2a9c18c1",
+      "venue_slug": "cau_can_xuan_huong",
+      "name": "Cầu cạn Xuân Hương",
+      "category": "landmark",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 10,
+      "kept": 4,
+      "gallery": 4,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {
+        "serpapi": 4
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_dfedf87dbaaf11e7",
+      "venue_slug": "thac_lien_khuong",
+      "name": "Thác Liên Khương",
+      "category": "viewpoint",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 5,
+      "kept": 4,
+      "gallery": 4,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {
+        "wikimedia": 1,
+        "openverse": 3
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_5f10ff9871c29305",
+      "venue_slug": "bung_binh_ha_giang",
+      "name": "Bùng Binh Hà Giang",
+      "category": "park",
+      "tier": "core",
+      "fame_tier": "long_tail",
+      "candidates": 7,
+      "kept": 5,
+      "gallery": 5,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {
+        "serpapi": 5
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_fb36c96f1274896c",
+      "venue_slug": "chua_linh_giac",
+      "name": "Chùa Linh Giác",
+      "category": "religious",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 9,
+      "kept": 5,
+      "gallery": 5,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {
+        "serpapi": 5
+      }
+    },
+    {
+      "poi_id": "curated_hoa_do_homestay",
+      "venue_slug": "hoa_do_homestay",
+      "name": "Hoa Đỏ Homestay",
+      "category": "homestay",
+      "tier": "core",
+      "fame_tier": "long_tail",
+      "candidates": 40,
+      "kept": 5,
+      "gallery": 5,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {
+        "serpapi": 5
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_313bf0237e7b0ae3",
+      "venue_slug": "ho_kim_thach",
+      "name": "Hồ Kim Thạch",
+      "category": "viewpoint",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 14,
+      "kept": 5,
+      "gallery": 5,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {
+        "serpapi": 5
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_6e62a5270e05c765",
+      "venue_slug": "nha_tho_giao_xu_kim_phat",
+      "name": "Nhà Thờ Giáo Xứ Kim Phát",
+      "category": "religious",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 5,
+      "kept": 5,
+      "gallery": 5,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {
+        "serpapi": 5
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_0b562feb52ade1ae",
+      "venue_slug": "nha_tho_giao_xu_tam_bo",
+      "name": "Nhà thờ Giáo xứ Tam Bố",
+      "category": "religious",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 10,
+      "kept": 5,
+      "gallery": 5,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {
+        "serpapi": 5
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_c9739d62da9d4996",
+      "venue_slug": "chua_lam_son",
+      "name": "Chùa Lam Sơn",
+      "category": "religious",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 11,
+      "kept": 6,
+      "gallery": 6,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {
+        "serpapi": 6
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_69666d4afb9a6ee5",
+      "venue_slug": "ho_da_khai",
+      "name": "Hồ Đa Khai",
+      "category": "viewpoint",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 7,
+      "kept": 6,
+      "gallery": 6,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {
+        "serpapi": 6
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_7d9542c70e1e4070",
+      "venue_slug": "nha_phap_gan_tu_vien_bo_hoang",
+      "name": "Nhà Pháp gần tu viện bỏ hoang",
+      "category": "museum",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 6,
+      "kept": 6,
+      "gallery": 6,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {
+        "serpapi": 6
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_47bba8b004cf7b75",
+      "venue_slug": "nha_tho_giao_xu_gan_reo",
+      "name": "Nhà Thờ Giáo Xứ Gân Reo",
+      "category": "religious",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 8,
+      "kept": 6,
+      "gallery": 6,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {
+        "serpapi": 6
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_9d21d0ad6b9bd7dd",
+      "venue_slug": "chua_a_duc_vuong_thien_vien_truc_lam_tu_nguyen",
+      "name": "Chùa A Dục Vương Thiền Viện Trúc Lâm Từ Nguyên",
+      "category": "religious",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 7,
+      "kept": 7,
+      "gallery": 7,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {
+        "serpapi": 7
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_5b92512046703dfd",
+      "venue_slug": "chua_linh_bao",
+      "name": "Chùa Linh Bảo",
+      "category": "religious",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 14,
+      "kept": 7,
+      "gallery": 7,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {
+        "serpapi": 7
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_700ec9d8d6967a1f",
+      "venue_slug": "chua_phap_hoa",
+      "name": "Chùa Pháp Hoa",
+      "category": "religious",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 9,
+      "kept": 7,
+      "gallery": 7,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {
+        "serpapi": 7
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_c17c36262d00fb89",
+      "venue_slug": "hoi_dong_nu_da_minh_rosa_lima_tu_xa_catarina",
+      "name": "Hội dòng nữ Đa Minh Rosa Lima - Tu xá Catarina",
+      "category": "religious",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 8,
+      "kept": 7,
+      "gallery": 7,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {
+        "serpapi": 7
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_70daf05c8fbf2175",
+      "venue_slug": "thac_gougah",
+      "name": "Thác Gougah",
+      "category": "viewpoint",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 7,
+      "kept": 7,
+      "gallery": 7,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {
+        "openverse": 7
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_c4b3084a1750ed2a",
+      "venue_slug": "cong_vien_alumin_tan_rai",
+      "name": "Công Viên Alumin Tân Rai",
+      "category": "park",
+      "tier": "core",
+      "fame_tier": "long_tail",
+      "candidates": 18,
+      "kept": 8,
+      "gallery": 8,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {
+        "serpapi": 8
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_eb66efa0b3958ae3",
+      "venue_slug": "cong_vien_nguyen_luong_bang",
+      "name": "Công viên Nguyễn Lương Bằng",
+      "category": "park",
+      "tier": "core",
+      "fame_tier": "long_tail",
+      "candidates": 15,
+      "kept": 8,
+      "gallery": 8,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {
+        "serpapi": 8
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_e0114e8a6a5a7f24",
+      "venue_slug": "nha_tho_giao_xu_thanh_binh",
+      "name": "Nhà Thờ Giáo Xứ Thanh Bình",
+      "category": "religious",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 18,
+      "kept": 8,
+      "gallery": 8,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {
+        "serpapi": 8
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_22518e9fdf883406",
+      "venue_slug": "thac_da_sar",
+      "name": "Thác Đạ Sar",
+      "category": "viewpoint",
+      "tier": "core",
+      "fame_tier": "famous",
+      "candidates": 10,
+      "kept": 8,
+      "gallery": 8,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {
+        "serpapi": 8
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_1fb6e541ad510b85",
+      "venue_slug": "bo_ho_dinh_van",
+      "name": "Bờ hồ Đinh Văn",
+      "category": "viewpoint",
+      "tier": "core",
+      "fame_tier": "long_tail",
+      "candidates": 11,
+      "kept": 9,
+      "gallery": 9,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {
+        "serpapi": 9
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_d9431457bfdaec46",
+      "venue_slug": "chua_giac_vien",
+      "name": "Chùa Giác Viên",
+      "category": "religious",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 10,
+      "kept": 9,
+      "gallery": 9,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {
+        "serpapi": 9
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_ba714ffd5cd41e66",
+      "venue_slug": "chua_long_son",
+      "name": "Chùa Long Sơn",
+      "category": "religious",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 18,
+      "kept": 9,
+      "gallery": 9,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {
+        "serpapi": 9
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_1f86512d97883933",
+      "venue_slug": "cau_dai_nga",
+      "name": "Cầu Đại Nga",
+      "category": "landmark",
+      "tier": "core",
+      "fame_tier": "famous",
+      "candidates": 20,
+      "kept": 9,
+      "gallery": 9,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {
+        "serpapi": 9
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_d29588d430e4b91d",
+      "venue_slug": "nha_tho_giao_xu_chi_lang",
+      "name": "Nhà Thờ Giáo Xứ Chi Lăng",
+      "category": "religious",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 20,
+      "kept": 9,
+      "gallery": 9,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {
+        "serpapi": 9
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_568d349272f634c5",
+      "venue_slug": "nha_tho_thien_lam",
+      "name": "Nhà Thờ Thiện Lâm",
+      "category": "religious",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 16,
+      "kept": 9,
+      "gallery": 9,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {
+        "wikimedia": 1,
+        "serpapi": 8
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_691be9b8b6bc5f2a",
+      "venue_slug": "nha_tho_giao_xu_thanh_tam",
+      "name": "Nhà thờ Giáo xứ Thanh Tâm",
+      "category": "religious",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 27,
+      "kept": 9,
+      "gallery": 9,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {
+        "serpapi": 9
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_d4c95b20ac77cfd6",
+      "venue_slug": "chua_giac_tam",
+      "name": "Chùa Giác Tâm",
+      "category": "religious",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 14,
+      "kept": 10,
+      "gallery": 9,
+      "val": 0,
+      "t1_candidate": 1,
+      "by_source": {
+        "serpapi": 10
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_e07282c652a1dfc2",
+      "venue_slug": "nha_tho_giao_xu_du_sinh",
+      "name": "Nhà thờ Giáo xứ Du Sinh",
+      "category": "religious",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 18,
+      "kept": 10,
+      "gallery": 10,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {
+        "serpapi": 10
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_2bd0986d9f8409cc",
+      "venue_slug": "ho_dambri",
+      "name": "Hồ Dambri",
+      "category": "viewpoint",
+      "tier": "core",
+      "fame_tier": "famous",
+      "candidates": 40,
+      "kept": 11,
+      "gallery": 9,
+      "val": 1,
+      "t1_candidate": 1,
+      "by_source": {
+        "serpapi": 11
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_a526dae47d3653d5",
+      "venue_slug": "ho_nha_may_nuoc",
+      "name": "Hồ Nhà Máy Nước",
+      "category": "viewpoint",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 34,
+      "kept": 11,
+      "gallery": 9,
+      "val": 1,
+      "t1_candidate": 1,
+      "by_source": {
+        "serpapi": 11
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_329b3ceb1b8c98c3",
+      "venue_slug": "ho_dai_hoc",
+      "name": "Hồ Đại Học",
+      "category": "viewpoint",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 48,
+      "kept": 11,
+      "gallery": 9,
+      "val": 1,
+      "t1_candidate": 1,
+      "by_source": {
+        "wikimedia": 2,
+        "openverse": 1,
+        "serpapi": 8
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_b0b043185d056b4d",
+      "venue_slug": "nha_tho_an_binh",
+      "name": "Nhà thờ An Bình",
+      "category": "religious",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 31,
+      "kept": 12,
+      "gallery": 11,
+      "val": 0,
+      "t1_candidate": 1,
+      "by_source": {
+        "serpapi": 12
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_53801404bdb217ee",
+      "venue_slug": "nha_tho_giao_xu_suoi_mo",
+      "name": "Nhà thờ Giáo xứ Suối Mơ",
+      "category": "religious",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 31,
+      "kept": 12,
+      "gallery": 12,
+      "val": 0,
+      "t1_candidate": 0,
+      "by_source": {
+        "serpapi": 12
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_6ac84a0c5100a974",
+      "venue_slug": "nha_tho_giao_xu_tan_ha",
+      "name": "Nhà thờ giáo xứ Tân Hà",
+      "category": "religious",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 33,
+      "kept": 12,
+      "gallery": 10,
+      "val": 1,
+      "t1_candidate": 1,
+      "by_source": {
+        "serpapi": 12
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_d52257bc608f2950",
+      "venue_slug": "ho_chien_thang",
+      "name": "Hồ Chiến Thắng",
+      "category": "viewpoint",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 28,
+      "kept": 15,
+      "gallery": 12,
+      "val": 2,
+      "t1_candidate": 1,
+      "by_source": {
+        "serpapi": 15
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_180d39445ddb36aa",
+      "venue_slug": "ho_da_thien",
+      "name": "Hồ Đa Thiện",
+      "category": "viewpoint",
+      "tier": "core",
+      "fame_tier": "famous",
+      "candidates": 28,
+      "kept": 15,
+      "gallery": 12,
+      "val": 2,
+      "t1_candidate": 1,
+      "by_source": {
+        "serpapi": 15
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_1aace85d2f58c293",
+      "venue_slug": "xq_da_lat_historical_village",
+      "name": "XQ Da Lat Historical Village",
+      "category": "museum",
+      "tier": "core",
+      "fame_tier": "famous",
+      "candidates": 22,
+      "kept": 15,
+      "gallery": 12,
+      "val": 2,
+      "t1_candidate": 1,
+      "by_source": {
+        "serpapi": 15
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_5ae1cb525af4436a",
+      "venue_slug": "cong_vien_van_hoa_di_linh",
+      "name": "Công Viên Văn Hóa Di Linh",
+      "category": "park",
+      "tier": "core",
+      "fame_tier": "long_tail",
+      "candidates": 18,
+      "kept": 16,
+      "gallery": 14,
+      "val": 1,
+      "t1_candidate": 1,
+      "by_source": {
+        "serpapi": 16
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_c00bd61201f3bf53",
+      "venue_slug": "cau_phuoc_thanh",
+      "name": "Cầu Phước Thành",
+      "category": "landmark",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 19,
+      "kept": 17,
+      "gallery": 14,
+      "val": 2,
+      "t1_candidate": 1,
+      "by_source": {
+        "wikimedia": 1,
+        "serpapi": 16
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_9023b93e0f2ef758",
+      "venue_slug": "ga_tram_hanh",
+      "name": "Ga Trạm Hành",
+      "category": "landmark",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 18,
+      "kept": 17,
+      "gallery": 15,
+      "val": 1,
+      "t1_candidate": 1,
+      "by_source": {
+        "wikimedia": 1,
+        "serpapi": 16
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_12d1740977070ca1",
+      "venue_slug": "chua_tam_an",
+      "name": "Chùa Tâm Ấn",
+      "category": "religious",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 31,
+      "kept": 18,
+      "gallery": 16,
+      "val": 1,
+      "t1_candidate": 1,
+      "by_source": {
+        "serpapi": 18
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_da5d8bcd890cbc08",
+      "venue_slug": "chua_tu_quang",
+      "name": "Chùa Từ Quang",
+      "category": "religious",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 30,
+      "kept": 18,
+      "gallery": 16,
+      "val": 2,
+      "t1_candidate": 0,
+      "by_source": {
+        "serpapi": 18
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_bbc2dfcfea12fbf9",
+      "venue_slug": "ha_dong",
+      "name": "Hà Dông",
+      "category": "religious",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 40,
+      "kept": 19,
+      "gallery": 16,
+      "val": 2,
+      "t1_candidate": 1,
+      "by_source": {
+        "serpapi": 19
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_750c0995fad62cba",
+      "venue_slug": "lang_co_tich",
+      "name": "Làng Cổ Tích",
+      "category": "landmark",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 29,
+      "kept": 20,
+      "gallery": 16,
+      "val": 2,
+      "t1_candidate": 2,
+      "by_source": {
+        "serpapi": 20
+      }
+    },
+    {
+      "poi_id": "curated_the_mountain_view",
+      "venue_slug": "the_mountain_view_cafe",
+      "name": "The Mountain View Cafe",
+      "category": "cafe",
+      "tier": "core",
+      "fame_tier": "long_tail",
+      "candidates": 41,
+      "kept": 20,
+      "gallery": 16,
+      "val": 2,
+      "t1_candidate": 2,
+      "by_source": {
+        "openverse": 1,
+        "serpapi": 19
+      }
+    },
+    {
+      "poi_id": "curated_doi_mot_nguoi",
+      "venue_slug": "doi_mot_nguoi",
+      "name": "Đợi Một Người Homestay & Cafe",
+      "category": "homestay",
+      "tier": "core",
+      "fame_tier": "long_tail",
+      "candidates": 40,
+      "kept": 20,
+      "gallery": 16,
+      "val": 2,
+      "t1_candidate": 2,
+      "by_source": {
+        "serpapi": 20
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_e1db05b0cfa3a635",
+      "venue_slug": "3d_world",
+      "name": "3D World",
+      "category": "museum",
+      "tier": "core",
+      "fame_tier": "long_tail",
+      "candidates": 80,
+      "kept": 21,
+      "gallery": 17,
+      "val": 2,
+      "t1_candidate": 2,
+      "by_source": {
+        "openverse": 5,
+        "serpapi": 16
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_928c5c882f78dc71",
+      "venue_slug": "chua_van_duc",
+      "name": "Chùa Vạn Dừc",
+      "category": "religious",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 36,
+      "kept": 21,
+      "gallery": 18,
+      "val": 1,
+      "t1_candidate": 2,
+      "by_source": {
+        "serpapi": 21
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_0c82c2755212b840",
+      "venue_slug": "cho_bao_loc",
+      "name": "Chợ Bảo Lộc",
+      "category": "market",
+      "tier": "core",
+      "fame_tier": "famous",
+      "candidates": 40,
+      "kept": 21,
+      "gallery": 17,
+      "val": 2,
+      "t1_candidate": 2,
+      "by_source": {
+        "serpapi": 21
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_34b0f97e2cebbf0d",
+      "venue_slug": "cong_truong_cong_hoa",
+      "name": "Công trường Cộng Hòa",
+      "category": "park",
+      "tier": "core",
+      "fame_tier": "long_tail",
+      "candidates": 34,
+      "kept": 21,
+      "gallery": 17,
+      "val": 2,
+      "t1_candidate": 2,
+      "by_source": {
+        "serpapi": 21
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_b7bb904c7f77fbb7",
+      "venue_slug": "ho_me_linh",
+      "name": "Hồ Mê Linh",
+      "category": "viewpoint",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 45,
+      "kept": 22,
+      "gallery": 18,
+      "val": 2,
+      "t1_candidate": 2,
+      "by_source": {
+        "wikimedia": 2,
+        "openverse": 1,
+        "serpapi": 19
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_e61158f267c35fd0",
+      "venue_slug": "chua_hoa_nghiem_bao_lam",
+      "name": "Chùa Hoa Nghiêm - Bảo Lâm",
+      "category": "religious",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 30,
+      "kept": 23,
+      "gallery": 20,
+      "val": 2,
+      "t1_candidate": 1,
+      "by_source": {
+        "serpapi": 23
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_cce5f72358fba6d0",
+      "venue_slug": "chua_tu_thuyen",
+      "name": "Chùa Từ Thuyên",
+      "category": "religious",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 23,
+      "kept": 23,
+      "gallery": 20,
+      "val": 2,
+      "t1_candidate": 1,
+      "by_source": {
+        "serpapi": 23
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_725f40e45cdfa637",
+      "venue_slug": "cau_treo_la_ba",
+      "name": "Cầu treo La Bá",
+      "category": "landmark",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 40,
+      "kept": 23,
+      "gallery": 21,
+      "val": 0,
+      "t1_candidate": 2,
+      "by_source": {
+        "serpapi": 23
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_6febdde7805e3019",
+      "venue_slug": "cau_treo_da_nhim",
+      "name": "Cầu treo Đa Nhim",
+      "category": "landmark",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 40,
+      "kept": 23,
+      "gallery": 20,
+      "val": 2,
+      "t1_candidate": 1,
+      "by_source": {
+        "serpapi": 23
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_eaa07847f296e8c7",
+      "venue_slug": "dong_men_thanh_gia_da_lat",
+      "name": "Dòng Mến Thánh giá - Đà Lạt",
+      "category": "religious",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 40,
+      "kept": 23,
+      "gallery": 19,
+      "val": 2,
+      "t1_candidate": 2,
+      "by_source": {
+        "serpapi": 23
+      }
+    },
+    {
+      "poi_id": "curated_la_nha",
+      "venue_slug": "la_nha_homestay",
+      "name": "Là Nhà Homestay",
+      "category": "homestay",
+      "tier": "core",
+      "fame_tier": "long_tail",
+      "candidates": 34,
+      "kept": 23,
+      "gallery": 21,
+      "val": 0,
+      "t1_candidate": 2,
+      "by_source": {
+        "openverse": 6,
+        "serpapi": 17
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_d2ab56508e81c6cf",
+      "venue_slug": "nha_tho_cam_ly",
+      "name": "Nhà thờ Cam Ly",
+      "category": "religious",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 50,
+      "kept": 23,
+      "gallery": 19,
+      "val": 2,
+      "t1_candidate": 2,
+      "by_source": {
+        "serpapi": 23
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_b5cd46ba142d7af5",
+      "venue_slug": "nha_tho_thanh_tam",
+      "name": "Nhà thờ Thánh Tâm",
+      "category": "religious",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 40,
+      "kept": 23,
+      "gallery": 19,
+      "val": 2,
+      "t1_candidate": 2,
+      "by_source": {
+        "serpapi": 23
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_5232a2cb31f182ab",
+      "venue_slug": "nui_voi",
+      "name": "Núi Voi",
+      "category": "viewpoint",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 43,
+      "kept": 23,
+      "gallery": 19,
+      "val": 2,
+      "t1_candidate": 2,
+      "by_source": {
+        "openverse": 3,
+        "serpapi": 20
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_e9dd3d115ed07779",
+      "venue_slug": "thac_prenn",
+      "name": "Thác Prenn",
+      "category": "landmark",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 48,
+      "kept": 23,
+      "gallery": 19,
+      "val": 2,
+      "t1_candidate": 2,
+      "by_source": {
+        "wikimedia": 18,
+        "openverse": 5
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_5d436d98fc99cc94",
+      "venue_slug": "ho_lang",
+      "name": "Hồ Lắng",
+      "category": "viewpoint",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 47,
+      "kept": 24,
+      "gallery": 20,
+      "val": 2,
+      "t1_candidate": 2,
+      "by_source": {
+        "openverse": 1,
+        "serpapi": 23
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_1c49201ff5e72af7",
+      "venue_slug": "thac_bobla",
+      "name": "Thác Bobla",
+      "category": "viewpoint",
+      "tier": "core",
+      "fame_tier": "famous",
+      "candidates": 40,
+      "kept": 24,
+      "gallery": 20,
+      "val": 2,
+      "t1_candidate": 2,
+      "by_source": {
+        "serpapi": 24
+      }
+    },
+    {
+      "poi_id": "curated_dinh_iii_bao_dai",
+      "venue_slug": "dinh_iii_bao_dai",
+      "name": "Dinh III Bảo Đại",
+      "category": "landmark",
+      "tier": "core",
+      "fame_tier": "famous",
+      "candidates": 80,
+      "kept": 25,
+      "gallery": 23,
+      "val": 0,
+      "t1_candidate": 2,
+      "by_source": {
+        "wikimedia": 15,
+        "openverse": 10
+      }
+    },
+    {
+      "poi_id": "curated_elephant_cafe",
+      "venue_slug": "elephant_cafe",
+      "name": "Elephant Café (Thác Voi)",
+      "category": "cafe",
+      "tier": "core",
+      "fame_tier": "long_tail",
+      "candidates": 69,
+      "kept": 25,
+      "gallery": 21,
+      "val": 2,
+      "t1_candidate": 2,
+      "by_source": {
+        "openverse": 18,
+        "serpapi": 7
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_3421f3c57e7d4d2f",
+      "venue_slug": "ho_an_son",
+      "name": "Hồ An Sơn",
+      "category": "viewpoint",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 46,
+      "kept": 25,
+      "gallery": 21,
+      "val": 2,
+      "t1_candidate": 2,
+      "by_source": {
+        "serpapi": 25
+      }
+    },
+    {
+      "poi_id": "curated_still_cafe",
+      "venue_slug": "still_cafe",
+      "name": "Still Cafe Đà Lạt",
+      "category": "cafe",
+      "tier": "core",
+      "fame_tier": "long_tail",
+      "candidates": 43,
+      "kept": 25,
+      "gallery": 21,
+      "val": 2,
+      "t1_candidate": 2,
+      "by_source": {
+        "openverse": 1,
+        "serpapi": 24
+      }
+    },
+    {
+      "poi_id": "curated_binh_minh_oi",
+      "venue_slug": "binh_minh_oi_cafe",
+      "name": "Tiệm Cà Phê Bình Minh Ơi",
+      "category": "cafe",
+      "tier": "core",
+      "fame_tier": "long_tail",
+      "candidates": 40,
+      "kept": 25,
+      "gallery": 21,
+      "val": 2,
+      "t1_candidate": 2,
+      "by_source": {
+        "serpapi": 25
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_0b94e099d2abcf94",
+      "venue_slug": "chua_linh_phong",
+      "name": "Chùa Linh Phong",
+      "category": "religious",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 36,
+      "kept": 26,
+      "gallery": 22,
+      "val": 2,
+      "t1_candidate": 2,
+      "by_source": {
+        "serpapi": 26
+      }
+    },
+    {
+      "poi_id": "curated_he_maison",
+      "venue_slug": "he_maison_cafe",
+      "name": "Hé Maison Home & Cafe",
+      "category": "cafe",
+      "tier": "core",
+      "fame_tier": "long_tail",
+      "candidates": 40,
+      "kept": 26,
+      "gallery": 21,
+      "val": 3,
+      "t1_candidate": 2,
+      "by_source": {
+        "serpapi": 26
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_86122d73e08f5436",
+      "venue_slug": "khu_du_lich_thac_dambri",
+      "name": "Khu du lịch Thác Dambri",
+      "category": "landmark",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 34,
+      "kept": 26,
+      "gallery": 21,
+      "val": 3,
+      "t1_candidate": 2,
+      "by_source": {
+        "serpapi": 26
+      }
+    },
+    {
+      "poi_id": "curated_doi_che_cau_dat",
+      "venue_slug": "doi_che_cau_dat",
+      "name": "Đồi chè Cầu Đất",
+      "category": "viewpoint",
+      "tier": "core",
+      "fame_tier": "famous",
+      "candidates": 33,
+      "kept": 26,
+      "gallery": 21,
+      "val": 3,
+      "t1_candidate": 2,
+      "by_source": {
+        "serpapi": 26
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_65db3113a4819536",
+      "venue_slug": "bia_chien_thang_deo_bao_loc",
+      "name": "Bia chiến thắng Đèo Bảo Lộc",
+      "category": "landmark",
+      "tier": "core",
+      "fame_tier": "famous",
+      "candidates": 50,
+      "kept": 27,
+      "gallery": 22,
+      "val": 3,
+      "t1_candidate": 2,
+      "by_source": {
+        "serpapi": 27
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_d19cc6cb5cebda1b",
+      "venue_slug": "kdl_sinh_thai_cao_nguyen_hoa_da_lat",
+      "name": "KDL Sinh Thái Cao Nguyên Hoa Đà Lạt",
+      "category": "park",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 35,
+      "kept": 27,
+      "gallery": 22,
+      "val": 3,
+      "t1_candidate": 2,
+      "by_source": {
+        "serpapi": 27
+      }
+    },
+    {
+      "poi_id": "curated_lung_chung",
+      "venue_slug": "lung_chung_cafe",
+      "name": "Lưng Chừng Coffee",
+      "category": "cafe",
+      "tier": "core",
+      "fame_tier": "long_tail",
+      "candidates": 41,
+      "kept": 27,
+      "gallery": 23,
+      "val": 2,
+      "t1_candidate": 2,
+      "by_source": {
+        "serpapi": 27
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_88e0890203abf8f8",
+      "venue_slug": "nha_tho_giao_xu_bao_loc",
+      "name": "Nhà thờ Giáo xứ Bảo Lộc",
+      "category": "religious",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 40,
+      "kept": 27,
+      "gallery": 22,
+      "val": 3,
+      "t1_candidate": 2,
+      "by_source": {
+        "serpapi": 27
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_565c004f93b99b7f",
+      "venue_slug": "thac_bao_dai",
+      "name": "Thác Bảo Đại",
+      "category": "landmark",
+      "tier": "core",
+      "fame_tier": "famous",
+      "candidates": 80,
+      "kept": 27,
+      "gallery": 22,
+      "val": 3,
+      "t1_candidate": 2,
+      "by_source": {
+        "wikimedia": 1,
+        "serpapi": 26
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_04f293a97f2e3fd5",
+      "venue_slug": "deo_d_ran",
+      "name": "Đèo D'Ran",
+      "category": "viewpoint",
+      "tier": "core",
+      "fame_tier": "famous",
+      "candidates": 37,
+      "kept": 27,
+      "gallery": 22,
+      "val": 3,
+      "t1_candidate": 2,
+      "by_source": {
+        "serpapi": 27
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_465bbdbfdb775171",
+      "venue_slug": "deo_mimosa",
+      "name": "Đèo Mimosa",
+      "category": "viewpoint",
+      "tier": "core",
+      "fame_tier": "famous",
+      "candidates": 42,
+      "kept": 27,
+      "gallery": 22,
+      "val": 3,
+      "t1_candidate": 2,
+      "by_source": {
+        "openverse": 2,
+        "serpapi": 25
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_870dc35ee5f63463",
+      "venue_slug": "cong_vien_anh_sang",
+      "name": "Công viên Ánh Sáng",
+      "category": "park",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 61,
+      "kept": 28,
+      "gallery": 23,
+      "val": 3,
+      "t1_candidate": 2,
+      "by_source": {
+        "openverse": 1,
+        "serpapi": 27
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_d52c35305c1c4f7f",
+      "venue_slug": "ho_don_duong",
+      "name": "Hồ Đơn Dương",
+      "category": "viewpoint",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 43,
+      "kept": 28,
+      "gallery": 23,
+      "val": 3,
+      "t1_candidate": 2,
+      "by_source": {
+        "wikimedia": 1,
+        "openverse": 1,
+        "serpapi": 26
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_22a254e615c7846f",
+      "venue_slug": "infinity_lake",
+      "name": "Infinity lake",
+      "category": "landmark",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 80,
+      "kept": 28,
+      "gallery": 24,
+      "val": 2,
+      "t1_candidate": 2,
+      "by_source": {
+        "wikimedia": 1,
+        "openverse": 22,
+        "serpapi": 5
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_27d6850aa053c212",
+      "venue_slug": "dinh_toan_quyen",
+      "name": "Dinh Toàn Quyền",
+      "category": "landmark",
+      "tier": "core",
+      "fame_tier": "famous",
+      "candidates": 41,
+      "kept": 29,
+      "gallery": 28,
+      "val": 0,
+      "t1_candidate": 1,
+      "by_source": {
+        "serpapi": 29
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_d6a484051ef5c2a2",
+      "venue_slug": "bao_loc_garden",
+      "name": "Bảo Lộc Garden",
+      "category": "park",
+      "tier": "core",
+      "fame_tier": "long_tail",
+      "candidates": 71,
+      "kept": 30,
+      "gallery": 25,
+      "val": 3,
+      "t1_candidate": 2,
+      "by_source": {
+        "serpapi": 30
+      }
+    },
+    {
+      "poi_id": "curated_golf_valley",
+      "venue_slug": "golf_valley_hotel",
+      "name": "Golf Valley Hotel",
+      "category": "hotel_or_resort",
+      "tier": "core",
+      "fame_tier": "long_tail",
+      "candidates": 35,
+      "kept": 30,
+      "gallery": 25,
+      "val": 3,
+      "t1_candidate": 2,
+      "by_source": {
+        "serpapi": 30
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_4bb14681eac109a2",
+      "venue_slug": "ho_thai_phien",
+      "name": "Hồ Thái Phiên",
+      "category": "viewpoint",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 40,
+      "kept": 30,
+      "gallery": 26,
+      "val": 2,
+      "t1_candidate": 2,
+      "by_source": {
+        "serpapi": 30
+      }
+    },
+    {
+      "poi_id": "curated_tiny_tigers",
+      "venue_slug": "tiny_tigers_homestay",
+      "name": "Tiny Tigers Hostel",
+      "category": "homestay",
+      "tier": "core",
+      "fame_tier": "long_tail",
+      "candidates": 58,
+      "kept": 30,
+      "gallery": 25,
+      "val": 3,
+      "t1_candidate": 2,
+      "by_source": {
+        "openverse": 1,
+        "serpapi": 29
+      }
+    },
+    {
+      "poi_id": "curated_cheo_veo",
+      "venue_slug": "cheo_veo_cafe",
+      "name": "Tiệm Cà Phê Cheo Veooo",
+      "category": "cafe",
+      "tier": "core",
+      "fame_tier": "long_tail",
+      "candidates": 40,
+      "kept": 30,
+      "gallery": 26,
+      "val": 2,
+      "t1_candidate": 2,
+      "by_source": {
+        "serpapi": 30
+      }
+    },
+    {
+      "poi_id": "curated_tui_mo_to",
+      "venue_slug": "tui_mo_to_cafe",
+      "name": "Tiệm Cà Phê Túi Mơ To",
+      "category": "cafe",
+      "tier": "core",
+      "fame_tier": "long_tail",
+      "candidates": 40,
+      "kept": 30,
+      "gallery": 25,
+      "val": 3,
+      "t1_candidate": 2,
+      "by_source": {
+        "serpapi": 30
+      }
+    },
+    {
+      "poi_id": "curated_vuon_hoa_da_lat",
+      "venue_slug": "vuon_hoa_thanh_pho",
+      "name": "Vườn hoa thành phố Đà Lạt",
+      "category": "park",
+      "tier": "core",
+      "fame_tier": "famous",
+      "candidates": 80,
+      "kept": 30,
+      "gallery": 25,
+      "val": 3,
+      "t1_candidate": 2,
+      "by_source": {
+        "wikimedia": 1,
+        "openverse": 10,
+        "serpapi": 19
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_673277c43b73314b",
+      "venue_slug": "cong_vien_bao_lam",
+      "name": "Công viên Bảo Lâm",
+      "category": "park",
+      "tier": "core",
+      "fame_tier": "long_tail",
+      "candidates": 36,
+      "kept": 31,
+      "gallery": 26,
+      "val": 3,
+      "t1_candidate": 2,
+      "by_source": {
+        "serpapi": 31
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_ee49cce9341acaa4",
+      "venue_slug": "ga_da_tho",
+      "name": "Ga Đa Thọ",
+      "category": "landmark",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 40,
+      "kept": 31,
+      "gallery": 26,
+      "val": 3,
+      "t1_candidate": 2,
+      "by_source": {
+        "serpapi": 31
+      }
+    },
+    {
+      "poi_id": "curated_saphir_dalat",
+      "venue_slug": "saphir_dalat_hotel",
+      "name": "Saphir Dalat Hotel",
+      "category": "hotel_or_resort",
+      "tier": "core",
+      "fame_tier": "long_tail",
+      "candidates": 42,
+      "kept": 31,
+      "gallery": 26,
+      "val": 3,
+      "t1_candidate": 2,
+      "by_source": {
+        "wikimedia": 1,
+        "serpapi": 30
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_1f56ab1d7150ac7e",
+      "venue_slug": "cay_thong_co_don",
+      "name": "cây thông Cô Đơn",
+      "category": "viewpoint",
+      "tier": "core",
+      "fame_tier": "famous",
+      "candidates": 38,
+      "kept": 31,
+      "gallery": 26,
+      "val": 3,
+      "t1_candidate": 2,
+      "by_source": {
+        "serpapi": 31
+      }
+    },
+    {
+      "poi_id": "curated_chua_linh_phuoc",
+      "venue_slug": "chua_linh_phuoc",
+      "name": "Chùa Linh Phước (Chùa Ve Chai)",
+      "category": "religious",
+      "tier": "core",
+      "fame_tier": "famous",
+      "candidates": 80,
+      "kept": 32,
+      "gallery": 27,
+      "val": 3,
+      "t1_candidate": 2,
+      "by_source": {
+        "serpapi": 32
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_ee3da22d6191b7fa",
+      "venue_slug": "chua_tau_thien_vuong_co_sat",
+      "name": "Chùa Tàu (Thiên Vương Cổ Sát)",
+      "category": "religious",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 45,
+      "kept": 32,
+      "gallery": 27,
+      "val": 3,
+      "t1_candidate": 2,
+      "by_source": {
+        "serpapi": 32
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_edfe99da1dbbb252",
+      "venue_slug": "cong_vien_yersin",
+      "name": "Công viên Yersin",
+      "category": "park",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 48,
+      "kept": 32,
+      "gallery": 27,
+      "val": 3,
+      "t1_candidate": 2,
+      "by_source": {
+        "wikimedia": 1,
+        "openverse": 1,
+        "serpapi": 30
+      }
+    },
+    {
+      "poi_id": "curated_san_may_nha_go",
+      "venue_slug": "san_may_nha_go",
+      "name": "Săn Mây Nhà Gỗ Cầu Đất",
+      "category": "cafe",
+      "tier": "core",
+      "fame_tier": "long_tail",
+      "candidates": 40,
+      "kept": 32,
+      "gallery": 27,
+      "val": 3,
+      "t1_candidate": 2,
+      "by_source": {
+        "serpapi": 32
+      }
+    },
+    {
+      "poi_id": "curated_dalat_wonder",
+      "venue_slug": "dalat_wonder_resort",
+      "name": "Dalat Wonder Resort",
+      "category": "hotel_or_resort",
+      "tier": "core",
+      "fame_tier": "long_tail",
+      "candidates": 40,
+      "kept": 33,
+      "gallery": 28,
+      "val": 3,
+      "t1_candidate": 2,
+      "by_source": {
+        "serpapi": 33
+      }
+    },
+    {
+      "poi_id": "curated_horizon_cafe",
+      "venue_slug": "horizon_cafe",
+      "name": "Horizon Coffee Đà Lạt",
+      "category": "cafe",
+      "tier": "core",
+      "fame_tier": "long_tail",
+      "candidates": 47,
+      "kept": 33,
+      "gallery": 29,
+      "val": 2,
+      "t1_candidate": 2,
+      "by_source": {
+        "openverse": 5,
+        "serpapi": 28
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_1812084f2f73c2e2",
+      "venue_slug": "lang_cu_lan",
+      "name": "Làng Cu Lần",
+      "category": "park",
+      "tier": "core",
+      "fame_tier": "famous",
+      "candidates": 40,
+      "kept": 33,
+      "gallery": 28,
+      "val": 3,
+      "t1_candidate": 2,
+      "by_source": {
+        "serpapi": 33
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_0da31cc87895c5d8",
+      "venue_slug": "duong_ham_hoa_xa_da_lat",
+      "name": "Đường Hầm Hỏa Xa Đà Lạt",
+      "category": "landmark",
+      "tier": "core",
+      "fame_tier": "famous",
+      "candidates": 40,
+      "kept": 33,
+      "gallery": 28,
+      "val": 3,
+      "t1_candidate": 2,
+      "by_source": {
+        "serpapi": 33
+      }
+    },
+    {
+      "poi_id": "curated_ana_mandara",
+      "venue_slug": "ana_mandara_dalat",
+      "name": "Ana Mandara Villas Dalat Resort",
+      "category": "hotel_or_resort",
+      "tier": "core",
+      "fame_tier": "long_tail",
+      "candidates": 80,
+      "kept": 34,
+      "gallery": 29,
+      "val": 3,
+      "t1_candidate": 2,
+      "by_source": {
+        "wikimedia": 24,
+        "serpapi": 10
+      }
+    },
+    {
+      "poi_id": "curated_colline_dalat",
+      "venue_slug": "colline_dalat_hotel",
+      "name": "Colline Dalat Hotel",
+      "category": "hotel_or_resort",
+      "tier": "core",
+      "fame_tier": "long_tail",
+      "candidates": 41,
+      "kept": 34,
+      "gallery": 29,
+      "val": 3,
+      "t1_candidate": 2,
+      "by_source": {
+        "serpapi": 34
+      }
+    },
+    {
+      "poi_id": "curated_cau_dat_farm_cafe",
+      "venue_slug": "cau_dat_farm_cafe",
+      "name": "Cầu Đất Farm Cafe",
+      "category": "cafe",
+      "tier": "core",
+      "fame_tier": "long_tail",
+      "candidates": 41,
+      "kept": 34,
+      "gallery": 29,
+      "val": 3,
+      "t1_candidate": 2,
+      "by_source": {
+        "openverse": 1,
+        "serpapi": 33
+      }
+    },
+    {
+      "poi_id": "curated_dalat_view",
+      "venue_slug": "dalat_view_hotel",
+      "name": "Dalat View Hotel",
+      "category": "hotel_or_resort",
+      "tier": "core",
+      "fame_tier": "long_tail",
+      "candidates": 41,
+      "kept": 34,
+      "gallery": 29,
+      "val": 3,
+      "t1_candidate": 2,
+      "by_source": {
+        "openverse": 3,
+        "serpapi": 31
+      }
+    },
+    {
+      "poi_id": "curated_ga_trai_mat",
+      "venue_slug": "ga_trai_mat",
+      "name": "Ga Trại Mát",
+      "category": "landmark",
+      "tier": "core",
+      "fame_tier": "famous",
+      "candidates": 56,
+      "kept": 34,
+      "gallery": 29,
+      "val": 3,
+      "t1_candidate": 2,
+      "by_source": {
+        "wikimedia": 4,
+        "openverse": 1,
+        "serpapi": 29
+      }
+    },
+    {
+      "poi_id": "curated_me_linh_coffee",
+      "venue_slug": "me_linh_coffee",
+      "name": "Mê Linh Coffee Garden",
+      "category": "cafe",
+      "tier": "core",
+      "fame_tier": "long_tail",
+      "candidates": 41,
+      "kept": 34,
+      "gallery": 29,
+      "val": 3,
+      "t1_candidate": 2,
+      "by_source": {
+        "openverse": 1,
+        "serpapi": 33
+      }
+    },
+    {
+      "poi_id": "curated_ttc_ngoc_lan",
+      "venue_slug": "ttc_ngoc_lan_hotel",
+      "name": "TTC Hotel Ngọc Lan",
+      "category": "hotel_or_resort",
+      "tier": "core",
+      "fame_tier": "long_tail",
+      "candidates": 42,
+      "kept": 34,
+      "gallery": 29,
+      "val": 3,
+      "t1_candidate": 2,
+      "by_source": {
+        "wikimedia": 1,
+        "serpapi": 33
+      }
+    },
+    {
+      "poi_id": "curated_doi_da_phu",
+      "venue_slug": "doi_da_phu",
+      "name": "Đồi Đa Phú (Săn mây)",
+      "category": "viewpoint",
+      "tier": "core",
+      "fame_tier": "famous",
+      "candidates": 40,
+      "kept": 34,
+      "gallery": 29,
+      "val": 3,
+      "t1_candidate": 2,
+      "by_source": {
+        "serpapi": 34
+      }
+    },
+    {
+      "poi_id": "curated_linh_an_tu",
+      "venue_slug": "linh_an_tu",
+      "name": "Chùa Linh Ẩn (Linh Ẩn Tự)",
+      "category": "religious",
+      "tier": "core",
+      "fame_tier": "famous",
+      "candidates": 40,
+      "kept": 35,
+      "gallery": 29,
+      "val": 4,
+      "t1_candidate": 2,
+      "by_source": {
+        "serpapi": 35
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_3760e60801118314",
+      "venue_slug": "chua_tra",
+      "name": "Chùa Trà",
+      "category": "landmark",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 40,
+      "kept": 35,
+      "gallery": 30,
+      "val": 3,
+      "t1_candidate": 2,
+      "by_source": {
+        "serpapi": 35
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_958026bad2ba25d2",
+      "venue_slug": "ho_nam_phuong",
+      "name": "Hồ Nam Phương",
+      "category": "viewpoint",
+      "tier": "core",
+      "fame_tier": "famous",
+      "candidates": 40,
+      "kept": 35,
+      "gallery": 29,
+      "val": 4,
+      "t1_candidate": 2,
+      "by_source": {
+        "serpapi": 35
+      }
+    },
+    {
+      "poi_id": "curated_thien_vien_van_hanh",
+      "venue_slug": "thien_vien_van_hanh",
+      "name": "Thiền viện Vạn Hạnh",
+      "category": "religious",
+      "tier": "core",
+      "fame_tier": "famous",
+      "candidates": 49,
+      "kept": 35,
+      "gallery": 29,
+      "val": 4,
+      "t1_candidate": 2,
+      "by_source": {
+        "serpapi": 35
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_3392edfe69367bd8",
+      "venue_slug": "chua_loc_uyen",
+      "name": "Chùa Lộc Uyển",
+      "category": "religious",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 49,
+      "kept": 36,
+      "gallery": 31,
+      "val": 3,
+      "t1_candidate": 2,
+      "by_source": {
+        "wikimedia": 9,
+        "serpapi": 27
+      }
+    },
+    {
+      "poi_id": "curated_terracotta_dalat",
+      "venue_slug": "terracotta_dalat",
+      "name": "Terracotta Hotel & Resort Đà Lạt",
+      "category": "hotel_or_resort",
+      "tier": "core",
+      "fame_tier": "long_tail",
+      "candidates": 40,
+      "kept": 36,
+      "gallery": 30,
+      "val": 4,
+      "t1_candidate": 2,
+      "by_source": {
+        "serpapi": 36
+      }
+    },
+    {
+      "poi_id": "curated_thac_dambri",
+      "venue_slug": "thac_dambri",
+      "name": "Thác Đambri",
+      "category": "viewpoint",
+      "tier": "core",
+      "fame_tier": "famous",
+      "candidates": 53,
+      "kept": 36,
+      "gallery": 31,
+      "val": 4,
+      "t1_candidate": 1,
+      "by_source": {
+        "wikimedia": 3,
+        "openverse": 10,
+        "serpapi": 23
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_17e6037217ead9bf",
+      "venue_slug": "deo_prenn",
+      "name": "Đèo Prenn",
+      "category": "viewpoint",
+      "tier": "core",
+      "fame_tier": "famous",
+      "candidates": 57,
+      "kept": 36,
+      "gallery": 30,
+      "val": 4,
+      "t1_candidate": 2,
+      "by_source": {
+        "wikimedia": 3,
+        "openverse": 2,
+        "serpapi": 31
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_b6425ac25966c910",
+      "venue_slug": "ho_dan_kia",
+      "name": "Hồ Đan Kia",
+      "category": "viewpoint",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 40,
+      "kept": 37,
+      "gallery": 31,
+      "val": 4,
+      "t1_candidate": 2,
+      "by_source": {
+        "serpapi": 37
+      }
+    },
+    {
+      "poi_id": "curated_lang_hoa_van_thanh",
+      "venue_slug": "lang_hoa_van_thanh",
+      "name": "Làng hoa Vạn Thành",
+      "category": "landmark",
+      "tier": "core",
+      "fame_tier": "famous",
+      "candidates": 43,
+      "kept": 37,
+      "gallery": 31,
+      "val": 4,
+      "t1_candidate": 2,
+      "by_source": {
+        "wikimedia": 3,
+        "serpapi": 34
+      }
+    },
+    {
+      "poi_id": "curated_merperle_dalat",
+      "venue_slug": "merperle_dalat_hotel",
+      "name": "MerPerle Dalat Hotel",
+      "category": "hotel_or_resort",
+      "tier": "core",
+      "fame_tier": "long_tail",
+      "candidates": 57,
+      "kept": 37,
+      "gallery": 31,
+      "val": 4,
+      "t1_candidate": 2,
+      "by_source": {
+        "serpapi": 37
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_9f10239acca268e2",
+      "venue_slug": "quang_truong_lam_vien",
+      "name": "Quảng trường Lâm Viên",
+      "category": "public_space",
+      "tier": "core",
+      "fame_tier": "famous",
+      "candidates": 43,
+      "kept": 37,
+      "gallery": 31,
+      "val": 4,
+      "t1_candidate": 2,
+      "by_source": {
+        "openverse": 1,
+        "serpapi": 36
+      }
+    },
+    {
+      "poi_id": "curated_samten_hills",
+      "venue_slug": "samten_hills",
+      "name": "Samten Hills Dalat",
+      "category": "landmark",
+      "tier": "core",
+      "fame_tier": "famous",
+      "candidates": 40,
+      "kept": 37,
+      "gallery": 31,
+      "val": 4,
+      "t1_candidate": 2,
+      "by_source": {
+        "serpapi": 37
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_2450b45eeda452ed",
+      "venue_slug": "doi_tinh_truong",
+      "name": "Đồi Tỉnh Trưởng",
+      "category": "park",
+      "tier": "core",
+      "fame_tier": "famous",
+      "candidates": 55,
+      "kept": 37,
+      "gallery": 31,
+      "val": 4,
+      "t1_candidate": 2,
+      "by_source": {
+        "wikimedia": 1,
+        "serpapi": 36
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_3226b3b4ed1019ed",
+      "venue_slug": "chua_linh_quang",
+      "name": "Chùa Linh Quang",
+      "category": "religious",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 47,
+      "kept": 38,
+      "gallery": 32,
+      "val": 4,
+      "t1_candidate": 2,
+      "by_source": {
+        "openverse": 7,
+        "serpapi": 31
+      }
+    },
+    {
+      "poi_id": "curated_linh_quy_phap_an",
+      "venue_slug": "linh_quy_phap_an",
+      "name": "Chùa Linh Quy Pháp Ấn",
+      "category": "religious",
+      "tier": "core",
+      "fame_tier": "famous",
+      "candidates": 47,
+      "kept": 38,
+      "gallery": 32,
+      "val": 4,
+      "t1_candidate": 2,
+      "by_source": {
+        "openverse": 6,
+        "serpapi": 32
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_837c831392787076",
+      "venue_slug": "ho_suoi_vang",
+      "name": "Hồ Suối Vàng",
+      "category": "viewpoint",
+      "tier": "core",
+      "fame_tier": "famous",
+      "candidates": 43,
+      "kept": 38,
+      "gallery": 33,
+      "val": 4,
+      "t1_candidate": 1,
+      "by_source": {
+        "openverse": 2,
+        "serpapi": 36
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_c5dd8e0c0a7bdd7d",
+      "venue_slug": "khu_du_lich_rung_thong_nui_voi",
+      "name": "Khu Du Lịch Rừng Thông Núi Voi",
+      "category": "park",
+      "tier": "candidate",
+      "fame_tier": "long_tail",
+      "candidates": 40,
+      "kept": 38,
+      "gallery": 32,
+      "val": 4,
+      "t1_candidate": 2,
+      "by_source": {
+        "serpapi": 38
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_50144c79335b724a",
+      "venue_slug": "bao_tang_lam_dong",
+      "name": "Bảo Tàng Lâm Đồng",
+      "category": "museum",
+      "tier": "core",
+      "fame_tier": "famous",
+      "candidates": 57,
+      "kept": 39,
+      "gallery": 33,
+      "val": 4,
+      "t1_candidate": 2,
+      "by_source": {
+        "serpapi": 39
+      }
+    },
+    {
+      "poi_id": "curated_thung_lung_vang",
+      "venue_slug": "thung_lung_vang",
+      "name": "Thung Lũng Vàng",
+      "category": "landmark",
+      "tier": "core",
+      "fame_tier": "famous",
+      "candidates": 47,
+      "kept": 39,
+      "gallery": 33,
+      "val": 4,
+      "t1_candidate": 2,
+      "by_source": {
+        "wikimedia": 6,
+        "serpapi": 33
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_249727423",
+      "venue_slug": "nha_tho_con_ga",
+      "name": "Nhà thờ Chính tòa Đà Lạt",
+      "category": "religious",
+      "tier": "core",
+      "fame_tier": "famous",
+      "candidates": 59,
+      "kept": 40,
+      "gallery": 34,
+      "val": 4,
+      "t1_candidate": 2,
+      "by_source": {
+        "wikimedia": 6,
+        "openverse": 5,
+        "serpapi": 29
+      }
+    },
+    {
+      "poi_id": "curated_ho_than_tho",
+      "venue_slug": "ho_than_tho",
+      "name": "Hồ Than Thở",
+      "category": "viewpoint",
+      "tier": "core",
+      "fame_tier": "famous",
+      "candidates": 46,
+      "kept": 41,
+      "gallery": 35,
+      "val": 4,
+      "t1_candidate": 2,
+      "by_source": {
+        "openverse": 4,
+        "serpapi": 37
+      }
+    },
+    {
+      "poi_id": "curated_puppy_farm_dalat",
+      "venue_slug": "puppy_farm_da_lat",
+      "name": "Nông Trại Cún Puppy Farm",
+      "category": "park",
+      "tier": "core",
+      "fame_tier": "famous",
+      "candidates": 68,
+      "kept": 41,
+      "gallery": 35,
+      "val": 4,
+      "t1_candidate": 2,
+      "by_source": {
+        "openverse": 6,
+        "serpapi": 35
+      }
+    },
+    {
+      "poi_id": "curated_tuyet_tinh_coc",
+      "venue_slug": "tuyet_tinh_coc",
+      "name": "Tuyệt Tình Cốc Đà Lạt",
+      "category": "landmark",
+      "tier": "core",
+      "fame_tier": "famous",
+      "candidates": 44,
+      "kept": 42,
+      "gallery": 36,
+      "val": 4,
+      "t1_candidate": 2,
+      "by_source": {
+        "openverse": 4,
+        "serpapi": 38
+      }
+    },
+    {
+      "poi_id": "curated_thac_hang_cop",
+      "venue_slug": "thac_hang_cop",
+      "name": "Thác Hang Cọp",
+      "category": "viewpoint",
+      "tier": "core",
+      "fame_tier": "famous",
+      "candidates": 52,
+      "kept": 43,
+      "gallery": 37,
+      "val": 4,
+      "t1_candidate": 2,
+      "by_source": {
+        "wikimedia": 4,
+        "openverse": 3,
+        "serpapi": 36
+      }
+    },
+    {
+      "poi_id": "curated_cao_dang_su_pham",
+      "venue_slug": "cao_dang_su_pham",
+      "name": "Trường Cao đẳng Sư phạm Đà Lạt",
+      "category": "landmark",
+      "tier": "core",
+      "fame_tier": "famous",
+      "candidates": 65,
+      "kept": 43,
+      "gallery": 37,
+      "val": 4,
+      "t1_candidate": 2,
+      "by_source": {
+        "wikimedia": 13,
+        "serpapi": 30
+      }
+    },
+    {
+      "poi_id": "curated_thung_lung_tinh_yeu",
+      "venue_slug": "thung_lung_tinh_yeu",
+      "name": "Thung lũng Tình Yêu",
+      "category": "park",
+      "tier": "core",
+      "fame_tier": "famous",
+      "candidates": 54,
+      "kept": 45,
+      "gallery": 40,
+      "val": 4,
+      "t1_candidate": 1,
+      "by_source": {
+        "wikimedia": 2,
+        "openverse": 7,
+        "serpapi": 36
+      }
+    },
+    {
+      "poi_id": "curated_clay_tunnel",
+      "venue_slug": "clay_tunnel",
+      "name": "Đường hầm Đất sét (Clay Tunnel)",
+      "category": "landmark",
+      "tier": "core",
+      "fame_tier": "famous",
+      "candidates": 76,
+      "kept": 45,
+      "gallery": 39,
+      "val": 4,
+      "t1_candidate": 2,
+      "by_source": {
+        "wikimedia": 2,
+        "openverse": 7,
+        "serpapi": 36
+      }
+    },
+    {
+      "poi_id": "vnp2_db66fbb5d7d1d76a",
+      "venue_slug": "thien_vien_truc_lam",
+      "name": "Thiền Viện Trúc Lâm",
+      "category": "religious",
+      "tier": "core",
+      "fame_tier": "famous",
+      "candidates": 80,
+      "kept": 46,
+      "gallery": 39,
+      "val": 5,
+      "t1_candidate": 2,
+      "by_source": {
+        "wikimedia": 26,
+        "openverse": 20
+      }
+    },
+    {
+      "poi_id": "curated_du_parc",
+      "venue_slug": "du_parc_hotel",
+      "name": "Du Parc Hotel Dalat",
+      "category": "hotel_or_resort",
+      "tier": "core",
+      "fame_tier": "long_tail",
+      "candidates": 80,
+      "kept": 49,
+      "gallery": 42,
+      "val": 5,
+      "t1_candidate": 2,
+      "by_source": {
+        "wikimedia": 7,
+        "openverse": 17,
+        "serpapi": 25
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_71f74bd9a06b9881",
+      "venue_slug": "ho_tuyen_lam",
+      "name": "Hồ Tuyền Lâm",
+      "category": "viewpoint",
+      "tier": "core",
+      "fame_tier": "famous",
+      "candidates": 80,
+      "kept": 49,
+      "gallery": 42,
+      "val": 5,
+      "t1_candidate": 2,
+      "by_source": {
+        "wikimedia": 11,
+        "openverse": 38
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_35a29c4fa7af6545",
+      "venue_slug": "dinh_bao_dai_1",
+      "name": "Dinh Bao Dai 1",
+      "category": "landmark",
+      "tier": "core",
+      "fame_tier": "famous",
+      "candidates": 80,
+      "kept": 50,
+      "gallery": 43,
+      "val": 5,
+      "t1_candidate": 2,
+      "by_source": {
+        "wikimedia": 9,
+        "openverse": 21,
+        "serpapi": 20
+      }
+    },
+    {
+      "poi_id": "curated_nui_langbiang",
+      "venue_slug": "nui_langbiang",
+      "name": "Núi Lang Biang",
+      "category": "viewpoint",
+      "tier": "core",
+      "fame_tier": "famous",
+      "candidates": 80,
+      "kept": 53,
+      "gallery": 46,
+      "val": 5,
+      "t1_candidate": 2,
+      "by_source": {
+        "wikimedia": 22,
+        "openverse": 31
+      }
+    },
+    {
+      "poi_id": "curated_chua_linh_son",
+      "venue_slug": "chua_linh_son",
+      "name": "Chùa Linh Sơn",
+      "category": "religious",
+      "tier": "core",
+      "fame_tier": "famous",
+      "candidates": 66,
+      "kept": 55,
+      "gallery": 48,
+      "val": 6,
+      "t1_candidate": 1,
+      "by_source": {
+        "wikimedia": 25,
+        "openverse": 1,
+        "serpapi": 29
+      }
+    },
+    {
+      "poi_id": "curated_zoodoo_dalat",
+      "venue_slug": "zoodoo_da_lat",
+      "name": "ZooDoo Đà Lạt (Vườn thú & Cafe)",
+      "category": "park",
+      "tier": "core",
+      "fame_tier": "famous",
+      "candidates": 66,
+      "kept": 55,
+      "gallery": 47,
+      "val": 6,
+      "t1_candidate": 2,
+      "by_source": {
+        "openverse": 22,
+        "serpapi": 33
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_cfab57f342fa87f2",
+      "venue_slug": "ga_da_lat",
+      "name": "Ga Đà Lạt",
+      "category": "landmark",
+      "tier": "core",
+      "fame_tier": "famous",
+      "candidates": 80,
+      "kept": 56,
+      "gallery": 48,
+      "val": 6,
+      "t1_candidate": 2,
+      "by_source": {
+        "wikimedia": 2,
+        "openverse": 30,
+        "serpapi": 24
+      }
+    },
+    {
+      "poi_id": "curated_mongo_land",
+      "venue_slug": "mongo_land",
+      "name": "Mongo Land Đà Lạt",
+      "category": "landmark",
+      "tier": "core",
+      "fame_tier": "famous",
+      "candidates": 66,
+      "kept": 57,
+      "gallery": 49,
+      "val": 6,
+      "t1_candidate": 2,
+      "by_source": {
+        "openverse": 23,
+        "serpapi": 34
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_1d4940dbedf23646",
+      "venue_slug": "thac_datanla",
+      "name": "Thác Datanla",
+      "category": "landmark",
+      "tier": "core",
+      "fame_tier": "famous",
+      "candidates": 80,
+      "kept": 59,
+      "gallery": 52,
+      "val": 5,
+      "t1_candidate": 2,
+      "by_source": {
+        "wikimedia": 13,
+        "openverse": 46
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_e225ec1775e27147",
+      "venue_slug": "cho_da_lat",
+      "name": "Chợ Đà Lạt",
+      "category": "market",
+      "tier": "core",
+      "fame_tier": "famous",
+      "candidates": 80,
+      "kept": 60,
+      "gallery": 52,
+      "val": 6,
+      "t1_candidate": 2,
+      "by_source": {
+        "wikimedia": 12,
+        "openverse": 37,
+        "serpapi": 11
+      }
+    },
+    {
+      "poi_id": "curated_thac_pongour",
+      "venue_slug": "thac_pongour",
+      "name": "Thác Pongour",
+      "category": "viewpoint",
+      "tier": "core",
+      "fame_tier": "famous",
+      "candidates": 76,
+      "kept": 62,
+      "gallery": 54,
+      "val": 6,
+      "t1_candidate": 2,
+      "by_source": {
+        "wikimedia": 6,
+        "openverse": 22,
+        "serpapi": 34
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_9f1d352ee137511a",
+      "venue_slug": "biet_thu_hang_nga",
+      "name": "Biệt Thự Hằng Nga - Crazy House",
+      "category": "museum",
+      "tier": "core",
+      "fame_tier": "famous",
+      "candidates": 80,
+      "kept": 65,
+      "gallery": 57,
+      "val": 6,
+      "t1_candidate": 2,
+      "by_source": {
+        "wikimedia": 1,
+        "openverse": 47,
+        "serpapi": 17
+      }
+    },
+    {
+      "poi_id": "curated_dalat_palace",
+      "venue_slug": "dalat_palace_hotel",
+      "name": "Dalat Palace Heritage Hotel",
+      "category": "hotel_or_resort",
+      "tier": "core",
+      "fame_tier": "long_tail",
+      "candidates": 75,
+      "kept": 68,
+      "gallery": 60,
+      "val": 6,
+      "t1_candidate": 2,
+      "by_source": {
+        "wikimedia": 45,
+        "openverse": 3,
+        "serpapi": 20
+      }
+    },
+    {
+      "poi_id": "curated_thac_voi",
+      "venue_slug": "thac_voi",
+      "name": "Thác Voi (Elephant Waterfall)",
+      "category": "landmark",
+      "tier": "core",
+      "fame_tier": "famous",
+      "candidates": 80,
+      "kept": 69,
+      "gallery": 60,
+      "val": 7,
+      "t1_candidate": 2,
+      "by_source": {
+        "wikimedia": 4,
+        "openverse": 43,
+        "serpapi": 22
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_5f9300ad857d7d0a",
+      "venue_slug": "ho_xuan_huong",
+      "name": "Hồ Xuân Hương",
+      "category": "viewpoint",
+      "tier": "core",
+      "fame_tier": "famous",
+      "candidates": 80,
+      "kept": 70,
+      "gallery": 62,
+      "val": 7,
+      "t1_candidate": 1,
+      "by_source": {
+        "wikimedia": 2,
+        "openverse": 55,
+        "serpapi": 13
+      }
+    },
+    {
+      "poi_id": "lamdong_osm_3b742f88e8a8a414",
+      "venue_slug": "nha_tho_domaine",
+      "name": "Nhà thờ Domaine de Marie",
+      "category": "religious",
+      "tier": "core",
+      "fame_tier": "famous",
+      "candidates": 80,
+      "kept": 72,
+      "gallery": 64,
+      "val": 7,
+      "t1_candidate": 1,
+      "by_source": {
+        "wikimedia": 72
+      }
+    }
+  ]
+}
